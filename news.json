@@ -1,6 +1,118 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "items": [
+    {
+      "id": "2026-11-ri1ani",
+      "type": "dx",
+      "call": "RI1ANI",
+      "entity": "Ανταρκτική – σταθμός Vostok",
+      "entity_en": "Antarctica – Vostok Station",
+      "start": "2026-11-27",
+      "end": "2027-01-05",
+      "approx": true,
+      "bands": [
+        "30m",
+        "20m",
+        "15m"
+      ],
+      "modes": [
+        "CW"
+      ],
+      "qsl": "",
+      "summary": "Ο Alexey, UG1A, έφτασε στις 27 Νοεμβρίου στον ρωσικό σταθμό Vostok, μετά από 17 ημέρες πορείας με το κομβόι από το Progress, και εκπέμπει ως RI1ANI με IC-718 και κάθετη κεραία 5 μέτρων. Μέχρι τώρα ακούγεται σε CW στα 30, 20 και 15 μέτρα. Από περίπου 10 Δεκεμβρίου έως αρχές Ιανουαρίου σχεδιάζεται και η διαδρομή προς το Dome B, οπότε οι ημερομηνίες είναι ενδεικτικές.",
+      "summary_en": "Alexey, UG1A, reached Russia's Vostok Station on 27 November after a 17-day convoy trek from Progress, and is signing RI1ANI with an IC-718 and a 5 m vertical. So far he has been heard on CW on 30, 20 and 15m. A traverse onward to Dome B is planned from around 10 December into early January, so dates are indicative.",
+      "sources": [
+        {
+          "name": "DX-World – RI1ANI",
+          "url": "https://www.dx-world.net/ri1ani-antarctica/"
+        }
+      ],
+      "added": "2026-11-29",
+      "slug": "ri1ani-antarctica-vostok-station-2026"
+    },
+    {
+      "id": "2026-12-yota-month",
+      "type": "special",
+      "call": "December YOTA Month",
+      "entity": "Διάφορες χώρες (…YOTA)",
+      "entity_en": "Various countries (…YOTA)",
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "bands": [],
+      "modes": [],
+      "qsl": "See events.ham-yota.com/qsl",
+      "summary": "Όλο τον Δεκέμβριο νέοι ραδιοερασιτέχνες βγαίνουν στον αέρα με διακριτικά που τελειώνουν σε YOTA, για να προβάλουν το χόμπι στη νέα γενιά. Από τη γειτονιά μας θα ακουστούν μεταξύ άλλων οι 5B4YOTA, SU8YOTA, Z30YOTA, Z39YOTA, 9A0YOTA και αρκετοί ιταλικοί II_YOTA. Ελληνικός σταθμός δεν έχει ανακοινωθεί ακόμη· οι επαφές μετρούν για το δίπλωμα της εκδήλωσης.",
+      "summary_en": "Throughout December, young radio amateurs take to the air with callsigns ending in YOTA to showcase the hobby to the next generation. Nearby participants include 5B4YOTA, SU8YOTA, Z30YOTA, Z39YOTA, 9A0YOTA and several Italian II_YOTA stations. No Greek station has been announced yet; QSOs count towards the event award.",
+      "sources": [
+        {
+          "name": "December YOTA Month 2026",
+          "url": "https://events.ham-yota.com/"
+        },
+        {
+          "name": "425 DX News – Calendar",
+          "url": "https://www.425dxn.org/index.php?op=wcal"
+        }
+      ],
+      "added": "2026-11-29",
+      "slug": "december-yota-month-various-countries-2026"
+    },
+    {
+      "id": "2026-12-international-naval",
+      "type": "contest",
+      "call": "International Naval Contest",
+      "entity": "Contest",
+      "entity_en": "Contest",
+      "start": "2026-12-12",
+      "end": "2026-12-13",
+      "bands": [
+        "HF"
+      ],
+      "modes": [
+        "CW",
+        "SSB"
+      ],
+      "qsl": "",
+      "summary": "Από Σάββατο 12/12 16:00 UTC έως Κυριακή 13/12 15:59 UTC, οι ναυτικοί ραδιοερασιτεχνικοί σύλλογοι ανταλλάσσουν τον αριθμό μέλους τους, ενώ όλοι οι άλλοι δίνουν RS(T) και αύξοντα αριθμό. Συμπίπτει με το ARRL 10m, οπότε το Σαββατοκύριακο θα έχει πολλή κίνηση· καλή ευκαιρία και για τους ελληνικούς ναυτικούς σταθμούς.",
+      "summary_en": "From Saturday 12 Dec 1600 UTC to Sunday 13 Dec 1559 UTC, members of naval amateur radio clubs exchange their membership number while everyone else sends RS(T) plus serial. It overlaps the ARRL 10m contest, so expect a busy weekend on the bands.",
+      "sources": [
+        {
+          "name": "WA7BNM Contest Calendar – International Naval Contest",
+          "url": "https://www.contestcalendar.com/contestdetails.php?ref=208"
+        }
+      ],
+      "added": "2026-11-29",
+      "slug": "international-naval-contest-2026"
+    },
+    {
+      "id": "2026-12-ariss-goderich",
+      "type": "satellite",
+      "call": "ISS – ARISS (VA3SQN)",
+      "entity": "Καναδάς – Goderich, Οντάριο",
+      "entity_en": "Canada – Goderich, Ontario",
+      "start": "2026-12-04",
+      "end": "2026-12-04",
+      "bands": [
+        "2m"
+      ],
+      "modes": [
+        "FM"
+      ],
+      "qsl": "",
+      "summary": "Την Παρασκευή 4 Δεκεμβρίου στις 15:00 UTC, μέλη της Maitland Air Cadet Association στο Goderich του Καναδά θα μιλήσουν με τον αστροναύτη Joshua Kutryk, KJ5BFU, πάνω στον ISS (OR4ISS) μέσω του σταθμού VA3SQN. Το downlink είναι στα 145.800 MHz FM· η διέλευση δεν φαίνεται από την Ελλάδα, αλλά η επαφή θα μεταδοθεί ζωντανά στο YouTube.",
+      "summary_en": "On Friday 4 December at 1500 UTC, members of the Maitland Air Cadet Association in Goderich, Canada, will talk with astronaut Joshua Kutryk, KJ5BFU, aboard the ISS (OR4ISS) via ground station VA3SQN. Downlink is 145.800 MHz FM; the pass is not visible from Europe, but the contact will be livestreamed on YouTube.",
+      "sources": [
+        {
+          "name": "ARISS – Upcoming Contacts",
+          "url": "https://www.ariss.org/upcoming-educational-contacts.html"
+        },
+        {
+          "name": "AMSAT – ARISS schedule",
+          "url": "https://www.amsat.org/amsat/ariss/news/arissnews.txt"
+        }
+      ],
+      "added": "2026-11-29",
+      "slug": "iss-ariss-va3sqn-canada-goderich-ontario-2026"
+    },
     {
       "id": "2026-11-hb0dx",
       "type": "dx",
@@ -1655,8 +1767,8 @@
         "SSB"
       ],
       "qsl": "Club Log OQRS",
-      "summary": "Διεθνής ομάδα με τρεις Έλληνες χειριστές (SV0EG, SV1DAY, SV1GE) μαζί με VK2IR, VK3YP και HB9EB θα εκπέμπει από την Τόνγκα. Η δραστηριότητα ξεκινά με το CQ WW DX CW, οπότε αξίζει να ακούσετε για γνώριμες φωνές από τον Ειρηνικό.",
-      "summary_en": "An international team that includes three Greek operators (SV0EG, SV1DAY, SV1GE) alongside VK2IR, VK3YP and HB9EB will be on the air from Tonga. Activity kicks off with CQ WW DX CW, so listen out for this Pacific operation.",
+      "summary": "Διεθνής ομάδα με τρεις Έλληνες χειριστές (SV0EG, SV1DAY, SV1GE) μαζί με VK2IR, VK3YP και HB9EB θα εκπέμπει από την Τόνγκα. Η δραστηριότητα ξεκινά με το CQ WW DX CW, οπότε αξίζει να ακούσετε για γνώριμες φωνές από τον Ειρηνικό. Η ομάδα έφτασε στην Τόνγκα στις 28 Νοεμβρίου και είναι ήδη QRV.",
+      "summary_en": "An international team that includes three Greek operators (SV0EG, SV1DAY, SV1GE) alongside VK2IR, VK3YP and HB9EB will be on the air from Tonga. Activity kicks off with CQ WW DX CW, so listen out for this Pacific operation. The team arrived in Tonga on 28 November and is already QRV.",
       "sources": [
         {
           "name": "NG3K – Announced DX Operations",
@@ -1665,6 +1777,10 @@
         {
           "name": "DXZone",
           "url": "https://www.dxzone.com/events/dxpedition/a35tv-tonga/"
+        },
+        {
+          "name": "DX-World – A35TV",
+          "url": "https://www.dx-world.net/a35tv-tonga/"
         }
       ],
       "added": "2026-11-16",
