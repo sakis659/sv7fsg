@@ -1,6 +1,94 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "items": [
+    {
+      "id": "2026-12-9a-dx-contest",
+      "type": "contest",
+      "call": "9A DX Contest",
+      "entity": "Contest",
+      "entity_en": "Contest",
+      "start": "2026-12-19",
+      "end": "2026-12-20",
+      "bands": [
+        "160, 80, 40, 20, 15, 10m"
+      ],
+      "modes": [
+        "CW",
+        "SSB"
+      ],
+      "qsl": "",
+      "summary": "Το κροατικό 9A DX Contest διαρκεί 24 ώρες, από Σάββατο 19/12 14:00 UTC έως Κυριακή 20/12 14:00 UTC, σε CW και SSB στις μπάντες 160–10m χωρίς WARC. Οι σταθμοί 9A δίνουν RS(T) και κωδικό νομού, όλοι οι άλλοι RS(T) και ITU zone (η Ελλάδα είναι στη ζώνη 28). Τα logs (Cabrillo) στέλνονται έως 28 Δεκεμβρίου.",
+      "summary_en": "The Croatian 9A DX Contest runs for 24 hours, from Saturday 19 Dec 1400 UTC to Sunday 20 Dec 1400 UTC, on CW and SSB across 160–10m (no WARC). 9A stations send RS(T) plus county code, everyone else sends RS(T) plus ITU zone. Cabrillo logs are due by 28 December.",
+      "sources": [
+        {
+          "name": "DXZone – 9A DX Contest",
+          "url": "https://www.dxzone.com/events/contest/9a-dx-contest/"
+        }
+      ],
+      "added": "2026-12-01",
+      "slug": "9a-dx-contest-2026"
+    },
+    {
+      "id": "2026-12-dutch-xmas-events",
+      "type": "special",
+      "call": "PA26SANTA / PD26XMAS & co.",
+      "entity": "Ολλανδία",
+      "entity_en": "Netherlands",
+      "start": "2026-12-15",
+      "end": "2027-01-05",
+      "approx": true,
+      "bands": [
+        "HF–UHF",
+        "QO-100"
+      ],
+      "modes": [
+        "SSB",
+        "CW",
+        "Digital"
+      ],
+      "qsl": "see QRZ.com",
+      "summary": "Περίπου δώδεκα ολλανδικοί εορταστικοί σταθμοί (PD26XMAS, PE26XMAS, PD26SANTA, PD26HOHOHO, PI26SNOW, PD27HNY κ.ά.) βγαίνουν στον αέρα από 15 Δεκεμβρίου έως 5 Ιανουαρίου, σε HF, VHF/UHF και QO-100, με βραβείο για όποιον κάνει QSO με το 75% των σταθμών. Ο PA26SANTA είναι ήδη ενεργός έως 5/1. Λεπτομέρειες και QSL στη σελίδα QRZ κάθε σταθμού.",
+      "summary_en": "About a dozen Dutch festive stations (PD26XMAS, PE26XMAS, PD26SANTA, PD26HOHOHO, PI26SNOW, PD27HNY and more) will be on the air from 15 December to 5 January on HF, VHF/UHF and QO-100, with an award for working 75% of them. PA26SANTA is already active until 5 January. Check each station's QRZ page for details and QSL.",
+      "sources": [
+        {
+          "name": "HamNieuws",
+          "url": "https://www.hamnieuws.com/hamnieuws/veel-special-event-stations-actief-tijdens-de-feestdagen/"
+        }
+      ],
+      "added": "2026-12-01",
+      "slug": "pa26santa-pd26xmas-co-netherlands-2026"
+    },
+    {
+      "id": "2026-11-so-131-so-132",
+      "type": "satellite",
+      "call": "SO-131 / SO-132",
+      "entity": "Δορυφόροι",
+      "entity_en": "Satellites",
+      "start": "2026-11-15",
+      "end": "",
+      "bands": [
+        "10m, 2m, 70cm"
+      ],
+      "modes": [
+        "FM",
+        "USB"
+      ],
+      "qsl": "",
+      "summary": "Η AMSAT έδωσε επίσημες ονομασίες OSCAR σε δύο νέους μικροδορυφόρους: ο UNNE-1B έγινε SO-131 και ο HADES-L έγινε SO-132. Ο HADES-L έχει πειραματικό αναμεταδότη με uplink USB στα 10 μέτρα και downlink FM στα 70 εκατοστά. Η πλήρης λειτουργία των αναμεταδοτών δεν έχει ακόμη ανακοινωθεί, οπότε αξίζει να παρακολουθείτε τα δελτία της AMSAT.",
+      "summary_en": "AMSAT has given OSCAR designations to two new small satellites: UNNE-1B is now SO-131 and HADES-L is now SO-132. HADES-L carries an experimental transponder with a 10 m USB uplink and a 70 cm FM downlink. Full transponder operation has not been announced yet, so keep an eye on AMSAT bulletins.",
+      "sources": [
+        {
+          "name": "Ria's Ham Shack News (N2RJ)",
+          "url": "https://n2rj.substack.com/p/rias-ham-shack-news-week-of-november"
+        },
+        {
+          "name": "AMSAT News",
+          "url": "https://www.amsat.org/category/amsat-news/"
+        }
+      ],
+      "added": "2026-12-01",
+      "slug": "so-131-so-132-satellites-2026"
+    },
     {
       "id": "2026-12-inorc-contest",
       "type": "contest",
@@ -970,14 +1058,14 @@
       "call": "SV Licence Exams",
       "entity": "Ελλάδα",
       "entity_en": "Greece",
-      "start": "2026-12-11",
+      "start": "2026-12-09",
       "end": "2026-12-18",
       "approx": true,
       "bands": [],
       "modes": [],
       "qsl": "",
-      "summary": "Οι Περιφερειακές Ενότητες ανακοινώνουν τις εξετάσεις για πτυχίο ραδιοερασιτέχνη Κατηγορίας 1 και Εισαγωγικού επιπέδου (Β΄ περίοδος 2026). Στα Τρίκαλα γίνονται στις 11 Δεκεμβρίου, στην Καστοριά στις 14 και 16 Δεκεμβρίου (αιτήσεις έως 4/12) και στο Ηράκλειο στις 18 Δεκεμβρίου (αιτήσεις έως 11/12). Οι αιτήσεις υποβάλλονται ηλεκτρονικά στο radioerasitexnes.gov.gr. Ελέγξτε την ανακοίνωση της δικής σας Περιφέρειας.",
-      "summary_en": "Greek regional authorities are announcing the second 2026 exam session for the Class 1 and Entry-level amateur radio licences. Trikala holds exams on 11 December, Kastoria on 14 and 16 December (applications by 4 Dec) and Heraklion on 18 December (applications by 11 Dec). Applications are filed online at radioerasitexnes.gov.gr; check your own regional announcement.",
+      "summary": "Οι Περιφερειακές Ενότητες ανακοινώνουν τις εξετάσεις για πτυχίο ραδιοερασιτέχνη Κατηγορίας 1 και Εισαγωγικού επιπέδου (Β΄ περίοδος 2026). Στη Μαγνησία γίνονται στις 9 Δεκεμβρίου (αιτήσεις έως 2/12, 13:00), στα Τρίκαλα στις 11 Δεκεμβρίου, στην Καστοριά στις 14 και 16 Δεκεμβρίου (αιτήσεις έως 4/12) και στο Ηράκλειο στις 18 Δεκεμβρίου (αιτήσεις έως 11/12). Οι αιτήσεις υποβάλλονται ηλεκτρονικά στο radioerasitexnes.gov.gr. Ελέγξτε την ανακοίνωση της δικής σας Περιφέρειας.",
+      "summary_en": "Greek regional authorities are announcing the second 2026 exam session for the Class 1 and Entry-level amateur radio licences. Magnesia holds exams on 9 December (applications by 2 Dec, 13:00), Trikala on 11 December, Kastoria on 14 and 16 December (applications by 4 Dec) and Heraklion on 18 December (applications by 11 Dec). Applications are filed online at radioerasitexnes.gov.gr; check your own regional announcement.",
       "sources": [
         {
           "name": "Π.Ε. Καστοριάς",
@@ -990,6 +1078,10 @@
         {
           "name": "Meteora News – Τρίκαλα",
           "url": "https://www.meteoranews.gr/2026/11/anakoinosi-eksetaseon-radioerasitechnon-periodou-2026-stin-trikalon/"
+        },
+        {
+          "name": "Ταχυδρόμος – Μαγνησία",
+          "url": "https://www.taxydromos.gr/magnesia/volos/1392338/exetaseis-radioerasitechnon-stis-9-dekemvrioy-sti-magnisia-mechri-pote-ypovallontai-oi-aitiseis/"
         }
       ],
       "added": "2026-11-23",
