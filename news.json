@@ -1,6 +1,125 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "items": [
+    {
+      "id": "2026-12-c93pa",
+      "type": "dx",
+      "call": "C93PA",
+      "entity": "Μοζαμβίκη",
+      "entity_en": "Mozambique",
+      "start": "2026-12-02",
+      "end": "2027-01-31",
+      "approx": true,
+      "bands": [
+        "160–6m"
+      ],
+      "modes": [
+        "CW",
+        "SSB",
+        "FT8",
+        "RTTY"
+      ],
+      "qsl": "LoTW, direct via home call",
+      "summary": "Ο Johannes, PA5X, θα βρίσκεται στη Μοζαμβίκη μέχρι περίπου το τέλος Ιανουαρίου 2027 και θα βγαίνει στον αέρα ως C93PA όποτε του το επιτρέπει ο χρόνος. Σκοπεύει να καλύψει από 160 έως 6 μέτρα σε CW, SSB, FT8 και RTTY, οπότε υπάρχει καλή ευκαιρία για ένα σπάνιο αφρικανικό DXCC. Η ακριβής ημερομηνία έναρξης δεν έχει ανακοινωθεί.",
+      "summary_en": "Johannes, PA5X, will be in Mozambique until roughly the end of January 2027 and plans to operate as C93PA whenever time allows. He intends to cover 160 to 6 metres on CW, SSB, FT8 and RTTY, a good chance at a less common African entity. The exact start date has not been announced.",
+      "sources": [
+        {
+          "name": "DX-World – C93PA",
+          "url": "https://www.dx-world.net/c93pa-mozambique/"
+        }
+      ],
+      "added": "2026-12-02",
+      "slug": "c93pa-mozambique-2026"
+    },
+    {
+      "id": "2026-12-ariss-dublin",
+      "type": "satellite",
+      "call": "ISS – ARISS (EI1ISS)",
+      "entity": "Ιρλανδία – Δουβλίνο",
+      "entity_en": "Ireland – Dublin",
+      "start": "2026-12-10",
+      "end": "2026-12-10",
+      "bands": [
+        "2m"
+      ],
+      "modes": [
+        "FM"
+      ],
+      "qsl": "",
+      "summary": "Την Πέμπτη 10 Δεκεμβρίου στις 12:02 UTC, μαθήτριες του Saint Colmcille's Girls National School στο Δουβλίνο θα κάνουν απευθείας επαφή με τον αστροναύτη Luke Delaney, KJ5PPF, στον ISS μέσω του σταθμού EI1ISS. Το downlink του ISS είναι στα 145.800 MHz FM· από την Ελλάδα η διέλευση θα είναι χαμηλά στον ορίζοντα, αν φανεί καθόλου, αλλά αξίζει μια ακρόαση.",
+      "summary_en": "On Thursday 10 December at 1202 UTC, pupils of Saint Colmcille's Girls National School in Dublin will hold a direct contact with astronaut Luke Delaney, KJ5PPF, aboard the ISS via ground station EI1ISS. The ISS downlink is 145.800 MHz FM; from south-east Europe the pass will be low on the horizon at best, but it may be worth a listen.",
+      "sources": [
+        {
+          "name": "ARISS – Upcoming Contacts",
+          "url": "https://www.ariss.org/upcoming-educational-contacts.html"
+        }
+      ],
+      "added": "2026-12-02",
+      "slug": "iss-ariss-ei1iss-ireland-dublin-2026"
+    },
+    {
+      "id": "2026-12-ok-dx-rtty",
+      "type": "contest",
+      "call": "OK DX RTTY Contest",
+      "entity": "Contest",
+      "entity_en": "Contest",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "bands": [
+        "80, 40, 20, 15, 10m"
+      ],
+      "modes": [
+        "RTTY"
+      ],
+      "qsl": "",
+      "summary": "Το τσέχικο OK DX RTTY Contest γίνεται το Σάββατο 19 Δεκεμβρίου, από 00:00 έως 23:59 UTC, μόνο σε RTTY στις μπάντες 80, 40, 20, 15 και 10m. Η ανταλλαγή είναι RST και CQ zone (η Ελλάδα είναι στη ζώνη 20). Τα logs στέλνονται έως 25 Δεκεμβρίου.",
+      "summary_en": "The Czech OK DX RTTY Contest runs on Saturday 19 December from 0000 to 2359 UTC, RTTY only, on 80, 40, 20, 15 and 10m. The exchange is RST plus CQ zone. Logs are due by 25 December.",
+      "sources": [
+        {
+          "name": "DXZone – OK DX RTTY Contest",
+          "url": "https://www.dxzone.com/events/contest/ok-dx-rtty-contest/"
+        },
+        {
+          "name": "OK DX RTTY – Rules",
+          "url": "http://okrtty.crk.cz/index.php?page=english"
+        }
+      ],
+      "added": "2026-12-02",
+      "slug": "ok-dx-rtty-contest-2026"
+    },
+    {
+      "id": "2026-11-kc4-w1wcn",
+      "type": "dx",
+      "call": "KC4/W1WCN",
+      "entity": "Ανταρκτική – McMurdo (IOTA AN-011)",
+      "entity_en": "Antarctica – McMurdo Station (IOTA AN-011)",
+      "start": "2026-11-15",
+      "end": "2027-03-31",
+      "approx": true,
+      "bands": [
+        "20, 15, 10m"
+      ],
+      "modes": [
+        "SSB",
+        "CW",
+        "FT8"
+      ],
+      "qsl": "LoTW, eQSL",
+      "summary": "Ο Joe, W1WCN, εργάζεται στον αμερικανικό σταθμό McMurdo της Ανταρκτικής έως τον Μάρτιο του 2027 και θα εκπέμπει ως KC4/W1WCN στον ελεύθερο χρόνο του. Αναμένεται στα 20, 15 και 10 μέτρα με SSB, CW και FT8, χωρίς σταθερό πρόγραμμα. Καλή ευκαιρία για Ανταρκτική από την Ελλάδα όσο τα 10–15m είναι ανοιχτά.",
+      "summary_en": "Joe, W1WCN, is working at the US McMurdo Station in Antarctica until March 2027 and will operate as KC4/W1WCN in his spare time. Expect him on 20, 15 and 10 metres with SSB, CW and FT8, with no fixed schedule. A good chance for an Antarctic contact while the higher bands are open.",
+      "sources": [
+        {
+          "name": "WAP Antarctic Bulletin (VA3RJ)",
+          "url": "https://qsl.net/va3rj/antarctic.html"
+        },
+        {
+          "name": "425 DX News – Calendar",
+          "url": "https://www.425dxn.org/index.php?op=wcal"
+        }
+      ],
+      "added": "2026-12-02",
+      "slug": "kc4-w1wcn-antarctica-mcmurdo-station-2026"
+    },
     {
       "id": "2026-12-9a-dx-contest",
       "type": "contest",
@@ -1990,8 +2109,8 @@
         "SSB"
       ],
       "qsl": "Club Log OQRS",
-      "summary": "Διεθνής ομάδα με τρεις Έλληνες χειριστές (SV0EG, SV1DAY, SV1GE) μαζί με VK2IR, VK3YP και HB9EB θα εκπέμπει από την Τόνγκα. Η δραστηριότητα ξεκινά με το CQ WW DX CW, οπότε αξίζει να ακούσετε για γνώριμες φωνές από τον Ειρηνικό. Η ομάδα έφτασε στην Τόνγκα στις 28 Νοεμβρίου και είναι ήδη QRV.",
-      "summary_en": "An international team that includes three Greek operators (SV0EG, SV1DAY, SV1GE) alongside VK2IR, VK3YP and HB9EB will be on the air from Tonga. Activity kicks off with CQ WW DX CW, so listen out for this Pacific operation. The team arrived in Tonga on 28 November and is already QRV.",
+      "summary": "Διεθνής ομάδα με τρεις Έλληνες χειριστές (SV0EG, SV1DAY, SV1GE) μαζί με VK2IR, VK3YP και HB9EB θα εκπέμπει από την Τόνγκα. Η δραστηριότητα ξεκινά με το CQ WW DX CW, οπότε αξίζει να ακούσετε για γνώριμες φωνές από τον Ειρηνικό. Η ομάδα έφτασε στην Τόνγκα στις 28 Νοεμβρίου και είναι ήδη QRV. Στις 1 Δεκεμβρίου η ομάδα είχε ήδη περίπου 9.000 QSO και είχε ανοίξει και στα 80/160m.",
+      "summary_en": "An international team that includes three Greek operators (SV0EG, SV1DAY, SV1GE) alongside VK2IR, VK3YP and HB9EB will be on the air from Tonga. Activity kicks off with CQ WW DX CW, so listen out for this Pacific operation. The team arrived in Tonga on 28 November and is already QRV. By 1 December the team had about 9,000 QSOs in the log and was also on 80 and 160m.",
       "sources": [
         {
           "name": "NG3K – Announced DX Operations",
