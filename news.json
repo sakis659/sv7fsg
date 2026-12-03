@@ -1,6 +1,67 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "items": [
+    {
+      "id": "2026-11-pj7uk",
+      "type": "dx",
+      "call": "PJ7UK",
+      "entity": "Άγιος Μαρτίνος (ολλανδικό τμήμα)",
+      "entity_en": "Sint Maarten",
+      "start": "2026-11-28",
+      "end": "2026-12-06",
+      "bands": [
+        "40–6m"
+      ],
+      "modes": [
+        "SSB",
+        "CW",
+        "FT8"
+      ],
+      "qsl": "N0UK, LoTW, Club Log OQRS",
+      "summary": "Ο Chris N0UK είναι ενεργός από το ολλανδικό τμήμα του νησιού Άγιος Μαρτίνος ως PJ7UK μέχρι τις 6 Δεκεμβρίου. Δουλεύει από τα 40 ως τα 6 μέτρα σε SSB, CW και FT8, μια καλή ευκαιρία για τη χώρα PJ7 παράλληλα με το TO9W από το γαλλικό τμήμα.",
+      "summary_en": "Chris N0UK is active from Sint Maarten as PJ7UK until 6 December. He operates 40–6m on SSB, CW and FT8, a good chance for PJ7 while TO9W is also on the air from the French side of the island.",
+      "sources": [
+        {
+          "name": "DX-World – PJ7UK",
+          "url": "https://www.dx-world.net/pj7uk-sint-maarten/"
+        },
+        {
+          "name": "NG3K ADXO",
+          "url": "https://www.ng3k.com/misc/adxo.html"
+        }
+      ],
+      "added": "2026-12-03",
+      "slug": "pj7uk-sint-maarten-2026"
+    },
+    {
+      "id": "2026-12-sx67a",
+      "type": "special",
+      "call": "SX67A",
+      "entity": "Ελλάδα – αντιτορπιλικό «Αδρίας» (L-67)",
+      "entity_en": "Greece – destroyer HS Adrias (L-67)",
+      "start": "",
+      "end": "",
+      "approx": false,
+      "bands": [
+        "HF"
+      ],
+      "modes": [],
+      "qsl": "RAAG award",
+      "summary": "Ομάδα ραδιοερασιτεχνών εκπέμπει με το ειδικό διακριτικό SX67A για την επέτειο της θρυλικής επιστροφής του αντιτορπιλικού «Αδρίας» (L-67) στην Αλεξάνδρεια, όπου έφτασε χωρίς πλώρη στις 6 Δεκεμβρίου 1943. Συνοδεύεται από δίπλωμα της ΕΕΡ· ημερομηνίες, μπάντες και όροι στη σελίδα της ΕΕΡ.",
+      "summary_en": "A team is on the air with special call SX67A to commemorate the legendary return of the Greek destroyer Adrias (L-67) to Alexandria, which she reached without her bow on 6 December 1943. An award from RAAG is available; see the RAAG page for dates, bands and rules.",
+      "sources": [
+        {
+          "name": "RAAG – SX67A Award",
+          "url": "https://raag.org/sx67a-award/"
+        },
+        {
+          "name": "Wikipedia – Adrias (L67)",
+          "url": "https://en.wikipedia.org/wiki/Greek_destroyer_Adrias_(L67)"
+        }
+      ],
+      "added": "2026-12-03",
+      "slug": "sx67a-greece-destroyer-hs-adrias-2026"
+    },
     {
       "id": "2026-12-c93pa",
       "type": "dx",
@@ -930,24 +991,28 @@
       "call": "VU4DX",
       "entity": "Νήσοι Ανταμάν (IOTA AS-001)",
       "entity_en": "Andaman Islands (IOTA AS-001)",
-      "start": "2026-12-17",
-      "end": "2026-12-30",
-      "approx": true,
+      "start": "2027-01-09",
+      "end": "2027-01-17",
+      "approx": false,
       "bands": [
-        "HF"
+        "160–10m (low-band focus)"
       ],
       "modes": [],
-      "qsl": "VU2RS OQRS",
-      "summary": "Μεγάλη διεθνής DXpedition από το Port Blair των Νήσων Ανταμάν, παράλληλα με το 49ο συνέδριο SEANET (με ειδικό σήμα VU4SEA). Οι ημερομηνίες 17–30/12 δεν είναι ακόμη οριστικές, καθώς ορισμένοι κατάλογοι δίνουν και Ιανουάριο 2027· τα VU4 είναι από τις πιο ζητούμενες χώρες της Ασίας.",
-      "summary_en": "International DXpedition from Port Blair, Andaman Islands, alongside the 49th SEANET Convention. Dates are not yet final; some listings show January 2027.",
+      "qsl": "VU2RS",
+      "summary": "Η DXpedition της DX India Foundation στο Port Blair των Νήσων Ανταμάν μετατέθηκε για τις 9–17 Ιανουαρίου 2027, λόγω πένθους στην οικογένεια της επικεφαλής Sara VU2RS. Η ομάδα θα έχει τρεις σταθμούς με έμφαση στα 160, 80 και 40 μέτρα, ενώ θα συμμετέχουν και τέσσερις νέοι χειριστές· το VU4 είναι από τις πιο ζητούμενες χώρες της Ασίας.",
+      "summary_en": "The DX India Foundation DXpedition to Port Blair, Andaman Islands, has been moved to 9–17 January 2027 following a bereavement in team leader Sara VU2RS's family. Three stations will be on the air with extra emphasis on 160, 80 and 40m, and four young operators will join the team.",
       "sources": [
         {
-          "name": "DX-World – VU4 DXpedition",
-          "url": "https://www.dx-world.net/vu4-dxpedition/"
+          "name": "DX-World – VU4DX",
+          "url": "https://www.dx-world.net/vu4dx-andaman-islands/"
         },
         {
-          "name": "CQ.sk",
-          "url": "https://cq.sk/en/vu4r/"
+          "name": "DX India Foundation – VU4DX",
+          "url": "https://www.dxindia.in/vu4-2026.html"
+        },
+        {
+          "name": "NG3K ADXO",
+          "url": "https://www.ng3k.com/misc/adxo.html"
         }
       ],
       "added": "2026-11-24",
