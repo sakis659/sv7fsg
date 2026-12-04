@@ -1,6 +1,151 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "items": [
+    {
+      "id": "2026-12-kc4usv",
+      "type": "dx",
+      "call": "KC4USV / KC4/KL5SE",
+      "entity": "Ανταρκτική – Windless Bight (IOTA AN-016)",
+      "entity_en": "Antarctica – Windless Bight (IOTA AN-016)",
+      "start": "2026-11-15",
+      "end": "2027-01-31",
+      "approx": true,
+      "bands": [
+        "20m",
+        "80m"
+      ],
+      "modes": [],
+      "qsl": "Home call",
+      "summary": "Ο Andrew, KL5SE, βρίσκεται από τα μέσα Νοεμβρίου στο Windless Bight της Ανταρκτικής και βγαίνει ως KC4/KL5SE με FT-710 και σύρμα για τα 80m, ενώ όποτε μπορεί χειρίζεται και τον σταθμό KC4USV του McMurdo. Μέχρι στιγμής δουλεύει κυρίως JA, VK, ZL και Βόρεια Αμερική, οπότε από την Ελλάδα χρειάζεται υπομονή και καλή διάδοση. Αργότερα θα μετακινηθεί και σε άλλες κατασκηνώσεις πεδίου. Η ημερομηνία λήξης είναι ενδεικτική.",
+      "summary_en": "Andrew, KL5SE, has been at Windless Bight in Antarctica since mid-November, operating as KC4/KL5SE with an FT-710 and an 80m wire, and also running the McMurdo station KC4USV when time allows. So far he has mostly worked JA, VK, ZL and North America, so Europe will need patience and good propagation. He plans to move on to other field camps later in the season. The end date is only indicative.",
+      "sources": [
+        {
+          "name": "DX-World – KC4/KL5SE & KC4USV",
+          "url": "https://www.dx-world.net/kc4-kl5se-kc4usv-antarctica/"
+        }
+      ],
+      "added": "2026-12-04",
+      "slug": "kc4usv-kc4-kl5se-antarctica-windless-bight-2026"
+    },
+    {
+      "id": "2026-12-z21mz",
+      "type": "dx",
+      "call": "Z21MZ / Z21MY",
+      "entity": "Ζιμπάμπουε",
+      "entity_en": "Zimbabwe",
+      "start": "2026-12-03",
+      "end": "2027-01-31",
+      "approx": true,
+      "bands": [
+        "HF"
+      ],
+      "modes": [],
+      "qsl": "Z21MZ via A2NEW (QRZ.com)",
+      "summary": "Δύο δραστηριότητες από τη Ζιμπάμπουε: ο Dumie, ZS6ND, είναι ήδη εκεί ως Z21MY με δίπολο σε διάφορες μπάντες και θα μείνει ως τα τέλη Ιανουαρίου. Ο John, A2NEW, πήρε το διακριτικό Z21MZ και σχεδιάζει να βγει από τα τέλη Δεκεμβρίου ως τις αρχές Ιανουαρίου από πολλά grid squares, με ημερομηνίες ακόμη ενδεικτικές.",
+      "summary_en": "Two operations from Zimbabwe: Dumie, ZS6ND, is already there as Z21MY with a dipole on various bands and will stay until the end of January. John, A2NEW, has been issued Z21MZ and plans to be active from several grid squares from late December into early January; his dates are still tentative.",
+      "sources": [
+        {
+          "name": "DX-World – Z21MZ",
+          "url": "https://www.dx-world.net/z21mz-zimbabwe/"
+        },
+        {
+          "name": "DX-World – Z21MY",
+          "url": "https://www.dx-world.net/z21my-zimbabwe/"
+        }
+      ],
+      "added": "2026-12-04",
+      "slug": "z21mz-z21my-zimbabwe-2026"
+    },
+    {
+      "id": "2026-12-au2jcb",
+      "type": "special",
+      "call": "AU2JCB",
+      "entity": "Ινδία – επέτειος J.C. Bose",
+      "entity_en": "India – J.C. Bose anniversary",
+      "start": "2026-11-28",
+      "end": "2026-12-15",
+      "approx": true,
+      "bands": [
+        "80/40/20/15/10m"
+      ],
+      "modes": [
+        "SSB"
+      ],
+      "qsl": "Direct to VU2DSI",
+      "summary": "Ο Datta, VU2DSI, εκπέμπει ξανά με το σπάνιο πρόθεμα AU2JCB ως τις 15 Δεκεμβρίου, τιμώντας τα γενέθλια του Ινδού πρωτοπόρου της ραδιοφωνίας Jagadish Chandra Bose. Είναι ενεργός σε SSB στα 80, 40, 20, 15 και 10 μέτρα· ένα καλό «πρόθεμα» για όσους κυνηγούν WPX.",
+      "summary_en": "Datta, VU2DSI, is back on the air with the rare AU2JCB prefix until 15 December, honouring the birthday of Indian radio pioneer Jagadish Chandra Bose. He operates SSB on 80, 40, 20, 15 and 10m, a nice one for WPX prefix hunters.",
+      "sources": [
+        {
+          "name": "425 DX News #1856",
+          "url": "https://swarl.org/news/2026-11-28/425-dx-news-1856"
+        },
+        {
+          "name": "AR Newsline – AU2JCB",
+          "url": "https://www.arnewsline.org/news-text/2025/12/5/indian-special-event-is-a-tribute-and-an-experiment"
+        }
+      ],
+      "added": "2026-12-04",
+      "slug": "au2jcb-india-j-c-bose-anniversary-2026"
+    },
+    {
+      "id": "2027-01-t88sm",
+      "type": "dx",
+      "call": "T88SM",
+      "entity": "Παλάου – Koror",
+      "entity_en": "Palau – Koror",
+      "start": "2027-01-08",
+      "end": "2027-01-14",
+      "bands": [
+        "160–6m"
+      ],
+      "modes": [
+        "CW",
+        "SSB",
+        "AM",
+        "FM"
+      ],
+      "qsl": "JA6EGL",
+      "summary": "Ο JA6EGL θα βρίσκεται στο Koror του Παλάου από 8 έως 14 Ιανουαρίου και θα εκπέμπει ως T88SM από τα 160 ως τα 6 μέτρα. Δουλεύει CW και SSB, αλλά και AM/FM, οπότε αξίζει να τον αναζητήσετε κυρίως στα πρωινά ανοίγματα προς τον Ειρηνικό.",
+      "summary_en": "JA6EGL will be in Koror, Palau, from 8 to 14 January, operating as T88SM on 160–6m. He plans CW and SSB as well as AM and FM; from Europe the morning openings towards the Pacific are the best bet.",
+      "sources": [
+        {
+          "name": "NG3K – Announced DX Operations",
+          "url": "https://www.ng3k.com/misc/adxo.html"
+        }
+      ],
+      "added": "2026-12-04",
+      "slug": "t88sm-palau-koror-2027"
+    },
+    {
+      "id": "2026-12-ariss-airdrie",
+      "type": "satellite",
+      "call": "ISS – ARISS (AB1OC)",
+      "entity": "Καναδάς – Airdrie, Αλμπέρτα",
+      "entity_en": "Canada – Airdrie, Alberta",
+      "start": "2026-12-11",
+      "end": "2026-12-11",
+      "bands": [
+        "2m"
+      ],
+      "modes": [
+        "FM"
+      ],
+      "qsl": "",
+      "summary": "Την Παρασκευή 11 Δεκεμβρίου στις 17:31 UTC, μαθητές του CW Perry School στο Airdrie της Αλμπέρτα θα μιλήσουν με τον Καναδό αστροναύτη Joshua Kutryk, KJ5BFU, στον ISS (NA1SS). Η επαφή γίνεται με telebridge μέσω του σταθμού AB1OC, οπότε η διέλευση δεν θα είναι πάνω από την Ελλάδα· το downlink είναι στα 145.800 MHz FM.",
+      "summary_en": "On Friday 11 December at 1731 UTC, students of CW Perry School in Airdrie, Alberta, will talk with Canadian astronaut Joshua Kutryk, KJ5BFU, aboard the ISS (NA1SS). It is a telebridge contact via ground station AB1OC, so the pass will not be over Europe; the downlink is 145.800 MHz FM.",
+      "sources": [
+        {
+          "name": "ARISS – Upcoming Contacts",
+          "url": "https://www.ariss.org/upcoming-educational-contacts.html"
+        },
+        {
+          "name": "AMSAT – ARISS schedule",
+          "url": "https://www.amsat.org/amsat/ariss/news/arissnews.txt"
+        }
+      ],
+      "added": "2026-12-04",
+      "slug": "iss-ariss-ab1oc-canada-airdrie-alberta-2026"
+    },
     {
       "id": "2026-11-pj7uk",
       "type": "dx",
@@ -2164,7 +2309,7 @@
       "entity": "Τόνγκα",
       "entity_en": "Tonga",
       "start": "2026-11-28",
-      "end": "2026-12-04",
+      "end": "2026-12-03",
       "bands": [
         "160–6m"
       ],
@@ -2174,8 +2319,8 @@
         "SSB"
       ],
       "qsl": "Club Log OQRS",
-      "summary": "Διεθνής ομάδα με τρεις Έλληνες χειριστές (SV0EG, SV1DAY, SV1GE) μαζί με VK2IR, VK3YP και HB9EB θα εκπέμπει από την Τόνγκα. Η δραστηριότητα ξεκινά με το CQ WW DX CW, οπότε αξίζει να ακούσετε για γνώριμες φωνές από τον Ειρηνικό. Η ομάδα έφτασε στην Τόνγκα στις 28 Νοεμβρίου και είναι ήδη QRV. Στις 1 Δεκεμβρίου η ομάδα είχε ήδη περίπου 9.000 QSO και είχε ανοίξει και στα 80/160m.",
-      "summary_en": "An international team that includes three Greek operators (SV0EG, SV1DAY, SV1GE) alongside VK2IR, VK3YP and HB9EB will be on the air from Tonga. Activity kicks off with CQ WW DX CW, so listen out for this Pacific operation. The team arrived in Tonga on 28 November and is already QRV. By 1 December the team had about 9,000 QSOs in the log and was also on 80 and 160m.",
+      "summary": "Διεθνής ομάδα με τρεις Έλληνες χειριστές (SV0EG, SV1DAY, SV1GE) μαζί με VK2IR, VK3YP και HB9EB θα εκπέμπει από την Τόνγκα. Η δραστηριότητα ξεκινά με το CQ WW DX CW, οπότε αξίζει να ακούσετε για γνώριμες φωνές από τον Ειρηνικό. Η ομάδα έφτασε στην Τόνγκα στις 28 Νοεμβρίου και είναι ήδη QRV. Στις 1 Δεκεμβρίου η ομάδα είχε ήδη περίπου 9.000 QSO και είχε ανοίξει και στα 80/160m. Η ομάδα έκλεισε (QRT) στις 3 Δεκεμβρίου στις 18:00 UTC.",
+      "summary_en": "An international team that includes three Greek operators (SV0EG, SV1DAY, SV1GE) alongside VK2IR, VK3YP and HB9EB will be on the air from Tonga. Activity kicks off with CQ WW DX CW, so listen out for this Pacific operation. The team arrived in Tonga on 28 November and is already QRV. By 1 December the team had about 9,000 QSOs in the log and was also on 80 and 160m. The team went QRT on 3 December at 1800 UTC.",
       "sources": [
         {
           "name": "NG3K – Announced DX Operations",
