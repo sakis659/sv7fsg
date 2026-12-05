@@ -1,6 +1,147 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "items": [
+    {
+      "id": "2026-12-jd1bmh",
+      "type": "dx",
+      "call": "JD1BMH",
+      "entity": "Ογκασαουάρα (Ιαπωνία)",
+      "entity_en": "Ogasawara (Japan)",
+      "start": "2026-12-23",
+      "end": "2027-01-01",
+      "bands": [
+        "40–10m"
+      ],
+      "modes": [
+        "CW",
+        "SSB",
+        "RTTY"
+      ],
+      "qsl": "",
+      "summary": "Ο Harry, JG7PSJ, επιστρέφει στα νησιά Ογκασαουάρα και θα είναι QRV ως JD1BMH από 23 Δεκεμβρίου έως 1 Ιανουαρίου, στα 40–10m με CW, SSB και RTTY. Το JD1/Ogasawara είναι ζητούμενο από την Ελλάδα· δοκιμάστε τα πρωινά ανοίγματα προς την Άπω Ανατολή στα 20 και 15m. Ενημερώσεις δίνει στο X και στη σελίδα του.",
+      "summary_en": "Harry, JG7PSJ, heads back to the Ogasawara islands and will be QRV as JD1BMH from 23 December to 1 January on 40–10m, CW, SSB and RTTY. Ogasawara is a wanted one from Europe; look for him on the morning openings to the Far East on 20 and 15m. Updates are posted on X and his own web page.",
+      "sources": [
+        {
+          "name": "DX-World – JD1BMH",
+          "url": "https://www.dx-world.net/jd1bmh-ogasawara/"
+        }
+      ],
+      "added": "2026-12-05",
+      "slug": "jd1bmh-ogasawara-2026"
+    },
+    {
+      "id": "2027-01-v51wh",
+      "type": "dx",
+      "call": "V51WH / V55Y",
+      "entity": "Ναμίμπια",
+      "entity_en": "Namibia",
+      "start": "2027-01-04",
+      "end": "2027-04-23",
+      "approx": true,
+      "bands": [
+        "160–6m incl. 60m"
+      ],
+      "modes": [],
+      "qsl": "DK2WH",
+      "summary": "Ο Gunter, DK2WH, θα βρίσκεται ξανά σε φάρμα κοντά στην Omaruru της Ναμίμπιας από τις αρχές Ιανουαρίου έως 23 Απριλίου. Θα δουλεύει ως V51WH σε 160–6m (και 60m) με beam σε ιστό 15 μέτρων, και ως V55Y στα contests. Η ακριβής ημέρα έναρξης δεν έχει ανακοινωθεί.",
+      "summary_en": "Gunter, DK2WH, returns to a farm near Omaruru, Namibia, from early January until 23 April. He will sign V51WH on 160–6m (including 60m) with a beam on a 15 m mast, and V55Y in contests. The exact start day has not been announced.",
+      "sources": [
+        {
+          "name": "DX-World – V51WH & V55Y",
+          "url": "https://www.dx-world.net/v51wh-v55y-namibia/"
+        }
+      ],
+      "added": "2026-12-05",
+      "slug": "v51wh-v55y-namibia-2027"
+    },
+    {
+      "id": "2027-01-8p9cb",
+      "type": "dx",
+      "call": "8P9CB",
+      "entity": "Μπαρμπάντος",
+      "entity_en": "Barbados",
+      "start": "2027-01-09",
+      "end": "2027-01-21",
+      "bands": [
+        "20–10m"
+      ],
+      "modes": [
+        "SSB",
+        "CW"
+      ],
+      "qsl": "LoTW, direct to WA7RAR",
+      "summary": "Ο WA7RAR θα εκπέμπει από το Μπαρμπάντος ως 8P9CB από 9 έως 21 Ιανουαρίου, στα 20–10m με SSB και CW. Από την Ελλάδα οι καλύτερες ευκαιρίες είναι τα απογεύματα στα 15 και 10m. QSL μέσω LoTW ή direct.",
+      "summary_en": "WA7RAR will operate from Barbados as 8P9CB from 9 to 21 January on 20–10m, SSB and CW. From Greece the best chances are afternoon openings on 15 and 10m. QSL via LoTW or direct.",
+      "sources": [
+        {
+          "name": "NG3K – Announced DX Operations",
+          "url": "https://www.ng3k.com/Misc/adxo.html"
+        }
+      ],
+      "added": "2026-12-05",
+      "slug": "8p9cb-barbados-2027"
+    },
+    {
+      "id": "2026-12-stew-perry",
+      "type": "contest",
+      "call": "Stew Perry Topband Challenge",
+      "entity": "Contest",
+      "entity_en": "Contest",
+      "start": "2026-12-26",
+      "end": "2026-12-27",
+      "bands": [
+        "160m"
+      ],
+      "modes": [
+        "CW"
+      ],
+      "qsl": "",
+      "summary": "Το Stew Perry Topband Challenge γίνεται από Σάββατο 26/12 15:00 UTC έως Κυριακή 27/12 15:00 UTC, μόνο στα 160 μέτρα CW. Η ανταλλαγή είναι απλώς το locator 4 χαρακτήρων (π.χ. KM17) και οι πόντοι μετρούν ανάλογα με την απόσταση, άρα κάθε μακρινό QSO αξίζει. Καλή ευκαιρία για όσους δοκιμάζουν κεραία για topband.",
+      "summary_en": "The Stew Perry Topband Challenge runs from Saturday 26 Dec 1500 UTC to Sunday 27 Dec 1500 UTC, 160 m CW only. The exchange is just your 4-character grid square and points scale with distance, so every long-haul QSO counts. A good excuse to test a topband antenna.",
+      "sources": [
+        {
+          "name": "Stew Perry Topband Challenge",
+          "url": "https://www.kkn.net/stew/"
+        },
+        {
+          "name": "ARRL – Contest Corral December 2026 (PDF)",
+          "url": "https://www.arrl.org/files/file/Contest%20Corral/2026/December%202026%20Corral.pdf"
+        }
+      ],
+      "added": "2026-12-05",
+      "slug": "stew-perry-topband-challenge-2026"
+    },
+    {
+      "id": "2026-12-yota-contest",
+      "type": "contest",
+      "call": "YOTA Contest (December round)",
+      "entity": "Contest",
+      "entity_en": "Contest",
+      "start": "2026-12-28",
+      "end": "2026-12-28",
+      "bands": [
+        "80, 40, 20, 15, 10m"
+      ],
+      "modes": [
+        "CW",
+        "SSB"
+      ],
+      "qsl": "",
+      "summary": "Ο τελευταίος γύρος της χρονιάς του YOTA Contest γίνεται τη Δευτέρα 28 Δεκεμβρίου, 10:00–21:59 UTC, σε CW και SSB στα 80–10m. Η ανταλλαγή είναι RS(T) και η ηλικία του χειριστή, και τα QSO με νεότερους χειριστές δίνουν περισσότερους πόντους. Ταιριάζει με το December YOTA Month, καλή αφορμή να μπουν στον αέρα και νέοι Έλληνες ραδιοερασιτέχνες.",
+      "summary_en": "The year's final round of the YOTA Contest takes place on Monday 28 December, 1000–2159 UTC, CW and SSB on 80–10m. The exchange is RS(T) plus the operator's age, and contacts with younger operators score more. It fits nicely with December YOTA Month and is a good reason to get young operators on the air.",
+      "sources": [
+        {
+          "name": "Ham YOTA – YOTA Contest",
+          "url": "https://www.ham-yota.com/yota-contest"
+        },
+        {
+          "name": "ARRL – Contest Corral December 2026 (PDF)",
+          "url": "https://www.arrl.org/files/file/Contest%20Corral/2026/December%202026%20Corral.pdf"
+        }
+      ],
+      "added": "2026-12-05",
+      "slug": "yota-contest-december-round-2026"
+    },
     {
       "id": "2026-12-kc4usv",
       "type": "dx",
@@ -1209,11 +1350,12 @@
         "10m"
       ],
       "modes": [
-        "CW"
+        "CW",
+        "SSB"
       ],
       "qsl": "",
-      "summary": "Από Σάββατο 12/12 00:00 UTC έως Κυριακή 13/12 23:59 UTC, μόνο στα 10 μέτρα. Οι σταθμοί DX δίνουν RST και αύξοντα αριθμό· με τον ήλιο ακόμη ενεργό, τα 10m μπορεί να ανοίξουν καλά προς την Αμερική.",
-      "summary_en": "From Saturday 12 Dec 0000 UTC to Sunday 13 Dec 2359 UTC, 10 metres only. DX stations send RST plus serial number; with the sun still active, 10m may open well towards the Americas.",
+      "summary": "Από Σάββατο 12/12 00:00 UTC έως Κυριακή 13/12 23:59 UTC, μόνο στα 10 μέτρα, σε CW και SSB. Οι σταθμοί DX δίνουν RST και αύξοντα αριθμό· με τον ήλιο ακόμη ενεργό, τα 10m μπορεί να ανοίξουν καλά προς την Αμερική.",
+      "summary_en": "From Saturday 12 Dec 0000 UTC to Sunday 13 Dec 2359 UTC, 10 metres only, CW and SSB. DX stations send RST plus serial number; with the sun still active, 10m may open well towards the Americas.",
       "sources": [
         {
           "name": "ARRL – 10 Meter Contest",
