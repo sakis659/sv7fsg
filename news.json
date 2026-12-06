@@ -1,6 +1,121 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "items": [
+    {
+      "id": "2026-12-vp8dpd",
+      "type": "dx",
+      "call": "VP8DPD",
+      "entity": "Νήσοι Φόκλαντ",
+      "entity_en": "Falkland Islands",
+      "start": "2026-12-14",
+      "end": "2027-01-20",
+      "bands": [
+        "40–10m"
+      ],
+      "modes": [
+        "SSB",
+        "FT8"
+      ],
+      "qsl": "LoTW",
+      "summary": "Ο G3WIP θα δουλεύει από το Στάνλεϊ των Φόκλαντ ως VP8DPD από 14 Δεκεμβρίου έως 20 Ιανουαρίου, στα 40–10m με SSB και FT8. Μαζί με τους VP8TAA, VP8TAB και VP8THW, οι γιορτές θα έχουν αρκετή κίνηση από τα Φόκλαντ· από την Ελλάδα ψάξτε τα απογευματινά ανοίγματα προς Νότια Αμερική στα 20 και 15m.",
+      "summary_en": "G3WIP will be active from Stanley in the Falklands as VP8DPD from 14 December to 20 January, on 40–10m with SSB and FT8. Together with VP8TAA, VP8TAB and VP8THW, there will be plenty of Falklands activity over the holidays; from Europe, try the afternoon openings to South America on 20 and 15m.",
+      "sources": [
+        {
+          "name": "NG3K – Announced DX Operations",
+          "url": "https://www.ng3k.com/misc/adxo.html"
+        }
+      ],
+      "added": "2026-12-06",
+      "slug": "vp8dpd-falkland-islands-2026"
+    },
+    {
+      "id": "2027-01-vp8tog",
+      "type": "dx",
+      "call": "VP8TOG",
+      "entity": "Νήσοι Φόκλαντ",
+      "entity_en": "Falkland Islands",
+      "start": "2027-01-10",
+      "end": "2027-10-17",
+      "bands": [
+        "40m",
+        "20m",
+        "15m",
+        "10m"
+      ],
+      "modes": [
+        "SSB",
+        "FT8"
+      ],
+      "qsl": "Club Log OQRS, LoTW",
+      "summary": "Ο Αργεντινός LU2DUR θα ζει για περίπου εννέα μήνες στο Ανατολικό Φόκλαντ και θα είναι QRV ως VP8TOG από 10 Ιανουαρίου έως 17 Οκτωβρίου 2027. Θα δουλεύει κυρίως SSB και λίγο FT8 σε 40, 20, 15 και 10m, ίσως και 80m. Μια καλή, μακροχρόνια ευκαιρία για όσους λείπει το VP8 σε κάποια μπάντα.",
+      "summary_en": "Argentine operator LU2DUR will spend about nine months on East Falkland and be QRV as VP8TOG from 10 January to 17 October 2027. Expect mostly SSB with some FT8 on 40, 20, 15 and 10m, perhaps 80m too. A good long-running chance for anyone still missing VP8 on a band.",
+      "sources": [
+        {
+          "name": "NG3K – Announced DX Operations",
+          "url": "https://www.ng3k.com/misc/adxo.html"
+        },
+        {
+          "name": "POTACAT – VP8TOG",
+          "url": "https://potacat.com/onair/VP8TOG"
+        }
+      ],
+      "added": "2026-12-06",
+      "slug": "vp8tog-falkland-islands-2027"
+    },
+    {
+      "id": "2027-01-v6xg",
+      "type": "dx",
+      "call": "V6XG",
+      "entity": "Μικρονησία (Τσούουκ, IOTA OC-011)",
+      "entity_en": "Micronesia (Chuuk, IOTA OC-011)",
+      "start": "2027-01-14",
+      "end": "2027-01-22",
+      "bands": [
+        "160–6m"
+      ],
+      "modes": [
+        "CW",
+        "SSB",
+        "Digital"
+      ],
+      "qsl": "Club Log OQRS, LoTW, JA1XGI (B/d)",
+      "summary": "Ο JA1XGI θα κάνει διακοπές-DXpedition στο νησί Τσούουκ της Μικρονησίας ως V6XG, από 14 έως 22 Ιανουαρίου. Θα έχει 500 W σε 160–6m με CW, SSB και digital, με έμφαση στα 160 μέτρα. Από την Ελλάδα η καλύτερη ευκαιρία είναι οι ψηλές μπάντες το πρωί και τα 40/30m γύρω από την ανατολή.",
+      "summary_en": "JA1XGI will run a holiday-style operation from Chuuk Island, Micronesia, as V6XG from 14 to 22 January. He plans 500 W on 160–6m with CW, SSB and digital modes, with a focus on 160m. From Europe the best bets are the high bands in the morning and 40/30m around sunrise.",
+      "sources": [
+        {
+          "name": "NG3K – Announced DX Operations",
+          "url": "https://www.ng3k.com/misc/adxo.html"
+        }
+      ],
+      "added": "2026-12-06",
+      "slug": "v6xg-micronesia-2027"
+    },
+    {
+      "id": "2026-12-ariss-usa-2027",
+      "type": "satellite",
+      "call": "ARISS-USA",
+      "entity": "Διεθνής Διαστημικός Σταθμός",
+      "entity_en": "International Space Station",
+      "start": "2026-12-02",
+      "end": "2026-12-31",
+      "bands": [
+        "2m"
+      ],
+      "modes": [
+        "FM"
+      ],
+      "qsl": "",
+      "summary": "Το ARISS-USA ενέκρινε άλλους εννέα οργανισμούς (σχολεία, πανεπιστήμιο και μία μοίρα του Civil Air Patrol) για επαφές με αστροναύτες του ISS έως τον Ιούνιο του 2027· οι ημερομηνίες θα ανακοινωθούν αργότερα. Παράλληλα, οι αιτήσεις για επαφές στο δεύτερο εξάμηνο του 2027 κλείνουν στις 31 Δεκεμβρίου, ενώ το ARISS Europe κάνει τον Δεκέμβριο την επιλογή σχολείων για Ευρώπη, Αφρική και Μέση Ανατολή.",
+      "summary_en": "ARISS-USA has approved nine more organisations (schools, a university and a Civil Air Patrol squadron) for ISS crew contacts through June 2027; dates will be announced later. Applications for contacts in the second half of 2027 close on 31 December, and ARISS Europe is selecting schools for Europe, Africa and the Middle East during December.",
+      "sources": [
+        {
+          "name": "ARISS",
+          "url": "https://www.ariss.org/"
+        }
+      ],
+      "added": "2026-12-06",
+      "slug": "ariss-usa-international-space-station-2026"
+    },
     {
       "id": "2026-12-jd1bmh",
       "type": "dx",
@@ -1965,7 +2080,7 @@
       "entity": "Νήσοι Φόκλαντ",
       "entity_en": "Falkland Islands",
       "start": "2026-11-26",
-      "end": "2026-12-31",
+      "end": "2027-02-27",
       "approx": true,
       "bands": [
         "40–10m"
@@ -1976,8 +2091,8 @@
         "CW"
       ],
       "qsl": "Direct via MW0KZN",
-      "summary": "Ο MW0KZN ξεκινά στις 26 Νοεμβρίου μια μακρά παραμονή στα Φόκλαντ, κυρίως στα 40–10 μέτρα με SSB, FT8 και αργό CW. Η λήξη αναφέρεται ως τέλη Δεκεμβρίου, αλλά ίσως συνεχίσει ως τα τέλη Φεβρουαρίου.",
-      "summary_en": "MW0KZN begins a long stay in the Falkland Islands on November 26, mainly on 40–10m with SSB, FT8 and slow CW. The end date is listed as late December, but the activity may continue until late February.",
+      "summary": "Ο MW0KZN βρίσκεται από τις 26 Νοεμβρίου για μακρά παραμονή στα Φόκλαντ, κυρίως στα 40–10 μέτρα με SSB, FT8 και αργό CW. Σύμφωνα με νεότερη ενημέρωση, η δραστηριότητα θα συνεχιστεί έως τις 27 Φεβρουαρίου.",
+      "summary_en": "MW0KZN has been in the Falkland Islands since November 26 for a long stay, mainly on 40–10m with SSB, FT8 and slow CW. According to a newer update, the activity will continue until February 27.",
       "sources": [
         {
           "name": "NG3K – Announced DX Operations",
