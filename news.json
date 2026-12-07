@@ -1,6 +1,78 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "items": [
+    {
+      "id": "2026-12-fy-dk7pe",
+      "type": "dx",
+      "call": "FY/DK7PE",
+      "entity": "Γαλλική Γουιάνα",
+      "entity_en": "French Guiana",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "bands": [
+        "Low bands"
+      ],
+      "modes": [
+        "CW"
+      ],
+      "qsl": "Direct or bureau via DK7PE",
+      "summary": "Ο Γερμανός DK7PE βγαίνει από τη Γαλλική Γουιάνα ως FY/DK7PE από σήμερα έως τις 12 Δεκεμβρίου, αποκλειστικά σε CW και με έμφαση στις χαμηλές μπάντες. Καλή ευκαιρία για FY στα 160/80/40m από την Ελλάδα, γύρω από την ανατολή του ηλίου στη Νότια Αμερική. QSL μέσω του κανονικού του διακριτικού.",
+      "summary_en": "German operator DK7PE is on the air from French Guiana as FY/DK7PE from today until 12 December, CW only, with a focus on the low bands. A good chance to log FY on 160/80/40m from Europe around the South American sunrise. QSL via his home call, direct or bureau.",
+      "sources": [
+        {
+          "name": "DXZone – FY/DK7PE",
+          "url": "https://www.dxzone.com/events/dx-operation/fy-dk7pe-french-guiana/"
+        }
+      ],
+      "added": "2026-12-07",
+      "slug": "fy-dk7pe-french-guiana-2026"
+    },
+    {
+      "id": "2026-12-eh5td",
+      "type": "special",
+      "call": "EH5TD",
+      "entity": "Ισπανία",
+      "entity_en": "Spain",
+      "start": "2026-12-07",
+      "end": "2026-12-11",
+      "bands": [
+        "10m"
+      ],
+      "modes": [],
+      "qsl": "",
+      "summary": "Μέλη της URE Valencia (EA5URV) δουλεύουν το ειδικό διακριτικό EH5TD από 7 έως 11 Δεκεμβρίου, με έμφαση στα 10m. Ο σταθμός λειτουργεί ως «ζέσταμα» πριν από το ARRL 10-Meter Contest του επόμενου Σαββατοκύριακου και ως δοκιμή διάδοσης στα 10m.",
+      "summary_en": "Members of URE Valencia (EA5URV) are running the special call EH5TD from 7 to 11 December, focusing on 10m. The station serves as a warm-up for next weekend's ARRL 10-Meter Contest and as a check of 10m propagation.",
+      "sources": [
+        {
+          "name": "DXZone – EH5TD",
+          "url": "https://www.dxzone.com/events/special-event/eh5td-spain/"
+        }
+      ],
+      "added": "2026-12-07",
+      "slug": "eh5td-spain-2026"
+    },
+    {
+      "id": "2026-12-or82nuts",
+      "type": "special",
+      "call": "OR82NUTS",
+      "entity": "Βέλγιο",
+      "entity_en": "Belgium",
+      "start": "2026-12-11",
+      "end": "2026-12-31",
+      "bands": [],
+      "modes": [],
+      "qsl": "Bureau",
+      "summary": "Μέλη του συλλόγου ON5UB θα είναι QRV ως OR82NUTS από 11 έως 31 Δεκεμβρίου, για τα 82 χρόνια από τη Μάχη των Αρδεννών (Battle of the Bulge). Το «NUTS» θυμίζει τη θρυλική απάντηση του στρατηγού McAuliffe στη Bastogne. Οι μπάντες δεν έχουν ανακοινωθεί· QSL μόνο μέσω bureau.",
+      "summary_en": "Members of the ON5UB club will be QRV as OR82NUTS from 11 to 31 December, marking 82 years since the Battle of the Bulge. The 'NUTS' recalls General McAuliffe's famous reply at Bastogne. Bands have not been announced; QSL via bureau only.",
+      "sources": [
+        {
+          "name": "DXZone – OR82NUTS",
+          "url": "https://www.dxzone.com/events/special-event/or82nuts-belgium/"
+        }
+      ],
+      "added": "2026-12-07",
+      "slug": "or82nuts-belgium-2026"
+    },
     {
       "id": "2026-12-vp8dpd",
       "type": "dx",
@@ -10,23 +82,32 @@
       "start": "2026-12-14",
       "end": "2027-01-20",
       "bands": [
-        "40–10m"
+        "40m",
+        "30m",
+        "20m",
+        "15m",
+        "10m"
       ],
       "modes": [
         "SSB",
         "FT8"
       ],
-      "qsl": "LoTW",
-      "summary": "Ο G3WIP θα δουλεύει από το Στάνλεϊ των Φόκλαντ ως VP8DPD από 14 Δεκεμβρίου έως 20 Ιανουαρίου, στα 40–10m με SSB και FT8. Μαζί με τους VP8TAA, VP8TAB και VP8THW, οι γιορτές θα έχουν αρκετή κίνηση από τα Φόκλαντ· από την Ελλάδα ψάξτε τα απογευματινά ανοίγματα προς Νότια Αμερική στα 20 και 15m.",
-      "summary_en": "G3WIP will be active from Stanley in the Falklands as VP8DPD from 14 December to 20 January, on 40–10m with SSB and FT8. Together with VP8TAA, VP8TAB and VP8THW, there will be plenty of Falklands activity over the holidays; from Europe, try the afternoon openings to South America on 20 and 15m.",
+      "qsl": "LoTW, Club Log",
+      "summary": "Ο G3WIP θα δουλεύει από το Στάνλεϊ των Φόκλαντ ως VP8DPD έως τις 20 Ιανουαρίου, στα 40–10m (και 30m) με SSB και FT8. Η έναρξη δίνεται άλλοτε 14 και άλλοτε 20 Δεκεμβρίου, οπότε θεωρήστε την ενδεικτική. Από την Ελλάδα ψάξτε τα απογευματινά ανοίγματα προς Νότια Αμερική στα 20 και 15m.",
+      "summary_en": "G3WIP will be active from Stanley in the Falklands as VP8DPD until 20 January, on 40–10m (including 30m) with SSB and FT8. Sources give the start as either 14 or 20 December, so treat it as approximate. From Europe, try the afternoon openings to South America on 20 and 15m.",
       "sources": [
         {
           "name": "NG3K – Announced DX Operations",
           "url": "https://www.ng3k.com/misc/adxo.html"
+        },
+        {
+          "name": "DXZone – VP8DPD",
+          "url": "https://www.dxzone.com/events/dx-operation/vp8dpd-falkland-islands/"
         }
       ],
       "added": "2026-12-06",
-      "slug": "vp8dpd-falkland-islands-2026"
+      "slug": "vp8dpd-falkland-islands-2026",
+      "approx": true
     },
     {
       "id": "2027-01-vp8tog",
