@@ -1,6 +1,145 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "items": [
+    {
+      "id": "2026-12-9l1bxu",
+      "type": "dx",
+      "call": "9L1BXU",
+      "entity": "Σιέρα Λεόνε",
+      "entity_en": "Sierra Leone",
+      "start": "2026-12-08",
+      "end": "2026-12-22",
+      "approx": true,
+      "bands": [
+        "HF"
+      ],
+      "modes": [
+        "FT8"
+      ],
+      "qsl": "Via G7BXU (bureau)",
+      "summary": "Ο Βρετανός Stephen, G7BXU, βρίσκεται στο Freetown και δουλεύει ως 9L1BXU περίπου έως τις 22 Δεκεμβρίου, κυρίως σε FT8 στα HF με απλή κεραία G5RV. Η Σιέρα Λεόνε δεν ακούγεται συχνά, οπότε αξίζει μια ματιά στα 20–10m τις απογευματινές ώρες. QSL μέσω του κανονικού του διακριτικού.",
+      "summary_en": "British operator Stephen, G7BXU, is in Freetown and active as 9L1BXU until about 22 December, mainly on FT8 across HF with a simple G5RV antenna. Sierra Leone is not heard often, so it is worth watching 20–10m in the afternoon. QSL via his home call.",
+      "sources": [
+        {
+          "name": "DXNews – 9L1BXU",
+          "url": "https://dxnews.com/9l1bxu_sierra-leone"
+        },
+        {
+          "name": "POTACAT – Announced DXpeditions (DX-World/NG3K)",
+          "url": "https://potacat.com/dxpeditions/"
+        }
+      ],
+      "added": "2026-12-08",
+      "slug": "9l1bxu-sierra-leone-2026"
+    },
+    {
+      "id": "2026-12-5h1lm",
+      "type": "dx",
+      "call": "5H1LM",
+      "entity": "Ζανζιβάρη, Τανζανία (IOTA AF-032)",
+      "entity_en": "Zanzibar, Tanzania (IOTA AF-032)",
+      "start": "2026-12-06",
+      "end": "2026-12-15",
+      "bands": [
+        "40–10m"
+      ],
+      "modes": [
+        "CW",
+        "SSB",
+        "FT8"
+      ],
+      "qsl": "Via OM5ZW",
+      "summary": "Ο Σλοβάκος OM5ZW είναι QRV από τη Ζανζιβάρη ως 5H1LM έως τις 15 Δεκεμβρίου, στα 40–10m σε CW, SSB και FT8 με 500 W. Η Ανατολική Αφρική ακούγεται καλά από την Ελλάδα, ιδίως στα 15 και 10m το μεσημέρι. Μετράει και για το IOTA AF-032.",
+      "summary_en": "Slovak operator OM5ZW is QRV from Zanzibar as 5H1LM until 15 December, on 40–10m in CW, SSB and FT8 with 500 W. East Africa is usually an easy path from Southern Europe, especially on 15 and 10m around midday. It also counts for IOTA AF-032.",
+      "sources": [
+        {
+          "name": "POTACAT – Announced DXpeditions (DX-World/NG3K)",
+          "url": "https://potacat.com/dxpeditions/"
+        }
+      ],
+      "added": "2026-12-08",
+      "slug": "5h1lm-zanzibar-tanzania-2026"
+    },
+    {
+      "id": "2026-10-zs7anf",
+      "type": "dx",
+      "call": "ZS7ANF",
+      "entity": "Ανταρκτική",
+      "entity_en": "Antarctica",
+      "start": "2026-10-31",
+      "end": "2027-02-20",
+      "approx": true,
+      "bands": [
+        "17m"
+      ],
+      "modes": [
+        "CW"
+      ],
+      "qsl": "Via RK1PWA",
+      "summary": "Ο Oleg δουλεύει από νοτιοαφρικανικό σταθμό στην Ανταρκτική ως ZS7ANF έως περίπου τις 20 Φεβρουαρίου 2027, κυρίως CW στα 17m. Οι εμφανίσεις του είναι ανάλογα με τον ελεύθερο χρόνο, οπότε αξίζει να έχετε ενεργό DX cluster alert. QSL μέσω RK1PWA.",
+      "summary_en": "Oleg is operating from a South African base in Antarctica as ZS7ANF until about 20 February 2027, mostly CW on 17m. Activity depends on his free time, so a DX cluster alert is worthwhile. QSL via RK1PWA.",
+      "sources": [
+        {
+          "name": "POTACAT – Announced DXpeditions (DX-World/NG3K)",
+          "url": "https://potacat.com/dxpeditions/"
+        }
+      ],
+      "added": "2026-12-08",
+      "slug": "zs7anf-antarctica-2026"
+    },
+    {
+      "id": "2027-01-d68m",
+      "type": "dxpedition",
+      "call": "D68M",
+      "entity": "Κομόρες (IOTA AF-007)",
+      "entity_en": "Comoros (IOTA AF-007)",
+      "start": "2027-01-14",
+      "end": "2027-02-23",
+      "bands": [],
+      "modes": [],
+      "qsl": "",
+      "summary": "Ο Don, K6ZO, ετοιμάζει δραστηριότητα από τις Κομόρες ως D68M από 14 Ιανουαρίου έως 23 Φεβρουαρίου 2027. Πρόκειται για αρκετά ζητούμενη χώρα (περίπου #103 στο Most Wanted) και η μεγάλη διάρκεια δίνει άνεση για πολλές μπάντες. Μπάντες, modes και QSL δεν έχουν ανακοινωθεί ακόμη.",
+      "summary_en": "Don, K6ZO, plans to be active from the Comoros as D68M from 14 January to 23 February 2027. It is a fairly wanted entity (around #103 on the Most Wanted list), and the long stay should allow plenty of band coverage. Bands, modes and QSL route have not been announced yet.",
+      "sources": [
+        {
+          "name": "DXZone – D68M",
+          "url": "https://www.dxzone.com/events/dxpedition/d68m-comoros/"
+        },
+        {
+          "name": "ΕΕΡ (RAAG)",
+          "url": "https://raag.org/d68m-comoros-islands/"
+        }
+      ],
+      "added": "2026-12-08",
+      "slug": "d68m-comoros-2027"
+    },
+    {
+      "id": "2027-01-jj0xmt-jd1",
+      "type": "dxpedition",
+      "call": "JJ0XMT/JD1",
+      "entity": "Ογκασαουάρα",
+      "entity_en": "Ogasawara",
+      "start": "2027-01-15",
+      "end": "2027-01-16",
+      "bands": [
+        "160–10m"
+      ],
+      "modes": [
+        "CW",
+        "SSB"
+      ],
+      "qsl": "Club Log OQRS",
+      "summary": "Πενταμελής ιαπωνική ομάδα (DS1TUE, JK1MGC, JM1WIJ, JF4IQS, JO4FDA) θα βγει από τα νησιά Ογκασαουάρα ως JJ0XMT/JD1 στις 15–16 Ιανουαρίου 2027, κυρίως σε CW και λίγο SSB από τα 160 ως τα 10m. Το παράθυρο είναι μόλις δύο ημέρες, οπότε για την Ευρώπη οι καλύτερες ευκαιρίες είναι τα πρωινά στα 20–15m και οι χαμηλές μπάντες γύρω από την ανατολή. QSL μέσω Club Log OQRS.",
+      "summary_en": "A five-member Japanese team (DS1TUE, JK1MGC, JM1WIJ, JF4IQS, JO4FDA) will be on from Ogasawara as JJ0XMT/JD1 on 15–16 January 2027, mainly CW with some SSB on 160–10m. The window is only two days, so European chasers should try 20–15m in the morning and the low bands around sunrise. QSL via Club Log OQRS.",
+      "sources": [
+        {
+          "name": "DXZone – JJ0XMT/JD1",
+          "url": "https://www.dxzone.com/events/dx-operation/jj0xmt-jd1-ogasawara/"
+        }
+      ],
+      "added": "2026-12-08",
+      "slug": "jj0xmt-jd1-ogasawara-2027"
+    },
     {
       "id": "2026-12-fy-dk7pe",
       "type": "dx",
