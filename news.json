@@ -1,6 +1,125 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "items": [
+    {
+      "id": "2026-12-w1aw-kh2",
+      "type": "special",
+      "call": "W1AW/KH2",
+      "entity": "Γκουάμ",
+      "entity_en": "Guam",
+      "start": "2026-12-09",
+      "end": "2026-12-15",
+      "bands": [
+        "HF"
+      ],
+      "modes": [],
+      "qsl": "LoTW",
+      "summary": "Στο πλαίσιο των εκδηλώσεων America250 του ARRL, το διακριτικό W1AW/KH2 εκπέμπει αυτή την εβδομάδα από το Γκουάμ, με υπεύθυνο τον KH2XX, από Τετάρτη 9/12 00:00 UTC έως Τρίτη 15/12 23:59 UTC. Το Γκουάμ είναι ξεχωριστή χώρα DXCC και δεν ακούγεται συχνά στην Ευρώπη· ψάξτε τα πρωινά ανοίγματα προς τον Ειρηνικό στα 20–15m.",
+      "summary_en": "As part of ARRL's America250 activations, W1AW/KH2 is on the air from Guam this week, coordinated by KH2XX, from Wednesday 9 Dec 0000 UTC to Tuesday 15 Dec 2359 UTC. Guam is a separate DXCC entity rarely heard in Europe, so watch the morning Pacific openings on 20–15m.",
+      "sources": [
+        {
+          "name": "ARRL Letter – 3 Dec 2026",
+          "url": "https://www.arrl.org/arrlletterissue?issue=2026-12-03"
+        }
+      ],
+      "added": "2026-12-09",
+      "slug": "w1aw-kh2-guam-2026"
+    },
+    {
+      "id": "2026-12-ari-40-80",
+      "type": "contest",
+      "call": "ARI 40/80 Contest",
+      "entity": "Contest",
+      "entity_en": "Contest",
+      "start": "2026-12-12",
+      "end": "2026-12-13",
+      "bands": [
+        "80m",
+        "40m"
+      ],
+      "modes": [
+        "CW",
+        "SSB",
+        "Digital"
+      ],
+      "qsl": "",
+      "summary": "Το ιταλικό contest της ARI στα 40 και 80 μέτρα τρέχει από Σάββατο 12/12 13:00 UTC έως Κυριακή 13/12 12:59 UTC, σε CW, SSB και ψηφιακά. Δίνετε RS(T) και κωδικό· οι Ιταλοί στέλνουν τη δίλετρη επαρχία τους. Λόγω γειτνίασης, η Ελλάδα ακούει πολύ καλά την Ιταλία στα 40m, οπότε είναι εύκολες επαφές για όλους.",
+      "summary_en": "ARI's Italian contest on 40 and 80 metres runs from Saturday 12 Dec 1300 UTC to Sunday 13 Dec 1259 UTC, on CW, SSB and digital. Italian stations send RS(T) plus their two-letter province code. Italy is very close to Greece on 40m, so expect plenty of easy contacts.",
+      "sources": [
+        {
+          "name": "WA7BNM Contest Calendar",
+          "url": "https://contestcalendar.com/weeklycont.php/duedates.php"
+        },
+        {
+          "name": "ARI – Contest 40/80",
+          "url": "http://www.ari.it/en/contest-hf/contest-4080.html"
+        },
+        {
+          "name": "ARRL Letter – 3 Dec 2026",
+          "url": "https://www.arrl.org/arrlletterissue?issue=2026-12-03"
+        }
+      ],
+      "added": "2026-12-09",
+      "slug": "ari-40-80-contest-2026"
+    },
+    {
+      "id": "2026-12-msqp-geminids",
+      "type": "news",
+      "call": "Meteor Scatter QSO Party – Geminids",
+      "entity": "Διεθνές (HamSCI)",
+      "entity_en": "Worldwide (HamSCI)",
+      "start": "2026-12-13",
+      "end": "2026-12-15",
+      "bands": [
+        "10m",
+        "6m"
+      ],
+      "modes": [
+        "MSK144"
+      ],
+      "qsl": "",
+      "summary": "Με αφορμή τους Διδυμίδες, το HamSCI οργανώνει Meteor Scatter QSO Party από 13/12 00:00 UTC έως 15/12 23:59 UTC, μόνο με MSK144 στα 6m (50.260) και 10m (28.145 MHz). Δεν είναι διαγωνισμός αλλά επιστημονικό πείραμα: οι λήψεις καταγράφονται στο PSKReporter, ενώ μπορούν να συμμετάσχουν και σταθμοί που μόνο ακούν.",
+      "summary_en": "For the Geminids, HamSCI runs a Meteor Scatter QSO Party from 13 Dec 0000 UTC to 15 Dec 2359 UTC, MSK144 only on 6m (50.260) and 10m (28.145 MHz). It is a science experiment rather than a contest: spots are collected via PSKReporter, and receive-only monitor stations are welcome too.",
+      "sources": [
+        {
+          "name": "HamSCI – MSQP Operating Guidelines",
+          "url": "https://hamsci.org/msqp-rules"
+        },
+        {
+          "name": "ARRL Letter – 3 Dec 2026",
+          "url": "https://www.arrl.org/arrlletterissue?issue=2026-12-03"
+        }
+      ],
+      "added": "2026-12-09",
+      "slug": "meteor-scatter-qso-party-geminids-worldwide-2026"
+    },
+    {
+      "id": "2026-12-ariss-emmendingen",
+      "type": "satellite",
+      "call": "ISS – ARISS (DN1EME)",
+      "entity": "Εμμεντίνγκεν, Γερμανία",
+      "entity_en": "Emmendingen, Germany",
+      "start": "2026-12-15",
+      "end": "2026-12-15",
+      "approx": true,
+      "bands": [
+        "2m"
+      ],
+      "modes": [
+        "FM"
+      ],
+      "qsl": "",
+      "summary": "Την Τρίτη 15/12 περίπου στις 09:40 UTC μαθητές του Goethe-Gymnasium στο Εμμεντίνγκεν θα μιλήσουν απευθείας με τον αστροναύτη Luke Delaney στον ISS (OR4ISS), μέσω του σταθμού DN1EME. Το downlink στα 145.800 MHz FM μπορεί να ακουστεί και από τα Βαλκάνια, αν η τροχιά περνά αρκετά ψηλά. Επίσης, το σύστημα HamTV του ISS προγραμματίζεται να ξαναμπεί σε λειτουργία στις 10/12.",
+      "summary_en": "On Tuesday 15 Dec at about 09:40 UTC, students at Goethe-Gymnasium in Emmendingen will talk directly with astronaut Luke Delaney aboard the ISS (OR4ISS) via ground station DN1EME. The 145.800 MHz FM downlink may be audible from the Balkans if the pass is high enough. The ISS HamTV transmitter is also scheduled to be powered back up on 10 Dec.",
+      "sources": [
+        {
+          "name": "AMSAT – Upcoming ARISS Contact Schedule",
+          "url": "https://www.amsat.org/amsat/ariss/news/arissnews.txt"
+        }
+      ],
+      "added": "2026-12-09",
+      "slug": "iss-ariss-dn1eme-emmendingen-germany-2026"
+    },
     {
       "id": "2026-12-9l1bxu",
       "type": "dx",
