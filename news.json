@@ -1,6 +1,152 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "items": [
+    {
+      "id": "2027-01-3y0l",
+      "type": "dxpedition",
+      "call": "3Y0L",
+      "entity": "Νήσος Πέτρου Α΄ (Ανταρκτική)",
+      "entity_en": "Peter I Island (Antarctica)",
+      "start": "2027-01-22",
+      "end": "2027-02-20",
+      "approx": true,
+      "bands": [
+        "160–10m incl. 60m"
+      ],
+      "modes": [],
+      "qsl": "Club Log OQRS, LoTW, direct, bureau",
+      "summary": "Η ομάδα Delta Xray Group με 12 χειριστές ετοιμάζει DXpedition στη Νήσο Πέτρου Α΄, #7 στη λίστα Most Wanted του Club Log. Το πλοίο MV DAP Mares αναχωρεί από τη Χιλή στις 22 Ιανουαρίου 2027 και η ομάδα σκοπεύει να μείνει περίπου τρεις εβδομάδες στην περιοχή, με δύο εβδομάδες λειτουργίας στη στεριά και έως έξι σταθμούς ταυτόχρονα. Οι ακριβείς ημερομηνίες QRV θα εξαρτηθούν από τον καιρό.",
+      "summary_en": "Delta Xray Group is preparing a 12-operator DXpedition to Peter I Island, #7 on Club Log's Most Wanted list. The MV DAP Mares leaves Chile on 22 January 2027, with about three weeks planned around the island and two weeks of operating ashore using up to six stations. Exact on-air dates will depend on the weather.",
+      "sources": [
+        {
+          "name": "3Y0L (επίσημη σελίδα)",
+          "url": "https://3y0l.com/"
+        },
+        {
+          "name": "DX-World",
+          "url": "https://www.dx-world.net/peter-1-island-dxpedition-2027/"
+        }
+      ],
+      "added": "2026-12-10",
+      "slug": "3y0l-peter-i-island-2027"
+    },
+    {
+      "id": "2026-12-oe3gea-tour",
+      "type": "dx",
+      "call": "4S7 / 3D2GE / FW/OE3GEA",
+      "entity": "Σρι Λάνκα, Φίτζι, Ουάλις (OC-016, OC-054)",
+      "entity_en": "Sri Lanka, Fiji, Wallis (OC-016, OC-054)",
+      "start": "2026-12-17",
+      "end": "2027-01-09",
+      "bands": [
+        "HF"
+      ],
+      "modes": [
+        "CW"
+      ],
+      "qsl": "OE3GEA (bureau/direct)",
+      "summary": "Ο Αυστριακός Gerhard, OE3GEA, ξεκινά ταξίδι με CW στα 100 W: Σρι Λάνκα 17–24/12 (διακριτικό 4S7 προς ανακοίνωση), Vanua Levu των Φίτζι ως 3D2GE 26/12–1/1, Ουάλις ως FW/OE3GEA 2–6/1 και Viti Levu ως 3D2GE 7–9/1. Το ταξίδι συνεχίζει τον Ιανουάριο προς VK8, Κόκος Κίλινγκ και Νήσο Χριστουγέννων.",
+      "summary_en": "Austrian operator Gerhard, OE3GEA, is setting off on a 100 W CW trip: Sri Lanka 17–24 Dec (4S7 call to be announced), Vanua Levu, Fiji as 3D2GE 26 Dec–1 Jan, Wallis as FW/OE3GEA 2–6 Jan, and Viti Levu as 3D2GE 7–9 Jan. The trip continues later in January to VK8, Cocos Keeling and Christmas Island.",
+      "sources": [
+        {
+          "name": "DX-World",
+          "url": "https://www.dx-world.net/travels-by-oe3gea/"
+        },
+        {
+          "name": "NG3K ADXO",
+          "url": "https://www.ng3k.com/misc/adxo.html"
+        }
+      ],
+      "added": "2026-12-10",
+      "slug": "4s7-3d2ge-fw-oe3gea-sri-lanka-fiji-wallis-2026"
+    },
+    {
+      "id": "2027-01-jg8nqj-jd1",
+      "type": "dx",
+      "call": "JG8NQJ/JD1",
+      "entity": "Μινάμι Τορισίμα (Marcus, IOTA OC-073)",
+      "entity_en": "Minami Torishima (Marcus Island, IOTA OC-073)",
+      "start": "2027-01-06",
+      "end": "2027-04-06",
+      "approx": true,
+      "bands": [
+        "HF"
+      ],
+      "modes": [
+        "CW"
+      ],
+      "qsl": "JA8CJY (direct), bureau",
+      "summary": "Ο Ιάπωνας JG8NQJ επιστρέφει για εργασία στο απομονωμένο Μινάμι Τορισίμα και θα βγαίνει στον ελεύθερο χρόνο του, κυρίως CW με 50 W, από τις αρχές Ιανουαρίου για περίπου τρεις μήνες. Το Marcus είναι σπάνια οντότητα, οπότε αξίζει να παρακολουθείτε τα spots, ιδίως στις ανοίξεις προς την Ιαπωνία.",
+      "summary_en": "JG8NQJ returns to remote Minami Torishima for work and plans spare-time activity, mostly CW at 50 W, from early January for about three months. Marcus Island is a rare entity, so watch the spots, especially when the path to Japan is open.",
+      "sources": [
+        {
+          "name": "NG3K ADXO",
+          "url": "https://www.ng3k.com/misc/adxo.html"
+        },
+        {
+          "name": "DXNews (προηγούμενη δραστηριότητα)",
+          "url": "https://dxnews.com/jg8nqj-jd1_marcus_minami-tori-shima/"
+        }
+      ],
+      "added": "2026-12-10",
+      "slug": "jg8nqj-jd1-minami-torishima-2027"
+    },
+    {
+      "id": "2027-01-t88ru",
+      "type": "dx",
+      "call": "T88RU / T88HS",
+      "entity": "Παλάου",
+      "entity_en": "Palau",
+      "start": "2027-01-07",
+      "end": "2027-01-14",
+      "bands": [
+        "160–6m"
+      ],
+      "modes": [
+        "CW",
+        "SSB",
+        "FT8"
+      ],
+      "qsl": "Club Log OQRS (LoTW after 6 months)",
+      "summary": "Ο Κορεάτης HL1BRU θα βγει από το Παλάου ως T88RU από 7 έως 14 Ιανουαρίου, μαζί με τους JA6EGL (T88SM) και JA6KYU (T88HS). Θα δουλεύουν 160–6m σε CW, SSB και FT8 με 500 W και σύρματα, άρα καλή ευκαιρία και για χαμηλές μπάντες.",
+      "summary_en": "HL1BRU will be on the air from Palau as T88RU from 7 to 14 January, together with JA6EGL (T88SM) and JA6KYU (T88HS). They plan 160–6m on CW, SSB and FT8 with 500 W and wire antennas, a good chance on the low bands too.",
+      "sources": [
+        {
+          "name": "NG3K ADXO",
+          "url": "https://www.ng3k.com/misc/adxo.html"
+        }
+      ],
+      "added": "2026-12-10",
+      "slug": "t88ru-t88hs-palau-2027"
+    },
+    {
+      "id": "2026-12-darc-xmas",
+      "type": "contest",
+      "call": "DARC XMAS Contest",
+      "entity": "Contest",
+      "entity_en": "Contest",
+      "start": "2026-12-26",
+      "end": "2026-12-26",
+      "bands": [
+        "80m",
+        "40m"
+      ],
+      "modes": [
+        "CW",
+        "SSB"
+      ],
+      "qsl": "",
+      "summary": "Το χριστουγεννιάτικο contest της DARC γίνεται ανήμερα της δεύτερης μέρας των Χριστουγέννων, 26/12, 08:30–10:59 UTC, στα 80 και 40 μέτρα σε CW και SSB. Οι Γερμανοί δίνουν RS(T) και DOK, οι υπόλοιποι RS(T) και αύξοντα αριθμό. Τα logs (Cabrillo) υποβάλλονται έως 2 Ιανουαρίου 2027.",
+      "summary_en": "DARC's Christmas contest runs on 26 December, 08:30–10:59 UTC, on 80 and 40 m in CW and SSB. German stations send RS(T) plus DOK, everyone else RS(T) plus a serial number. Cabrillo logs are due by 2 January 2027.",
+      "sources": [
+        {
+          "name": "DARC",
+          "url": "https://www.darc.de/der-club/referate/conteste/weihnachtswettbewerb/rules"
+        }
+      ],
+      "added": "2026-12-10",
+      "slug": "darc-xmas-contest-2026"
+    },
     {
       "id": "2026-12-w1aw-kh2",
       "type": "special",
@@ -1042,7 +1188,7 @@
       "entity": "Ανταρκτική – σταθμός Arctowski, Νότιες Σέτλαντ (AN-010)",
       "entity_en": "Antarctica – Arctowski Station, South Shetland Is. (AN-010)",
       "start": "2026-11-30",
-      "end": "2027-02-28",
+      "end": "2027-02-20",
       "approx": true,
       "bands": [
         "HF"
