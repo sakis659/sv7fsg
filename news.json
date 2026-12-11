@@ -1,6 +1,60 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "items": [
+    {
+      "id": "2027-01-zc4a",
+      "type": "dxpedition",
+      "call": "ZC4A",
+      "entity": "Βρετανικές Κυρίαρχες Βάσεις, Κύπρος",
+      "entity_en": "UK Sovereign Base Areas, Cyprus",
+      "start": "2027-01-16",
+      "end": "2027-01-23",
+      "bands": [
+        "160–10m"
+      ],
+      "modes": [
+        "CW",
+        "SSB",
+        "Digital"
+      ],
+      "qsl": "Club Log",
+      "summary": "Ο 5B4AGN και η ομάδα του θα εκπέμψουν ως ZC4A από τις βρετανικές βάσεις της Κύπρου από 16 έως 23 Ιανουαρίου, σε όλες τις μπάντες 160–10m με CW, SSB και ψηφιακά. Η απόσταση από την Ελλάδα είναι μικρή, οπότε είναι καλή ευκαιρία για τα 160 και 80m αλλά και για νέες μπάντες. Θα υπάρχει ζωντανό log στο Club Log.",
+      "summary_en": "5B4AGN and team will be active as ZC4A from the UK Sovereign Base Areas on Cyprus from 16 to 23 January, on 160–10m in CW, SSB and digital modes. The short path from Greece makes it a good chance for 160 and 80m as well as new band slots. A live log will run on Club Log.",
+      "sources": [
+        {
+          "name": "DX-World via IK7XJA",
+          "url": "https://ik7xja.it/cgi-bin/mostra_dxnews_db.pl?STR="
+        }
+      ],
+      "added": "2026-12-11",
+      "slug": "zc4a-uk-sovereign-base-areas-cyprus-2027"
+    },
+    {
+      "id": "2026-12-ariss-elk-point",
+      "type": "satellite",
+      "call": "ISS – ARISS (AB1OC)",
+      "entity": "Καναδάς – Elk Point, Αλμπέρτα",
+      "entity_en": "Canada – Elk Point, Alberta",
+      "start": "2026-12-15",
+      "end": "2026-12-15",
+      "bands": [
+        "2m"
+      ],
+      "modes": [
+        "FM"
+      ],
+      "qsl": "",
+      "summary": "Την Τρίτη 15 Δεκεμβρίου στις 15:54 UTC, μαθητές δύο σχολείων του Elk Point στην Αλμπέρτα θα μιλήσουν με τον Καναδό αστροναύτη Joshua Kutryk στον ISS (NA1SS), μέσω telebridge από τον σταθμό AB1OC. Η τροχιά δεν περνά πάνω από την Ελλάδα, αλλά είναι η δεύτερη επαφή της ημέρας μετά το Εμμεντίνγκεν. Downlink 145.800 MHz FM.",
+      "summary_en": "On Tuesday 15 December at 15:54 UTC, students from two schools in Elk Point, Alberta, will talk with Canadian astronaut Joshua Kutryk aboard the ISS (NA1SS) via a telebridge from station AB1OC. The pass is not over Greece, but it is the day's second contact after Emmendingen. Downlink 145.800 MHz FM.",
+      "sources": [
+        {
+          "name": "AMSAT – Upcoming ARISS Contact Schedule",
+          "url": "https://www.amsat.org/amsat/ariss/news/arissnews.txt"
+        }
+      ],
+      "added": "2026-12-11",
+      "slug": "iss-ariss-ab1oc-canada-elk-point-alberta-2026"
+    },
     {
       "id": "2027-01-3y0l",
       "type": "dxpedition",
@@ -314,16 +368,21 @@
         "FT8"
       ],
       "qsl": "Via OM5ZW",
-      "summary": "Ο Σλοβάκος OM5ZW είναι QRV από τη Ζανζιβάρη ως 5H1LM έως τις 15 Δεκεμβρίου, στα 40–10m σε CW, SSB και FT8 με 500 W. Η Ανατολική Αφρική ακούγεται καλά από την Ελλάδα, ιδίως στα 15 και 10m το μεσημέρι. Μετράει και για το IOTA AF-032.",
-      "summary_en": "Slovak operator OM5ZW is QRV from Zanzibar as 5H1LM until 15 December, on 40–10m in CW, SSB and FT8 with 500 W. East Africa is usually an easy path from Southern Europe, especially on 15 and 10m around midday. It also counts for IOTA AF-032.",
+      "summary": "Ο Σλοβάκος OM5ZW είναι στη Ζανζιβάρη ως 5H1LM έως τις 15 Δεκεμβρίου, στα 40–10m σε CW, SSB και FT8. Στις 8/12 ξέσπασε φωτιά στο bungalow όπου έμενε και καταστράφηκε μέρος του εξοπλισμού, οπότε η δραστηριότητα μπορεί να είναι περιορισμένη ή να έχει σταματήσει. Μετράει και για το IOTA AF-032.",
+      "summary_en": "Slovak operator OM5ZW is in Zanzibar as 5H1LM until 15 December, on 40–10m in CW, SSB and FT8. On 8 December a fire hit the bungalow where he was staying and destroyed part of the equipment, so activity may be limited or may have stopped. It also counts for IOTA AF-032.",
       "sources": [
         {
           "name": "POTACAT – Announced DXpeditions (DX-World/NG3K)",
           "url": "https://potacat.com/dxpeditions/"
+        },
+        {
+          "name": "DXZone – Latest DX news",
+          "url": "https://www.dxzone.com/events/news/"
         }
       ],
       "added": "2026-12-08",
-      "slug": "5h1lm-zanzibar-tanzania-2026"
+      "slug": "5h1lm-zanzibar-tanzania-2026",
+      "approx": true
     },
     {
       "id": "2026-10-zs7anf",
@@ -483,7 +542,7 @@
       "call": "VP8DPD",
       "entity": "Νήσοι Φόκλαντ",
       "entity_en": "Falkland Islands",
-      "start": "2026-12-14",
+      "start": "2026-12-20",
       "end": "2027-01-20",
       "bands": [
         "40m",
@@ -497,8 +556,8 @@
         "FT8"
       ],
       "qsl": "LoTW, Club Log",
-      "summary": "Ο G3WIP θα δουλεύει από το Στάνλεϊ των Φόκλαντ ως VP8DPD έως τις 20 Ιανουαρίου, στα 40–10m (και 30m) με SSB και FT8. Η έναρξη δίνεται άλλοτε 14 και άλλοτε 20 Δεκεμβρίου, οπότε θεωρήστε την ενδεικτική. Από την Ελλάδα ψάξτε τα απογευματινά ανοίγματα προς Νότια Αμερική στα 20 και 15m.",
-      "summary_en": "G3WIP will be active from Stanley in the Falklands as VP8DPD until 20 January, on 40–10m (including 30m) with SSB and FT8. Sources give the start as either 14 or 20 December, so treat it as approximate. From Europe, try the afternoon openings to South America on 20 and 15m.",
+      "summary": "Ο G3WIP θα δουλεύει από το Στάνλεϊ των Φόκλαντ ως VP8DPD από 20 Δεκεμβρίου έως 20 Ιανουαρίου, στα 40–10m (και 30m) με SSB και FT8. Η ημερομηνία έναρξης επιβεβαιώθηκε στις 20/12. Από την Ελλάδα ψάξτε τα απογευματινά ανοίγματα προς Νότια Αμερική στα 20 και 15m.",
+      "summary_en": "G3WIP will be active from Stanley in the Falklands as VP8DPD from 20 December to 20 January, on 40–10m (including 30m) with SSB and FT8. The start date has now been confirmed as 20 December. From Europe, try the afternoon openings to South America on 20 and 15m.",
       "sources": [
         {
           "name": "NG3K – Announced DX Operations",
@@ -507,11 +566,14 @@
         {
           "name": "DXZone – VP8DPD",
           "url": "https://www.dxzone.com/events/dx-operation/vp8dpd-falkland-islands/"
+        },
+        {
+          "name": "DX-World via IK7XJA",
+          "url": "https://ik7xja.it/cgi-bin/mostra_dxnews_db.pl?STR="
         }
       ],
       "added": "2026-12-06",
-      "slug": "vp8dpd-falkland-islands-2026",
-      "approx": true
+      "slug": "vp8dpd-falkland-islands-2026"
     },
     {
       "id": "2027-01-vp8tog",
@@ -2993,9 +3055,10 @@
       "entity": "Νήσος Σαιντ Μαρί, Μαδαγασκάρη (IOTA AF-090)",
       "entity_en": "Ste Marie Island, Madagascar (IOTA AF-090)",
       "start": "2026-10-25",
-      "end": "2026-12-20",
+      "end": "2027-01-15",
       "bands": [
-        "HF"
+        "40–10m",
+        "QO-100"
       ],
       "modes": [
         "CW",
@@ -3003,8 +3066,8 @@
         "SSB"
       ],
       "qsl": "LoTW",
-      "summary": "Ο F6ICX είναι ενεργός ως 5R8IC από τη νήσο Σαιντ Μαρί της Μαδαγασκάρης έως τις 20 Δεκεμβρίου, κυρίως σε CW. Καλή ευκαιρία για Μαδαγασκάρη και για το IOTA AF-090, με επιβεβαίωση μέσω LoTW.",
-      "summary_en": "F6ICX is active as 5R8IC from Ste Marie Island, Madagascar, until 20 December, mostly on CW. A good chance for Madagascar and IOTA AF-090, with confirmation via LoTW.",
+      "summary": "Ο F6ICX παραμένει ενεργός ως 5R8IC από τη νήσο Σαιντ Μαρί της Μαδαγασκάρης έως τα μέσα Ιανουαρίου. Μέχρι τις 20 Δεκεμβρίου δουλεύει 40–10m κυρίως σε CW (και λίγο FT8/SSB) και από τις 21 Δεκεμβρίου περνά στον δορυφόρο QO-100, που φαίνεται και από την Ελλάδα. Επιβεβαίωση μέσω LoTW.",
+      "summary_en": "F6ICX remains active as 5R8IC from Ste Marie Island, Madagascar, until mid-January. Until 20 December he works 40–10m, mostly CW with some FT8 and SSB, and from 21 December he moves to the QO-100 satellite, which is also visible from Greece. QSL via LoTW.",
       "sources": [
         {
           "name": "NG3K – Announced DX Operations",
@@ -3013,10 +3076,15 @@
         {
           "name": "QRZ.com – 5R8IC",
           "url": "https://www.qrz.com/db/5R8IC"
+        },
+        {
+          "name": "RSGB – GB2RS DX News",
+          "url": "https://rsgb.org/main/blog/news/gb2rs/dx-news/"
         }
       ],
       "added": "2026-11-17",
-      "slug": "5r8ic-ste-marie-island-madagascar-2026"
+      "slug": "5r8ic-ste-marie-island-madagascar-2026",
+      "approx": true
     },
     {
       "id": "2026-11-ariss-kazan",
