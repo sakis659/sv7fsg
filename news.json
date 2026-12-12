@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "items": [
+    {
+      "id": "2026-12-sx27hny",
+      "type": "special",
+      "call": "SX27HNY",
+      "entity": "Ελλάδα – 5th Ocean Club (ελληνικό τμήμα)",
+      "entity_en": "Greece – 5th Ocean Club (Greek section)",
+      "start": "",
+      "end": "",
+      "approx": true,
+      "bands": [],
+      "modes": [],
+      "qsl": "",
+      "summary": "Το ελληνικό τμήμα του διεθνούς 5th Ocean Club ετοιμάζει ειδική εκπομπή με το διακριτικό SX27HNY, το οποίο παραπέμπει στην υποδοχή του νέου έτους 2027. Η ΕΕΡ ανακοίνωσε τη δραστηριότητα· ημερομηνίες, μπάντες και όροι QSL/διπλώματος θα βρείτε στη σελίδα της ανακοίνωσης.",
+      "summary_en": "The Greek section of the international 5th Ocean Club is preparing a special event station with the call SX27HNY, a call that points to welcoming the new year 2027. RAAG has announced the activity; see the announcement page for dates, bands and QSL/award details.",
+      "sources": [
+        {
+          "name": "RAAG – SX27HNY",
+          "url": "https://raag.org/sx27hny-greece/"
+        }
+      ],
+      "added": "2026-12-12",
+      "slug": "sx27hny-greece-5th-ocean-club-2026"
+    },
+    {
+      "id": "2027-01-ty5gg",
+      "type": "dx",
+      "call": "TY5GG",
+      "entity": "Μπενίν",
+      "entity_en": "Benin",
+      "start": "2027-01-10",
+      "end": "2027-04-05",
+      "bands": [
+        "HF"
+      ],
+      "modes": [],
+      "qsl": "LoTW",
+      "summary": "Ο F5NVF θα βρίσκεται στο Μπενίν από 10 Ιανουαρίου έως 5 Απριλίου 2027 και θα εκπέμπει ως TY5GG στον ελεύθερο χρόνο του, με FT-757, δίπολα πολλών μπαντών και Spiderbeam 5 μπαντών. Η μακρά παραμονή δίνει πολλές ευκαιρίες για το TY από την Ελλάδα· QSL μόνο μέσω LoTW.",
+      "summary_en": "F5NVF will be in Benin from 10 January to 5 April 2027 and will operate as TY5GG in his spare time, using an FT-757 with multiband dipoles and a 5-band Spiderbeam. The long stay should give plenty of chances to log TY from Europe; QSL via LoTW only.",
+      "sources": [
+        {
+          "name": "DXZone – TY5GG",
+          "url": "https://www.dxzone.com/events/dxpedition/ty5gg-benin/"
+        }
+      ],
+      "added": "2026-12-12",
+      "slug": "ty5gg-benin-2027"
+    },
     {
       "id": "2027-01-zc4a",
       "type": "dxpedition",
@@ -3154,20 +3201,25 @@
       "call": "XR0Z",
       "entity": "Juan Fernández (Alejandro Selkirk, IOTA SA-101)",
       "entity_en": "Juan Fernández Is. (Alejandro Selkirk, IOTA SA-101)",
-      "start": "2026-12-05",
-      "end": "2026-12-15",
+      "start": "",
+      "end": "",
       "bands": [
         "160–6m"
       ],
       "modes": [
         "CW",
         "SSB",
-        "FT8"
+        "FT8",
+        "FM"
       ],
-      "qsl": "M0URX",
-      "summary": "Οι CE3VTZ και XQ7IR ετοιμάζουν δραστηριότητα από το δυσπρόσιτο νησί Alejandro Selkirk του αρχιπελάγους Juan Fernández. Λόγω συντήρησης του πλοίου η αναχώρηση μετατέθηκε για την πρώτη εβδομάδα του Δεκεμβρίου, οπότε η εκπομπή αναμένεται περίπου 5–15/12 και δεν θα προλάβει το CQ WW CW.",
-      "summary_en": "CE3VTZ and XQ7IR are heading to remote Alejandro Selkirk Island in the Juan Fernández group. Vessel maintenance has pushed departure to the first week of December, so activity is now expected around 5–15 Dec and will miss CQ WW CW.",
+      "qsl": "M0URX, LoTW",
+      "summary": "Οι CE3VTZ και XQ7I ετοίμαζαν δραστηριότητα από το δυσπρόσιτο νησί Alejandro Selkirk του αρχιπελάγους Juan Fernández, αλλά μετά από διαδοχικές καθυστερήσεις η αποστολή αναβλήθηκε ώστε να μη συμπέσει με τις γιορτές Χριστουγέννων και Πρωτοχρονιάς. Οι νέες ημερομηνίες θα ανακοινωθούν όταν οριστικοποιηθούν· το QSL παραμένει μέσω M0URX και LoTW.",
+      "summary_en": "CE3VTZ and XQ7I were preparing an operation from remote Alejandro Selkirk Island in the Juan Fernández group, but after repeated delays the trip has been postponed to avoid the Christmas and New Year period. New dates will be announced once confirmed; QSL remains via M0URX and LoTW.",
       "sources": [
+        {
+          "name": "DXZone – XR0Z (postponed)",
+          "url": "https://www.dxzone.com/events/dxpedition/xr0z-juan-fernandez-is/"
+        },
         {
           "name": "DX-World – XR0Z",
           "url": "https://www.dx-world.net/xr0z-alexander-selkirk-island-sa-101/"
@@ -3175,10 +3227,6 @@
         {
           "name": "NG3K – Announced DX Operations",
           "url": "https://www.ng3k.com/Misc/adxo.html"
-        },
-        {
-          "name": "DXZone",
-          "url": "https://www.dxzone.com/events/dxpedition/xr0z-juan-fernandez-is/"
         }
       ],
       "added": "2026-11-16",
