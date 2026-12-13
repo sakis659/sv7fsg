@@ -1,6 +1,89 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "items": [
+    {
+      "id": "2026-12-lighthouse-christmas-lights",
+      "type": "special",
+      "call": "Lighthouse Christmas Lights (ARLHS)",
+      "entity": "Φάροι σε όλο τον κόσμο",
+      "entity_en": "Lighthouses worldwide",
+      "start": "2026-12-19",
+      "end": "2027-01-06",
+      "bands": [
+        "All bands incl. WARC"
+      ],
+      "modes": [
+        "SSB",
+        "CW",
+        "Digital"
+      ],
+      "qsl": "",
+      "summary": "Η ARLHS διοργανώνει ξανά το γιορτινό Lighthouse Christmas Lights, από 19 Δεκεμβρίου 2026 (00:01 UTC) έως 6 Ιανουαρίου 2027 (23:59 UTC). Σταθμοί από φάρους ανταλλάσσουν τον αριθμό ARLHS του φάρου, ενώ οι chasers δίνουν όνομα και χώρα· επιτρέπονται όλες οι μπάντες και όλα τα modes. Καλή ευκαιρία και για ελληνικούς φάρους να βγουν στον αέρα στις γιορτές.",
+      "summary_en": "ARLHS is running its festive Lighthouse Christmas Lights event again, from 19 December 2026 (0001 UTC) to 6 January 2027 (2359 UTC). Lighthouse stations give their ARLHS lighthouse number, while chasers send name and country; any band and any mode may be used. A good chance for lighthouse activators everywhere, Greece included, to get on the air over the holidays.",
+      "sources": [
+        {
+          "name": "ARLHS – Lighthouse Christmas Lights",
+          "url": "https://arlhs.com/events/lighthouse-christmas-lights/"
+        }
+      ],
+      "added": "2026-12-13",
+      "slug": "lighthouse-christmas-lights-arlhs-lighthouses-worldwide-2026"
+    },
+    {
+      "id": "2026-12-ea8-m9whu",
+      "type": "dx",
+      "call": "EA8/M9WHU",
+      "entity": "Κανάριοι Νήσοι (Φουερτεβεντούρα)",
+      "entity_en": "Canary Islands (Fuerteventura)",
+      "start": "2026-12-22",
+      "end": "2027-01-03",
+      "bands": [
+        "HF"
+      ],
+      "modes": [
+        "SSB",
+        "Digital"
+      ],
+      "qsl": "QSL World",
+      "summary": "Ο M9WHU θα περάσει τις γιορτές στη Φουερτεβεντούρα και θα εκπέμπει ως EA8/M9WHU από την Caleta de Fuste, 22 Δεκεμβρίου έως 3 Ιανουαρίου. Θα είναι στα HF με SSB και ψηφιακά modes· όχι σπάνια χώρα, αλλά χρήσιμη για μπάντες και modes που λείπουν.",
+      "summary_en": "M9WHU will spend the holidays on Fuerteventura and operate as EA8/M9WHU from Caleta de Fuste, 22 December to 3 January. Expect HF activity on SSB and digital modes; not a rare entity, but handy for band and mode slots.",
+      "sources": [
+        {
+          "name": "NG3K ADXO",
+          "url": "https://ng3k.com/Misc/adxod.html"
+        }
+      ],
+      "added": "2026-12-13",
+      "slug": "ea8-m9whu-canary-islands-2026"
+    },
+    {
+      "id": "2027-01-xt2max",
+      "type": "dx",
+      "call": "XT2MAX",
+      "entity": "Μπουρκίνα Φάσο",
+      "entity_en": "Burkina Faso",
+      "start": "2027-01-17",
+      "end": "2027-01-24",
+      "bands": [
+        "HF"
+      ],
+      "modes": [
+        "CW",
+        "SSB",
+        "FT8"
+      ],
+      "qsl": "LoTW, DK1MAX",
+      "summary": "Ο Γερμανός DK1MAX θα εκπέμπει ως XT2MAX από την Ουαγκαντούγκου της Μπουρκίνα Φάσο, 17–24 Ιανουαρίου 2027. Θα δουλέψει HF σε CW, SSB και FT8 με 100 W, κάθετη κεραία και δίπολο OCF· QSL μέσω LoTW ή DK1MAX.",
+      "summary_en": "German operator DK1MAX will be active as XT2MAX from Ouagadougou, Burkina Faso, 17–24 January 2027. He plans HF on CW, SSB and FT8 with 100 W into a vertical and an OCF dipole; QSL via LoTW or DK1MAX.",
+      "sources": [
+        {
+          "name": "NG3K ADXO",
+          "url": "https://ng3k.com/Misc/adxod.html"
+        }
+      ],
+      "added": "2026-12-13",
+      "slug": "xt2max-burkina-faso-2027"
+    },
     {
       "id": "2026-12-sx27hny",
       "type": "special",
@@ -116,8 +199,8 @@
       ],
       "modes": [],
       "qsl": "Club Log OQRS, LoTW, direct, bureau",
-      "summary": "Η ομάδα Delta Xray Group με 12 χειριστές ετοιμάζει DXpedition στη Νήσο Πέτρου Α΄, #7 στη λίστα Most Wanted του Club Log. Το πλοίο MV DAP Mares αναχωρεί από τη Χιλή στις 22 Ιανουαρίου 2027 και η ομάδα σκοπεύει να μείνει περίπου τρεις εβδομάδες στην περιοχή, με δύο εβδομάδες λειτουργίας στη στεριά και έως έξι σταθμούς ταυτόχρονα. Οι ακριβείς ημερομηνίες QRV θα εξαρτηθούν από τον καιρό.",
-      "summary_en": "Delta Xray Group is preparing a 12-operator DXpedition to Peter I Island, #7 on Club Log's Most Wanted list. The MV DAP Mares leaves Chile on 22 January 2027, with about three weeks planned around the island and two weeks of operating ashore using up to six stations. Exact on-air dates will depend on the weather.",
+      "summary": "Η ομάδα Delta Xray Group με 12 χειριστές ετοιμάζει DXpedition στη Νήσο Πέτρου Α΄, #7 στη λίστα Most Wanted του Club Log. Το πλοίο MV DAP Mares αναχωρεί από τη Χιλή στις 22 Ιανουαρίου 2027 και η ομάδα σκοπεύει να μείνει περίπου τρεις εβδομάδες στην περιοχή, με δύο εβδομάδες λειτουργίας στη στεριά και έως έξι σταθμούς ταυτόχρονα. Οι ακριβείς ημερομηνίες QRV θα εξαρτηθούν από τον καιρό. Ενημέρωση 11/12: οι νορβηγικές αρχές εξέδωσαν επίσημα την άδεια 3Y0L. Το DXZone αναφέρει πλέον λειτουργία 1–28 Φεβρουαρίου 2027, οπότε οι ημερομηνίες παραμένουν κατά προσέγγιση.",
+      "summary_en": "Delta Xray Group is preparing a 12-operator DXpedition to Peter I Island, #7 on Club Log's Most Wanted list. The MV DAP Mares leaves Chile on 22 January 2027, with about three weeks planned around the island and two weeks of operating ashore using up to six stations. Exact on-air dates will depend on the weather. Update 11 Dec: Norwegian authorities have officially issued the 3Y0L licence. DXZone now lists operation for 1–28 February 2027, so dates remain approximate.",
       "sources": [
         {
           "name": "3Y0L (επίσημη σελίδα)",
@@ -126,6 +209,10 @@
         {
           "name": "DX-World",
           "url": "https://www.dx-world.net/peter-1-island-dxpedition-2027/"
+        },
+        {
+          "name": "DXZone – 3Y0L",
+          "url": "https://www.dxzone.com/events/dxpedition/3y0l-peter-i-2027/"
         }
       ],
       "added": "2026-12-10",
