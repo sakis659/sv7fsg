@@ -1,6 +1,148 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "items": [
+    {
+      "id": "2026-12-saq",
+      "type": "special",
+      "call": "SAQ",
+      "entity": "Grimeton, Σουηδία (17.2 kHz)",
+      "entity_en": "Grimeton, Sweden (17.2 kHz)",
+      "start": "2026-12-24",
+      "end": "2026-12-24",
+      "bands": [
+        "VLF 17.2 kHz"
+      ],
+      "modes": [
+        "CW"
+      ],
+      "qsl": "",
+      "summary": "Ο ιστορικός πομπός SAQ στο Grimeton της Σουηδίας, με τη μηχανική γεννήτρια Alexanderson, στέλνει το χριστουγεννιάτικο τηλεγράφημά του την Πέμπτη 24 Δεκεμβρίου στις 08:00 UTC (10:00 ώρα Ελλάδας), στους 17.2 kHz CW. Ο συντονισμός ξεκινά γύρω στις 07:30 UTC και τα πρώτα «VVV DE SAQ» αναμένονται περίπου στις 07:45 UTC. Για όσους δεν έχουν δέκτη VLF, προβλέπεται ζωντανή μετάδοση στο YouTube από τις 07:25 UTC.",
+      "summary_en": "The historic SAQ transmitter at Grimeton, Sweden, with its mechanical Alexanderson alternator, sends its Christmas telegram on Thursday 24 December at 08:00 UTC on 17.2 kHz CW. Tuning starts around 07:30 UTC and the first \"VVV DE SAQ\" is expected at about 07:45 UTC. If you have no VLF receiver, a YouTube live stream is planned from 07:25 UTC.",
+      "sources": [
+        {
+          "name": "SWLing Post – SAQ Christmas telegram 2026",
+          "url": "https://swling.com/blog/2026/12/radio-waves-in-defense-of-the-bbc-what-really-led-to-the-decline-of-sw-and-saq-to-deliver-a-christmas-telegram/"
+        },
+        {
+          "name": "Alexander – SAQ Grimeton",
+          "url": "https://alexander.n.se/en/time-for-the-traditional-christmas-transmission/"
+        }
+      ],
+      "added": "2026-12-15",
+      "slug": "saq-grimeton-sweden-2026"
+    },
+    {
+      "id": "2026-12-4x7x",
+      "type": "special",
+      "call": "4X7X",
+      "entity": "Ισραήλ (Tabgha)",
+      "entity_en": "Israel (Tabgha)",
+      "start": "2026-12-18",
+      "end": "2026-12-20",
+      "bands": [],
+      "modes": [],
+      "qsl": "via 4X6ZM",
+      "summary": "Μέλη της ισραηλινής ένωσης IARC βγαίνουν ως 4X7X από την Εκκλησία του Πολλαπλασιασμού των Άρτων στην Tabgha, από 18 έως 20 Δεκεμβρίου. Ανήκει στη σειρά σταθμών «Christmas 2026», στην οποία αναμένεται και ο 4X8X από το μοναστήρι Βενεδικτίνων στο Abu Ghosh, χωρίς ημερομηνίες ακόμη. QSL και για τα δύο μέσω 4X6ZM· ζώνες και modes δεν έχουν ανακοινωθεί.",
+      "summary_en": "Members of the Israeli society IARC will sign 4X7X from the Church of the Multiplication at Tabgha on 18–20 December. It is part of the \"Christmas 2026\" series of stations, which should also include 4X8X from the Benedictine monastery in Abu Ghosh, with dates still to be announced. QSL for both via 4X6ZM; bands and modes have not been published.",
+      "sources": [
+        {
+          "name": "425 DX News #1857 (SWARL)",
+          "url": "https://swarl.org/news/2026-12-05/425-dx-news-1857"
+        }
+      ],
+      "added": "2026-12-15",
+      "slug": "4x7x-israel-2026"
+    },
+    {
+      "id": "2026-12-rac-winter",
+      "type": "contest",
+      "call": "RAC Winter Contest",
+      "entity": "Contest",
+      "entity_en": "Contest",
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "bands": [
+        "160m",
+        "80m",
+        "40m",
+        "20m",
+        "15m",
+        "10m",
+        "6m",
+        "2m"
+      ],
+      "modes": [
+        "CW",
+        "SSB"
+      ],
+      "qsl": "",
+      "summary": "Το χειμερινό contest των Καναδών ραδιοερασιτεχνών (RAC) γίνεται την Κυριακή 27 Δεκεμβρίου, 00:00–23:59 UTC, σε CW και SSB. Οι σταθμοί εκτός Καναδά δίνουν RS(T) και αύξοντα αριθμό, ενώ οι Καναδοί την επαρχία ή την περιφέρειά τους. Είναι καλή ευκαιρία για καναδικές επαρχίες· δείτε τους τελικούς κανόνες του RAC πριν από την έναρξη.",
+      "summary_en": "The winter contest of Radio Amateurs of Canada (RAC) takes place on Sunday 27 December, 00:00–23:59 UTC, on CW and SSB. Stations outside Canada send RS(T) and a serial number, while Canadians give their province or territory. It is a good chance to collect Canadian provinces; check RAC's final rules before the start.",
+      "sources": [
+        {
+          "name": "RAC – Contesting",
+          "url": "https://www.rac.ca/contesting-results/"
+        },
+        {
+          "name": "DXQSL – RAC Winter Contest 2026",
+          "url": "https://dxqsl.com/contests/rac-winter-contest/"
+        },
+        {
+          "name": "WA7BNM Contest Calendar",
+          "url": "https://www.contestcalendar.com/contestcal.php"
+        }
+      ],
+      "added": "2026-12-15",
+      "slug": "rac-winter-contest-2026"
+    },
+    {
+      "id": "2027-01-5z4-oz6abl",
+      "type": "dx",
+      "call": "5Z4/OZ6ABL",
+      "entity": "Κένυα (Watamu)",
+      "entity_en": "Kenya (Watamu)",
+      "start": "2027-01-10",
+      "end": "2027-03-03",
+      "bands": [
+        "HF incl. 80m"
+      ],
+      "modes": [],
+      "qsl": "",
+      "summary": "Ο Δανός Michael, OZ6ABL, επιστρέφει στο Watamu, στις ακτές της Κένυας, και θα εκπέμπει ως 5Z4/OZ6ABL από 10 Ιανουαρίου έως 3 Μαρτίου 2027. Θα χρησιμοποιήσει το ίδιο διακριτικό με πέρυσι, στα HF και στα 80 μέτρα. Η μεγάλη διάρκεια δίνει πολλές ευκαιρίες για QSO από την Ελλάδα.",
+      "summary_en": "Danish operator Michael, OZ6ABL, returns to Watamu on the Kenyan coast and will sign 5Z4/OZ6ABL from 10 January to 3 March 2027. He keeps the same callsign as last year, working the HF bands including 80 m. The long stay leaves plenty of time to get him in the log.",
+      "sources": [
+        {
+          "name": "POTACAT – DXpeditions (via DX-World)",
+          "url": "https://potacat.com/dxpeditions/"
+        }
+      ],
+      "added": "2026-12-15",
+      "slug": "5z4-oz6abl-kenya-2027"
+    },
+    {
+      "id": "2027-01-ji1izs-jd1",
+      "type": "dx",
+      "call": "JI1IZS/JD1",
+      "entity": "Ογκασαβάρα – Chichijima (IOTA AS-031)",
+      "entity_en": "Ogasawara – Chichijima (IOTA AS-031)",
+      "start": "2027-01-07",
+      "end": "2027-01-10",
+      "bands": [
+        "40–15m"
+      ],
+      "modes": [],
+      "qsl": "",
+      "summary": "Ο Rick, JI1IZS, θα βρίσκεται στο νησί Chichijima του συμπλέγματος Ογκασαβάρα από 7 έως 10 Ιανουαρίου 2027 και θα εκπέμπει ως JI1IZS/JD1 στα 40–15 μέτρα. Η δραστηριότητα μετρά για το IOTA AS-031 και περιλαμβάνει πάρκα POTA και WWFF (JP-0015, JP-1288, JAFF-0018, JAFF-0098).",
+      "summary_en": "Rick, JI1IZS, will be on Chichijima in the Ogasawara group from 7 to 10 January 2027, signing JI1IZS/JD1 on 40–15 m. The activity counts for IOTA AS-031 and includes POTA and WWFF parks (JP-0015, JP-1288, JAFF-0018, JAFF-0098).",
+      "sources": [
+        {
+          "name": "POTACAT – DXpeditions (via DX-World)",
+          "url": "https://potacat.com/dxpeditions/"
+        }
+      ],
+      "added": "2026-12-15",
+      "slug": "ji1izs-jd1-ogasawara-chichijima-2027"
+    },
     {
       "id": "2026-12-vk9wa",
       "type": "dx",
@@ -367,7 +509,7 @@
       "entity": "Σρι Λάνκα, Φίτζι, Ουάλις (OC-016, OC-054)",
       "entity_en": "Sri Lanka, Fiji, Wallis (OC-016, OC-054)",
       "start": "2026-12-17",
-      "end": "2027-01-09",
+      "end": "2027-01-29",
       "bands": [
         "HF"
       ],
@@ -375,8 +517,8 @@
         "CW"
       ],
       "qsl": "OE3GEA (bureau/direct)",
-      "summary": "Ο Αυστριακός Gerhard, OE3GEA, ξεκινά ταξίδι με CW στα 100 W: Σρι Λάνκα 17–24/12 (διακριτικό 4S7 προς ανακοίνωση), Vanua Levu των Φίτζι ως 3D2GE 26/12–1/1, Ουάλις ως FW/OE3GEA 2–6/1 και Viti Levu ως 3D2GE 7–9/1. Το ταξίδι συνεχίζει τον Ιανουάριο προς VK8, Κόκος Κίλινγκ και Νήσο Χριστουγέννων.",
-      "summary_en": "Austrian operator Gerhard, OE3GEA, is setting off on a 100 W CW trip: Sri Lanka 17–24 Dec (4S7 call to be announced), Vanua Levu, Fiji as 3D2GE 26 Dec–1 Jan, Wallis as FW/OE3GEA 2–6 Jan, and Viti Levu as 3D2GE 7–9 Jan. The trip continues later in January to VK8, Cocos Keeling and Christmas Island.",
+      "summary": "Ο Αυστριακός Gerhard, OE3GEA, ξεκινά ταξίδι με CW στα 100 W: Σρι Λάνκα 17–24/12 (διακριτικό 4S7 προς ανακοίνωση), Vanua Levu των Φίτζι ως 3D2GE 26/12–1/1, Ουάλις ως FW/OE3GEA 2–6/1 και Viti Levu ως 3D2GE 7–9/1. Συνεχίζει ως VK8/OE3GEA 11–16/1 και ως VK9/OE3GEA από τα νησιά Κόκος Κίλινγκ 19–22/1 και τη Νήσο των Χριστουγέννων 23–29/1.",
+      "summary_en": "Austrian operator Gerhard, OE3GEA, is setting off on a 100 W CW trip: Sri Lanka 17–24 Dec (4S7 call to be announced), Vanua Levu, Fiji as 3D2GE 26 Dec–1 Jan, Wallis as FW/OE3GEA 2–6 Jan, and Viti Levu as 3D2GE 7–9 Jan. He then continues as VK8/OE3GEA 11–16 Jan and as VK9/OE3GEA from Cocos (Keeling) 19–22 Jan and Christmas Island 23–29 Jan.",
       "sources": [
         {
           "name": "DX-World",
@@ -385,6 +527,10 @@
         {
           "name": "NG3K ADXO",
           "url": "https://www.ng3k.com/misc/adxo.html"
+        },
+        {
+          "name": "425 DX News #1858 (SWARL)",
+          "url": "https://swarl.org/news/2026-12-11/425-dx-news-1858"
         }
       ],
       "added": "2026-12-10",
