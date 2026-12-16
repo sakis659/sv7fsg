@@ -1,6 +1,166 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "items": [
+    {
+      "id": "2026-12-russian-160",
+      "type": "contest",
+      "call": "Russian 160m DX Contest",
+      "entity": "Contest",
+      "entity_en": "Contest",
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "bands": [
+        "160m"
+      ],
+      "modes": [
+        "CW",
+        "SSB"
+      ],
+      "qsl": "",
+      "summary": "Το Russian 160m DX Contest γίνεται το βράδυ της Παρασκευής 18 Δεκεμβρίου, 18:00–20:59 UTC (20:00–22:59 ώρα Ελλάδας), μόνο στα 160 μέτρα. Δίνετε RS(T) και locator 4 χαρακτήρων (π.χ. KM17), οι πόντοι αυξάνονται με την απόσταση και τα QSO σε SSB μετρούν διπλά. Ένα ημερολόγιο γράφει έναρξη στις 17:00 UTC, οπότε δείτε τους κανόνες πριν βγείτε.",
+      "summary_en": "The Russian 160m DX Contest takes place on the evening of Friday 18 December, 1800–2059 UTC, on 160 metres only. The exchange is RS(T) plus your 4-character grid square, points grow with distance and SSB contacts count double. One calendar lists a 1700 UTC start, so check the rules before you get on.",
+      "sources": [
+        {
+          "name": "WA7BNM Contest Calendar",
+          "url": "https://www.contestcalendar.com/weeklycont.php"
+        },
+        {
+          "name": "Radioamateur.today – Contests",
+          "url": "https://www.radioamateur.today/contests/"
+        }
+      ],
+      "added": "2026-12-16",
+      "slug": "russian-160m-dx-contest-2026"
+    },
+    {
+      "id": "2026-12-proves-taygeta",
+      "type": "satellite",
+      "call": "PROVES-Taygeta",
+      "entity": "Δορυφόροι",
+      "entity_en": "Satellites",
+      "start": "",
+      "end": "",
+      "approx": true,
+      "bands": [
+        "70cm (437.400 MHz)",
+        "13cm (2422 MHz)"
+      ],
+      "modes": [
+        "LoRa",
+        "FSK"
+      ],
+      "qsl": "",
+      "summary": "Ένας φοιτητικός CubeSat του Cal Poly Pomona, από το πρόγραμμα PROVES, αφέθηκε σε τροχιά από τον ISS στις αρχές Δεκεμβρίου· από τα στοιχεία της AMSAT προκύπτει ότι πρόκειται για τον PROVES-Taygeta. Προορίζεται για ψηφιακή αναμετάδοση πακέτων από ραδιοερασιτέχνες και έχει κάμερα, με εικόνες που θα μπορούμε να κατεβάζουμε. Η IARU έχει συντονίσει downlink στους 437.400 MHz (LoRa) και 2422 MHz· δεν έχουμε βρει ακόμη επιβεβαίωση ότι λειτουργεί.",
+      "summary_en": "A student CubeSat from Cal Poly Pomona's PROVES programme was released into orbit from the ISS in early December; AMSAT's details point to PROVES-Taygeta. It is meant to relay digital packets for radio amateurs and carries a camera whose images hams will be able to download. The IARU has coordinated downlinks on 437.400 MHz (LoRa) and 2422 MHz; we have not yet found confirmation that it is operational.",
+      "sources": [
+        {
+          "name": "MyNewsLA",
+          "url": "https://mynewsla.com/education/2026/12/02/cal-poly-pomona-student-built-satellite-deployed-from-space-station/"
+        },
+        {
+          "name": "AMSAT ANS-347",
+          "url": "https://www.amsat.org/ans-347-amsat-news-service-weekly-bulletins/"
+        },
+        {
+          "name": "IARU Satellite Coordination",
+          "url": "https://iaru.amsat-uk.org/formal_detail.php?serialnum=1057"
+        }
+      ],
+      "added": "2026-12-16",
+      "slug": "proves-taygeta-satellites-2026"
+    },
+    {
+      "id": "2026-12-hungary-7300",
+      "type": "news",
+      "call": "Hungary 7200–7300 kHz",
+      "entity": "Ουγγαρία",
+      "entity_en": "Hungary",
+      "start": "2026-11-29",
+      "end": "2027-05-31",
+      "approx": true,
+      "bands": [
+        "40m (7200–7300 kHz)"
+      ],
+      "modes": [
+        "CW",
+        "SSB"
+      ],
+      "qsl": "",
+      "summary": "Η Ουγγαρία γίνεται η πρώτη χώρα της IARU Region 1 που επιτρέπει πειραματική ραδιοερασιτεχνική εκπομπή στους 7200–7300 kHz, έπειτα από πρωτοβουλία της ένωσης MRASZ. Ανακοινώθηκε στις 29 Νοεμβρίου και η άδεια ισχύει έως 31 Μαΐου 2027 για δέκα συγκεκριμένα QTH, με CW και SSB και έως 1500 W. Δεν είναι γενική επέκταση των 40 μέτρων, αλλά σταθμοί όπως οι HG1S, HG5A και HA3DX αξίζουν μια ακρόαση πάνω από τους 7200.",
+      "summary_en": "Hungary becomes the first IARU Region 1 country to allow experimental amateur operation on 7200–7300 kHz, on the initiative of its national society MRASZ. It was announced on 29 November and the licence runs until 31 May 2027 for ten specific locations, CW and SSB with up to 1500 W. It is not a general extension of the 40 m band, but stations such as HG1S, HG5A and HA3DX are worth a listen above 7200.",
+      "sources": [
+        {
+          "name": "MRASZ",
+          "url": "https://mrasz.org/18-news/34-on-the-initiative-of-mrasz-hungary-becomes-the-first-country-in-iaru-region-1-to-authorise-experimental-amateur-radio-operation-in-the-7200-7300-khz-frequency-range-at-ten-designated-qths"
+        },
+        {
+          "name": "425 DX News #1858 (SWARL)",
+          "url": "https://swarl.org/news/2026-12-11/425-dx-news-1858"
+        }
+      ],
+      "added": "2026-12-16",
+      "slug": "hungary-7200-7300-khz-2026"
+    },
+    {
+      "id": "2026-12-ve9cf-vy2",
+      "type": "dx",
+      "call": "VE9CF/VY2",
+      "entity": "Νήσος Πρίγκιπα Εδουάρδου, Καναδάς (IOTA NA-029)",
+      "entity_en": "Prince Edward Island, Canada (IOTA NA-029)",
+      "start": "2026-12-23",
+      "end": "2026-12-25",
+      "bands": [
+        "HF"
+      ],
+      "modes": [
+        "SSB",
+        "FT8",
+        "FT4"
+      ],
+      "qsl": "LoTW, Club Log OQRS, home call",
+      "summary": "Ο Stuart, VE9CF, περνά τα Χριστούγεννα στη Νήσο του Πρίγκιπα Εδουάρδου και θα βγαίνει ως VE9CF/VY2 από 23 έως 25 Δεκεμβρίου. Θα δουλέψει διάφορες μπάντες HF σε SSB και FT8/FT4. Καλή ευκαιρία για όσους μαζεύουν IOTA ή τις επαρχίες του Καναδά.",
+      "summary_en": "Stuart, VE9CF, will be on Prince Edward Island over Christmas, signing VE9CF/VY2 from 23 to 25 December. He plans to use various HF bands on SSB and FT8/FT4. A nice chance for IOTA and Canadian province chasers.",
+      "sources": [
+        {
+          "name": "425 DX News #1858 (SWARL)",
+          "url": "https://swarl.org/news/2026-12-11/425-dx-news-1858"
+        }
+      ],
+      "added": "2026-12-16",
+      "slug": "ve9cf-vy2-prince-edward-island-canada-2026"
+    },
+    {
+      "id": "2027-01-agcw-hnyc",
+      "type": "contest",
+      "call": "AGCW Happy New Year Contest",
+      "entity": "Contest",
+      "entity_en": "Contest",
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "bands": [
+        "80m",
+        "40m",
+        "20m"
+      ],
+      "modes": [
+        "CW"
+      ],
+      "qsl": "",
+      "summary": "Το Happy New Year Contest της AGCW ανοίγει τη χρονιά την Παρασκευή 1 Ιανουαρίου, 09:00–12:00 UTC (11:00–14:00 ώρα Ελλάδας), με CW στα 80, 40 και 20 μέτρα. Δίνετε RST και αύξοντα αριθμό, τα μέλη της AGCW προσθέτουν τον αριθμό μέλους τους και μετρούν ως πολλαπλασιαστές. Υπάρχει και κατηγορία έως 5 W· τα logs υποβάλλονται έως 14 Ιανουαρίου.",
+      "summary_en": "AGCW's Happy New Year Contest opens the year on Friday 1 January, 0900–1200 UTC, CW on 80, 40 and 20 metres. The exchange is RST plus a serial number; AGCW members add their membership number and count as multipliers. There is a class for up to 5 W, and logs are due by 14 January.",
+      "sources": [
+        {
+          "name": "AGCW – HNYC rules",
+          "url": "https://www.agcw.de/contest/hnyc/hnyc-engl/"
+        },
+        {
+          "name": "WA7BNM Contest Calendar",
+          "url": "https://www.contestcalendar.com/contestcal.php"
+        }
+      ],
+      "added": "2026-12-16",
+      "slug": "agcw-happy-new-year-contest-2027"
+    },
     {
       "id": "2026-12-saq",
       "type": "special",
