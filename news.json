@@ -1,6 +1,140 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "items": [
+    {
+      "id": "2026-12-sz1a-cw-course",
+      "type": "news",
+      "call": "SZ1A – CW course",
+      "entity": "Ελλάδα – Μαθήματα Morse στα ελληνικά",
+      "entity_en": "Greece – Morse code course in Greek",
+      "start": "",
+      "end": "",
+      "approx": true,
+      "bands": [],
+      "modes": [
+        "CW"
+      ],
+      "qsl": "",
+      "summary": "Η ομάδα SZ1A (RAAWG) στηρίζει νέο διαδικτυακό σεμινάριο Morse για αρχάριους, στα ελληνικά, στο πλαίσιο του CW Academy των CWops, με εκπαιδευτή τον Γιάννη SV1PMQ. Είναι 16 μαθήματα σε δύο μήνες, δύο την εβδομάδα, για έξι συμμετέχοντες από την Ελλάδα ή το εξωτερικό. Η έναρξη προβλέπεται για τέλη Δεκεμβρίου ή αρχές Ιανουαρίου· δηλώσεις από τη φόρμα επικοινωνίας του SZ1A ή απευθείας στον SV1PMQ.",
+      "summary_en": "The SZ1A group (RAAWG) is supporting a new online beginners' Morse course taught in Greek, part of the CWops CW Academy, with Giannis SV1PMQ as instructor. It runs for 16 lessons over two months, two a week, with six places open to students in Greece or abroad. The start is expected in late December or early January; apply through SZ1A's contact form or directly to SV1PMQ.",
+      "sources": [
+        {
+          "name": "SZ1A",
+          "url": "https://sz1a.org/en/news-announcements/new-beginner-morse-code-course-in-greek-from-cw-academy/"
+        }
+      ],
+      "added": "2026-12-17",
+      "slug": "sz1a-cw-course-greece-morse-code-course-in-greek-2026"
+    },
+    {
+      "id": "2026-12-pz5pe",
+      "type": "dx",
+      "call": "PZ5PE",
+      "entity": "Σουρινάμ",
+      "entity_en": "Suriname",
+      "start": "2026-12-15",
+      "end": "",
+      "approx": true,
+      "bands": [
+        "17m"
+      ],
+      "modes": [
+        "CW"
+      ],
+      "qsl": "",
+      "summary": "Μετά τη Γαλλική Γουιάνα, ο Γερμανός Rudi, DK7PE, εκπέμπει τώρα από το Σουρινάμ ως PZ5PE, από τον σταθμό του PZ5RA. Ως τις 15 Δεκεμβρίου είχε αναφερθεί σε CW στα 17 μέτρα. Δεν έχει ανακοινωθεί ημερομηνία λήξης, οπότε μην το αφήσετε για αργότερα.",
+      "summary_en": "After French Guiana, German operator Rudi, DK7PE, is now on the air from Suriname as PZ5PE, using the PZ5RA station. As of 15 December he had been reported on 17 m CW. No end date has been announced, so do not leave it too late.",
+      "sources": [
+        {
+          "name": "DX-World",
+          "url": "https://www.dx-world.net/"
+        }
+      ],
+      "added": "2026-12-17",
+      "slug": "pz5pe-suriname-2026"
+    },
+    {
+      "id": "2026-12-vy0zoo",
+      "type": "dx",
+      "call": "VY0ZOO",
+      "entity": "Καναδάς – νησί Igloolik (IOTA NA-174)",
+      "entity_en": "Canada – Igloolik Island (IOTA NA-174)",
+      "start": "2026-12-12",
+      "end": "2026-12-20",
+      "bands": [],
+      "modes": [],
+      "qsl": "via VE2XB",
+      "summary": "Ο Mike, VY0ZOO, βρίσκεται στο νησί Igloolik της καναδικής Αρκτικής (NA-174) και βγαίνει στον αέρα στον ελεύθερο χρόνο του έως τις 20 Δεκεμβρίου. Δεν έχουν ανακοινωθεί μπάντες ή ώρες, οπότε παρακολουθείτε το cluster. QSL μέσω VE2XB.",
+      "summary_en": "Mike, VY0ZOO, is on Igloolik Island in the Canadian Arctic (NA-174) and is on the air in his spare time until 20 December. No bands or operating times have been announced, so keep an eye on the cluster. QSL via VE2XB.",
+      "sources": [
+        {
+          "name": "425 DX News #1858 (SWARL)",
+          "url": "https://swarl.org/news/2026-12-11/425-dx-news-1858"
+        }
+      ],
+      "added": "2026-12-17",
+      "slug": "vy0zoo-canada-igloolik-island-2026",
+      "approx": true
+    },
+    {
+      "id": "2027-01-arrl-rtty-roundup",
+      "type": "contest",
+      "call": "ARRL RTTY Roundup",
+      "entity": "Contest",
+      "entity_en": "Contest",
+      "start": "2027-01-02",
+      "end": "2027-01-03",
+      "bands": [
+        "80m",
+        "40m",
+        "20m",
+        "15m",
+        "10m"
+      ],
+      "modes": [
+        "RTTY"
+      ],
+      "qsl": "",
+      "summary": "Το πρώτο μεγάλο ψηφιακό contest του 2027 ξεκινά το Σάββατο 2 Ιανουαρίου στις 18:00 UTC (20:00 ώρα Ελλάδας) και τελειώνει την Κυριακή 3 Ιανουαρίου στις 23:59 UTC. Οι σταθμοί εκτός ΗΠΑ και Καναδά δίνουν RST και αύξοντα αριθμό, ενώ οι Αμερικανοί και οι Καναδοί δίνουν πολιτεία ή επαρχία.",
+      "summary_en": "The first big digital contest of 2027 starts on Saturday 2 January at 1800 UTC and ends on Sunday 3 January at 2359 UTC. Stations outside the US and Canada send RST and a serial number, while US and Canadian stations send their state or province.",
+      "sources": [
+        {
+          "name": "DXZone – ARRL RTTY Roundup",
+          "url": "https://www.dxzone.com/events/contest/arrl-rtty-roundup/"
+        },
+        {
+          "name": "WA7BNM Contest Calendar",
+          "url": "https://www.contestcalendar.com/contestcal.php"
+        }
+      ],
+      "added": "2026-12-17",
+      "slug": "arrl-rtty-roundup-2027"
+    },
+    {
+      "id": "2027-01-pj7-n4xtt",
+      "type": "dx",
+      "call": "PJ7/N4XTT",
+      "entity": "Σιντ Μάρτεν (Simpson Bay)",
+      "entity_en": "Sint Maarten (Simpson Bay)",
+      "start": "2027-01-19",
+      "end": "2027-01-27",
+      "approx": true,
+      "bands": [
+        "HF"
+      ],
+      "modes": [],
+      "qsl": "LoTW",
+      "summary": "Ο N4XTT θα εκπέμπει στα HF ως PJ7/N4XTT από το Simpson Bay του Σιντ Μάρτεν, περίπου από 19 έως 27 Ιανουαρίου 2027. Είναι δραστηριότητα διακοπών και οι ημερομηνίες είναι ακόμη προσωρινές. Επιβεβαίωση μέσω LoTW.",
+      "summary_en": "N4XTT will be on HF as PJ7/N4XTT from Simpson Bay, Sint Maarten, from about 19 to 27 January 2027. It is a holiday-style operation and the dates are still tentative. Confirmation is via LoTW.",
+      "sources": [
+        {
+          "name": "NG3K ADXO",
+          "url": "https://www.ng3k.com/misc/adxo.html"
+        }
+      ],
+      "added": "2026-12-17",
+      "slug": "pj7-n4xtt-sint-maarten-2027"
+    },
     {
       "id": "2026-12-russian-160",
       "type": "contest",
@@ -258,7 +392,7 @@
     {
       "id": "2027-01-5z4-oz6abl",
       "type": "dx",
-      "call": "5Z4/OZ6ABL",
+      "call": "5Z4BF",
       "entity": "Κένυα (Watamu)",
       "entity_en": "Kenya (Watamu)",
       "start": "2027-01-10",
@@ -266,11 +400,20 @@
       "bands": [
         "HF incl. 80m"
       ],
-      "modes": [],
-      "qsl": "",
-      "summary": "Ο Δανός Michael, OZ6ABL, επιστρέφει στο Watamu, στις ακτές της Κένυας, και θα εκπέμπει ως 5Z4/OZ6ABL από 10 Ιανουαρίου έως 3 Μαρτίου 2027. Θα χρησιμοποιήσει το ίδιο διακριτικό με πέρυσι, στα HF και στα 80 μέτρα. Η μεγάλη διάρκεια δίνει πολλές ευκαιρίες για QSO από την Ελλάδα.",
-      "summary_en": "Danish operator Michael, OZ6ABL, returns to Watamu on the Kenyan coast and will sign 5Z4/OZ6ABL from 10 January to 3 March 2027. He keeps the same callsign as last year, working the HF bands including 80 m. The long stay leaves plenty of time to get him in the log.",
+      "modes": [
+        "FT8",
+        "FT4",
+        "CW",
+        "SSB"
+      ],
+      "qsl": "Via OZ6ABL, LoTW, Club Log OQRS",
+      "summary": "Ο Δανός Michael, OZ6ABL, επιστρέφει στο Watamu, στις ακτές της Κένυας, από 10 Ιανουαρίου έως 3 Μαρτίου 2027, με νέο διακριτικό: 5Z4BF αντί για 5Z4/OZ6ABL. Θα δουλεύει κυρίως FT8 και FT4, με λίγο CW και SSB, στα HF και, αν όλα πάνε καλά, στα 80 μέτρα. Η μεγάλη διάρκεια δίνει πολλές ευκαιρίες για QSO από την Ελλάδα.",
+      "summary_en": "Danish operator Michael, OZ6ABL, returns to Watamu on the Kenyan coast from 10 January to 3 March 2027 with a new callsign: 5Z4BF instead of 5Z4/OZ6ABL. He will mostly use FT8 and FT4, with some CW and SSB, on HF and, if all goes well, 80 m. The long stay leaves plenty of time to get him in the log.",
       "sources": [
+        {
+          "name": "DX-World – 5Z4BF",
+          "url": "https://www.dx-world.net/5z4bf-kenya/"
+        },
         {
           "name": "POTACAT – DXpeditions (via DX-World)",
           "url": "https://potacat.com/dxpeditions/"
@@ -534,18 +677,25 @@
       "call": "SX27HNY",
       "entity": "Ελλάδα – 5th Ocean Club (ελληνικό τμήμα)",
       "entity_en": "Greece – 5th Ocean Club (Greek section)",
-      "start": "",
-      "end": "",
-      "approx": true,
-      "bands": [],
-      "modes": [],
-      "qsl": "",
-      "summary": "Το ελληνικό τμήμα του διεθνούς 5th Ocean Club ετοιμάζει ειδική εκπομπή με το διακριτικό SX27HNY, το οποίο παραπέμπει στην υποδοχή του νέου έτους 2027. Η ΕΕΡ ανακοίνωσε τη δραστηριότητα· ημερομηνίες, μπάντες και όροι QSL/διπλώματος θα βρείτε στη σελίδα της ανακοίνωσης.",
-      "summary_en": "The Greek section of the international 5th Ocean Club is preparing a special event station with the call SX27HNY, a call that points to welcoming the new year 2027. RAAG has announced the activity; see the announcement page for dates, bands and QSL/award details.",
+      "start": "2027-01-04",
+      "end": "2027-01-15",
+      "bands": [
+        "160m–70cm"
+      ],
+      "modes": [
+        "All modes"
+      ],
+      "qsl": "eQSL, LoTW, Club Log, QRZ.com (no paper QSL)",
+      "summary": "Το ελληνικό τμήμα του 5th Ocean Club υποδέχεται το 2027 με το ειδικό διακριτικό SX27HNY, από 4 έως 15 Ιανουαρίου, από τα 160 μέτρα έως τα 70 εκατοστά σε όλα τα modes. Χειριστές είναι οι SV1AHH, SV1GGF και SV1JFL. Κάθε QSO με το SX27HNY δίνει 6 βαθμούς και με μέλη του club 3· με 27 βαθμούς κατεβάζετε δωρεάν δίπλωμα από το Hamlog.online.",
+      "summary_en": "The Greek section of the 5th Ocean Club welcomes 2027 with the special call SX27HNY, on the air from 4 to 15 January from 160 m to 70 cm in all modes. The operators are SV1AHH, SV1GGF and SV1JFL. Each QSO with SX27HNY is worth 6 points and contacts with club members 3; with 27 points you can download a free award from Hamlog.online.",
       "sources": [
         {
           "name": "RAAG – SX27HNY",
           "url": "https://raag.org/sx27hny-greece/"
+        },
+        {
+          "name": "SvZone",
+          "url": "https://www.svzone.eu/2026/12/2027-sx27hny-5th-ocean-club.html"
         }
       ],
       "added": "2026-12-12",
@@ -1952,12 +2102,16 @@
         "CW"
       ],
       "qsl": "",
-      "summary": "Ο Alexey, UG1A, έφτασε στις 27 Νοεμβρίου στον ρωσικό σταθμό Vostok, μετά από 17 ημέρες πορείας με το κομβόι από το Progress, και εκπέμπει ως RI1ANI με IC-718 και κάθετη κεραία 5 μέτρων. Μέχρι τώρα ακούγεται σε CW στα 30, 20 και 15 μέτρα. Από περίπου 10 Δεκεμβρίου έως αρχές Ιανουαρίου σχεδιάζεται και η διαδρομή προς το Dome B, οπότε οι ημερομηνίες είναι ενδεικτικές.",
-      "summary_en": "Alexey, UG1A, reached Russia's Vostok Station on 27 November after a 17-day convoy trek from Progress, and is signing RI1ANI with an IC-718 and a 5 m vertical. So far he has been heard on CW on 30, 20 and 15m. A traverse onward to Dome B is planned from around 10 December into early January, so dates are indicative.",
+      "summary": "Ο Alexey, UG1A, που εκπέμπει ως RI1ANI από τον ρωσικό σταθμό Vostok, ξεκίνησε σύμφωνα με ενημέρωση της 16ης Δεκεμβρίου την πορεία προς το Dome B. Η διαδρομή είναι περίπου 300 χλμ. και υπολογίζεται σε δύο εβδομάδες, αν το επιτρέψει ο καιρός. Έχει ακουστεί σε CW στα 30, 20 και 15 μέτρα με IC-718 και κάθετη κεραία 5 μέτρων· οι ημερομηνίες είναι ενδεικτικές.",
+      "summary_en": "Alexey, UG1A, signing RI1ANI from Russia's Vostok Station, has set off on the traverse to Dome B, according to a 16 December update. The route is about 300 km and is expected to take two weeks, weather permitting. He has been heard on CW on 30, 20 and 15 m with an IC-718 and a 5 m vertical; dates are indicative.",
       "sources": [
         {
           "name": "DX-World – RI1ANI",
           "url": "https://www.dx-world.net/ri1ani-antarctica/"
+        },
+        {
+          "name": "DX-World (16 Dec update)",
+          "url": "https://www.dx-world.net/"
         }
       ],
       "added": "2026-11-29",
