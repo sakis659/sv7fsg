@@ -1,6 +1,100 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-18",
   "digests": [
+    {
+      "id": "2026-12-18",
+      "date": "2026-12-18",
+      "title_en": "Unpatched Wi-Fi flaws in MediaTek routers, an open map of GNSS interference at sea, Greece's 3.8–4.2 GHz band, Italy moves to SORA 2.5",
+      "title_el": "Αδιόρθωτα κενά Wi-Fi σε router με MediaTek, ανοιχτός χάρτης παρεμβολών GNSS στη θάλασσα, η ζώνη 3,8–4,2 GHz στην Ελλάδα, η Ιταλία περνά στο SORA 2.5",
+      "intro_en": "The main story is at home: a researcher published serious flaws in a MediaTek Wi-Fi driver used in some consumer routers, and neither WPA3 nor a new password helps. A Danish company is looking for coastal hosts in Europe to map GNSS jamming and spoofing at sea. In Greece, EETT closed its consultation on local networks in 3800–4200 MHz, and Italy set the date for its switch to the newer drone risk assessment method.",
+      "intro_el": "Το κύριο θέμα μάς αφορά στο σπίτι: ερευνητής δημοσίευσε σοβαρά κενά σε οδηγό Wi-Fi της MediaTek που υπάρχει σε ορισμένα οικιακά router, και ούτε το WPA3 ούτε η αλλαγή κωδικού βοηθούν. Δανέζικη εταιρεία αναζητά εθελοντές σε ευρωπαϊκές ακτές για να χαρτογραφήσει τις παρεμβολές GNSS στη θάλασσα. Στην Ελλάδα, η ΕΕΤΤ ολοκλήρωσε τη διαβούλευση για τα τοπικά δίκτυα στα 3800–4200 MHz, ενώ η Ιταλία όρισε πότε περνά στη νεότερη μέθοδο εκτίμησης κινδύνου για drones.",
+      "items": [
+        {
+          "topic": "wireless",
+          "title_en": "MediaTek router driver flaws let outsiders join Wi-Fi without the password",
+          "summary_en": "On 12 December a researcher published a set of flaws, named SAEnguine, in mt_wifi, MediaTek's closed-source Wi-Fi driver for routers. The most serious lets someone within radio range join a WPA2 or WPA3 network without knowing the password; others can knock clients off or reboot the router. It was demonstrated over the air on one model, the GL.iNet Flint 2. The same driver is used in some ASUS, TP-Link, Xiaomi and Cudy products, but the attack has not been confirmed on them. GL.iNet said on its forum that Flint 2, Beryl AX, Spitz AX, Puli AX and Mango 1 are affected, that it is waiting for a corrected MediaTek driver, and that its 'op25' beta builds with open-source drivers are not affected. We found no fixed stable firmware announced as of 17 December, and no reports of real-world attacks.",
+          "title_el": "Κενά σε οδηγό Wi-Fi της MediaTek επιτρέπουν σύνδεση στο δίκτυο χωρίς κωδικό",
+          "summary_el": "Κάποιος που βρίσκεται εντός εμβέλειας μπορεί να συνδεθεί σε δίκτυο WPA2 ή WPA3 χωρίς τον κωδικό, αν το router χρησιμοποιεί τον κλειστό οδηγό mt_wifi της MediaTek. Η επίθεση αποδείχθηκε στο GL.iNet Flint 2· ο ίδιος οδηγός υπάρχει σε ορισμένα ASUS, TP-Link, Xiaomi και Cudy, χωρίς να έχει επιβεβαιωθεί εκεί. Η αλλαγή κωδικού και η απενεργοποίηση του WPS δεν αρκούν: ελέγξτε τη σελίδα του κατασκευαστή για νέο firmware ή, αν το μοντέλο σας υποστηρίζεται, εξετάστε το OpenWrt με ανοιχτό οδηγό.",
+          "sources": [
+            {
+              "name": "GL.iNet Forum",
+              "url": "https://forum.gl-inet.com/t/wifi-auth-bypass-and-other-vulnerabilities-in-the-mediatek-wifi-driver/73842"
+            },
+            {
+              "name": "XenoSpectrum",
+              "url": "https://xenospectrum.com/en/mediatek-wifi-router-authentication-bypass/"
+            },
+            {
+              "name": "Ostorlab",
+              "url": "https://blog.ostorlab.co/mediatek-mt-wifi-auth-bypass.html"
+            }
+          ]
+        },
+        {
+          "topic": "gnss",
+          "title_en": "Project NORN seeks coastal hosts for an open map of GNSS interference at sea",
+          "summary_en": "Worldwide AIS Network, a Copenhagen company accepted into ESA's business incubator in Denmark, plans a network of shore stations that will record GNSS jamming and spoofing affecting ships. Each station combines AIS and GNSS reception at a precisely surveyed point. The company is looking for volunteers in 104 priority areas along European coasts: hosts need a clear view of sea and sky, permanent power and internet. The equipment is lent free of charge, stays the company's property, and there is no payment for hosting. Work starts in January 2027 and the live map is expected in the fourth quarter of 2027, with data under a CC BY 4.0 licence and a free API.",
+          "title_el": "Το Project NORN ζητά εθελοντές στις ακτές για ανοιχτό χάρτη παρεμβολών GNSS",
+          "summary_el": "Εταιρεία από την Κοπεγχάγη, με στήριξη της θερμοκοιτίδας της ESA στη Δανία, θα τοποθετήσει παράκτιους σταθμούς AIS και GNSS που θα καταγράφουν jamming και spoofing στη θάλασσα. Αν έχετε καθαρή θέα σε θάλασσα και ουρανό, μόνιμο ρεύμα και internet, δείτε στον χάρτη του έργου αν η περιοχή σας είναι ανάμεσα στις 104 προτεραιότητες. Ο εξοπλισμός δίνεται δωρεάν ως δανεικός, χωρίς αμοιβή· ο χάρτης αναμένεται στο τέλος του 2027.",
+          "sources": [
+            {
+              "name": "Digital Ship",
+              "url": "https://thedigitalship.com/news/electronics-navigation/worldwide-ais-network-to-map-gnss-spoofing-at-sea/"
+            },
+            {
+              "name": "RTL-SDR Blog",
+              "url": "https://www.rtl-sdr.com/project-norn-volunteer-european-coastal-hosts-wanted-for-an-open-map-of-gnss-jamming-and-spoofing-at-sea/"
+            }
+          ]
+        },
+        {
+          "topic": "policy",
+          "title_en": "Greece closes its consultation on local networks in 3800–4200 MHz",
+          "summary_en": "The Greek regulator EETT posted the completion of its public consultation on the 3800–4200 MHz band on 17 December; comments had closed on 7 December. The draft framework follows Commission Implementing Decision (EU) 2025/2425 and covers low and medium power wireless broadband for local use, such as private networks in factories, warehouses and ports. It provides for local spectrum rights whose terms depend on power and technical characteristics. It also includes coexistence rules to protect existing services, with specific mention of fixed satellite reception. The consultation text does not bind EETT, so the final regulation may differ.",
+          "title_el": "Η ΕΕΤΤ ολοκλήρωσε τη διαβούλευση για τη ζώνη 3800–4200 MHz",
+          "summary_el": "Η ΕΕΤΤ ανακοίνωσε στις 17 Δεκεμβρίου την ολοκλήρωση της διαβούλευσης για τοπικά ασύρματα δίκτυα χαμηλής και μέσης ισχύος, π.χ. ιδιωτικά δίκτυα σε εργοστάσια, αποθήκες και λιμάνια. Προβλέπονται τοπικά δικαιώματα χρήσης και κανόνες προστασίας της σταθερής δορυφορικής υπηρεσίας. Αν λαμβάνετε δορυφορικά σήματα στη ζώνη C, αξίζει να παρακολουθήσετε τον τελικό κανονισμό.",
+          "sources": [
+            {
+              "name": "ΕΕΤΤ",
+              "url": "https://www.eett.gr/diavoulefsis/dimosia-diavoulefsi-rythmistiko-plaisio-kai-enarmonisi-xrisis-tis-zonis-3800-4200-miz/"
+            },
+            {
+              "name": "ictplus.gr",
+              "url": "https://www.ictplus.gr/eett-neo-plaisio-gia-idiotika-asyrmata-diktya-epicheiriseon-sti-zoni-3-800-4-200-mhz/"
+            }
+          ]
+        },
+        {
+          "topic": "drones",
+          "title_en": "Italy switches to SORA 2.5 for higher-risk drone flights on 1 January",
+          "summary_en": "Italy's aviation authority ENAC has published its transition plan to SORA 2.5, the updated method for assessing the risk of drone operations that need an authorisation. It implements EASA's ED Decision 2026/010/R. Applications based on SORA 2.0 are accepted until 31 December 2026, and from 1 January 2027 only version 2.5 applies. Authorisations already granted under SORA 2.0 stay valid until they expire, but renewals must use the new version. Holders of a Light UAS Operator Certificate have until 31 March 2027 to submit a transition plan and until 30 June 2027 to complete it.",
+          "title_el": "Η Ιταλία περνά στο SORA 2.5 για πτήσεις drone υψηλότερου κινδύνου",
+          "summary_el": "Από την 1η Ιανουαρίου 2027 η ιταλική αρχή ENAC δέχεται νέες αιτήσεις μόνο με το SORA 2.5, τη νεότερη μέθοδο εκτίμησης κινδύνου της EASA· όσες άδειες έχουν ήδη εκδοθεί ισχύουν ως τη λήξη τους. Οι ημερομηνίες αφορούν μόνο την Ιταλία: αν πετάτε επαγγελματικά στην Ελλάδα με άδεια ειδικής κατηγορίας, ρωτήστε την ΑΠΑ τι ισχύει εδώ.",
+          "sources": [
+            {
+              "name": "Unmanned Airspace",
+              "url": "https://www.unmannedairspace.info/uncategorized/italy-announces-transition-to-sora-2-5/"
+            }
+          ]
+        }
+      ],
+      "tip": {
+        "title_en": "Practical tip: your headphones need updates too",
+        "text_en": "On 16 December Sony released firmware that fixes a Bluetooth security vulnerability in four popular models. The corrected versions are 1.0.8 for the WH-CH520, 1.1.6 for the WH-CH720N, 1.1.5 for the WF-C510 and 1.1.0 for the WI-C100. Sony does not describe the flaw or its severity. Open the Sony | Sound Connect app (version 12.4.0 or later), connect the headphones and check the installed version; do not switch them off during the update. For other brands, look for a firmware option in the manufacturer's app.",
+        "title_el": "Πρακτική συμβουλή: και τα ακουστικά θέλουν ενημέρωση",
+        "text_el": "Στις 16 Δεκεμβρίου η Sony έβγαλε firmware που διορθώνει κενό ασφαλείας στο Bluetooth τεσσάρων μοντέλων: WH-CH520 (έκδοση 1.0.8), WH-CH720N (1.1.6), WF-C510 (1.1.5) και WI-C100 (1.1.0). Ανοίξτε την εφαρμογή Sony | Sound Connect, συνδέστε τα ακουστικά και ελέγξτε την έκδοση· μην τα σβήσετε κατά την ενημέρωση. Αν έχετε άλλη μάρκα, ψάξτε την αντίστοιχη επιλογή στην εφαρμογή του κατασκευαστή.",
+        "sources": [
+          {
+            "name": "Sony",
+            "url": "https://www.sony-mea.com/en/electronics/support/software/00289136"
+          },
+          {
+            "name": "iDevice",
+            "url": "https://idevice.com/sony-fixes-a-bluetooth-security-flaw-in-four-headphone-and-earbud-models"
+          }
+        ]
+      }
+    },
     {
       "id": "2026-12-11",
       "date": "2026-12-11",
