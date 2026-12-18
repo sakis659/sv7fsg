@@ -1,6 +1,149 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "items": [
+    {
+      "id": "2026-12-ariss-redu",
+      "type": "satellite",
+      "call": "ISS – ARISS (OQ26YOTA)",
+      "entity": "Βέλγιο – Redu (UBA YOTA)",
+      "entity_en": "Belgium – Redu (UBA YOTA)",
+      "start": "2026-12-21",
+      "end": "2026-12-21",
+      "bands": [
+        "2m"
+      ],
+      "modes": [
+        "FM"
+      ],
+      "qsl": "",
+      "summary": "Τη Δευτέρα 21 Δεκεμβρίου στις 08:03 UTC (10:03 ώρα Ελλάδας), νέοι ραδιοερασιτέχνες της βελγικής UBA YOTA θα μιλήσουν απευθείας από το Redu, ως OQ26YOTA, με τον αστροναύτη Joshua Kutryk, KJ5BFU, στον ISS (OR4ISS). Το πέρασμα είναι πάνω από την Ευρώπη, οπότε δοκιμάστε να ακούσετε το downlink στα 145.800 MHz FM. Έχει ανακοινωθεί και ζωντανή μετάδοση στο live.ariss.org.",
+      "summary_en": "On Monday 21 December at 08:03 UTC, young amateurs from Belgium's UBA YOTA group will talk directly from Redu, as OQ26YOTA, with astronaut Joshua Kutryk, KJ5BFU, aboard the ISS (OR4ISS). The pass is over Europe, so it is worth listening for the downlink on 145.800 MHz FM. A livestream is also announced at live.ariss.org.",
+      "sources": [
+        {
+          "name": "AMSAT – Upcoming ARISS Contact Schedule",
+          "url": "https://www.amsat.org/amsat/ariss/news/arissnews.txt"
+        }
+      ],
+      "added": "2026-12-18",
+      "slug": "iss-ariss-oq26yota-belgium-redu-2026"
+    },
+    {
+      "id": "2026-12-w1aw-all-states",
+      "type": "special",
+      "call": "W1AW/p – All States On Board",
+      "entity": "ΗΠΑ – και οι 50 πολιτείες",
+      "entity_en": "USA – all 50 states",
+      "start": "2026-12-23",
+      "end": "2026-12-31",
+      "bands": [
+        "HF"
+      ],
+      "modes": [
+        "CW",
+        "SSB",
+        "Digital"
+      ],
+      "qsl": "LoTW",
+      "summary": "Για το φινάλε του America250 Worked All States, η ARRL καλεί ξανά στον αέρα σταθμούς W1AW/portable και από τις 50 πολιτείες, από τις 00:00 UTC στις 23 Δεκεμβρίου έως τις 23:59 UTC στις 31 Δεκεμβρίου. Οι περισσότεροι θα έχουν κατάληξη με αριθμό περιοχής και πολιτεία, π.χ. W1AW/1CT ή W1AW/5TX. Για το βραβείο μετρούν επαφές του 2026 με επιβεβαίωση στο LoTW, οπότε είναι η τελευταία ευκαιρία για όσες πολιτείες λείπουν.",
+      "summary_en": "To close its America250 Worked All States event, the ARRL is inviting W1AW/portable stations from all 50 states back on the air from 0000 UTC on 23 December to 2359 UTC on 31 December. Most will sign with a call area and state suffix, such as W1AW/1CT or W1AW/5TX. Contacts must be made in 2026 and confirmed on LoTW to count for the award, so this is the last chance to fill in missing states.",
+      "sources": [
+        {
+          "name": "ARRL Letter, 10 Dec 2026",
+          "url": "https://www.arrl.org/arrlletterissue?issue=2026-12-10"
+        },
+        {
+          "name": "ARRL – America250 WAS",
+          "url": "https://www.arrl.org/america250-was"
+        }
+      ],
+      "added": "2026-12-18",
+      "slug": "w1aw-p-all-states-on-board-usa-all-50-states-2026"
+    },
+    {
+      "id": "2027-01-iota-challenge",
+      "type": "news",
+      "call": "IOTA Challenge",
+      "entity": "Νέο πρόγραμμα Islands On The Air",
+      "entity_en": "New Islands On The Air programme",
+      "start": "2027-01-01",
+      "end": "",
+      "bands": [],
+      "modes": [
+        "CW",
+        "Phone",
+        "Digital"
+      ],
+      "qsl": "Club Log, LoTW",
+      "summary": "Την 1η Ιανουαρίου 2027 ξεκινά το IOTA Challenge, ένα νέο δεκαετές πρόγραμμα για επαφές με νησιά, με χωριστή ετήσια κατάταξη για CW, φωνή και ψηφιακά. Το γνωστό πρόγραμμα συνεχίζεται κανονικά με το όνομα IOTA-All Time και με τους ίδιους κανόνες. Η υποβολή των επαφών, μέσω Club Log, LoTW και του RSGB IOTA Contest, θα ανοίξει από ημερομηνία που θα ανακοινωθεί τον Απρίλιο.",
+      "summary_en": "IOTA Challenge, a new ten-year island-chasing programme, starts on 1 January 2027 with separate annual honour rolls for CW, phone and digital. The existing programme carries on under the name IOTA-All Time, with the same rules. Submitting contacts, matched through Club Log, LoTW and the RSGB IOTA Contest, will open from a date to be announced in April.",
+      "sources": [
+        {
+          "name": "DX-World Weekly Bulletin #693",
+          "url": "https://www.dx-world.net/wp-content/uploads/2026/12/DX_693.pdf"
+        },
+        {
+          "name": "DX-World – IOTA Challenge",
+          "url": "https://www.dx-world.net/iota-challenge/"
+        }
+      ],
+      "added": "2026-12-18",
+      "slug": "iota-challenge-new-islands-on-the-air-programme-2027"
+    },
+    {
+      "id": "2026-12-hp1eu",
+      "type": "dx",
+      "call": "HP1EU",
+      "entity": "Παναμάς",
+      "entity_en": "Panama",
+      "start": "2026-12-17",
+      "end": "2027-04-30",
+      "approx": true,
+      "bands": [
+        "HF incl. 160m"
+      ],
+      "modes": [],
+      "qsl": "VA2EU direct, LoTW",
+      "summary": "Ο VA2EU εκπέμπει από τον Παναμά (locator FJ09fa) ως HP1EU και υπολογίζει να μείνει στον αέρα έως τον Απρίλιο του 2027. Προτείνει να τον ψάχνετε στους 1819.5, 3519.5 και 7019.5 kHz. Καλή ευκαιρία για Παναμά στις χαμηλές μπάντες τις χειμωνιάτικες νύχτες.",
+      "summary_en": "VA2EU is on the air from Panama (grid FJ09fa) as HP1EU and expects to continue until April 2027. He suggests checking 1819.5, 3519.5 and 7019.5 kHz. A good chance to work Panama on the low bands during the winter nights.",
+      "sources": [
+        {
+          "name": "NG3K ADXO",
+          "url": "https://www.ng3k.com/Misc/adxo.html"
+        }
+      ],
+      "added": "2026-12-18",
+      "slug": "hp1eu-panama-2026"
+    },
+    {
+      "id": "2027-01-to2fy",
+      "type": "dx",
+      "call": "TO2FY",
+      "entity": "Γαλλική Γουιάνα (Kourou)",
+      "entity_en": "French Guiana (Kourou)",
+      "start": "2027-01-10",
+      "end": "2027-02-20",
+      "bands": [
+        "HF"
+      ],
+      "modes": [
+        "SSB"
+      ],
+      "qsl": "LoTW, eQSL or via F4GPK",
+      "summary": "Ο Pierre, F4GPK, επιστρέφει στη Γαλλική Γουιάνα και θα εκπέμπει από τον ραδιοσύλλογο του διαστημικού κέντρου του Kourou, ως TO2FY και FY/F4GPK, από 10 Ιανουαρίου έως 20 Φεβρουαρίου 2027. Θα δουλεύει μόνο SSB στα HF, σε ρυθμό διακοπών. Έξι εβδομάδες δίνουν αρκετές ευκαιρίες σε όσους προτιμούν τη φωνή.",
+      "summary_en": "Pierre, F4GPK, returns to French Guiana and will operate from the Kourou Space Center radio club as TO2FY and FY/F4GPK from 10 January to 20 February 2027. He will be on HF in SSB only, holiday style. Six weeks gives phone operators plenty of chances to get him in the log.",
+      "sources": [
+        {
+          "name": "POTACAT – DXpeditions (via DX-World)",
+          "url": "https://potacat.com/dxpeditions/"
+        },
+        {
+          "name": "DX-World – TO2FY",
+          "url": "https://www.dx-world.net/to2fy-french-guiana/"
+        }
+      ],
+      "added": "2026-12-18",
+      "slug": "to2fy-french-guiana-2027"
+    },
     {
       "id": "2026-12-sz1a-cw-course",
       "type": "news",
