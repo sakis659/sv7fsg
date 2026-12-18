@@ -6,6 +6,8 @@
                                        + <slug>.txt (κείμενο + hashtags)
   python3 social.py short            → social/out/short-ΕΕΕΕ-ΜΜ-ΗΗ.mp4 (1080x1920, YouTube Shorts / Reels)
                                        + .txt (τίτλος, περιγραφή, hashtags)
+                                       + -cover.png (το καρέ της εισαγωγής, για μικρογραφία)
+                                       και ενημερώνει το social_history.json (μπαίνει στο git)
 
 Χωρίς id, οι κάρτες φτιάχνονται για τις ειδήσεις που προστέθηκαν σήμερα.
 Τα αρχεία στο social/out δεν μπαίνουν στο git (.gitignore). Στέλνονται στον χρήστη για έγκριση.
@@ -130,20 +132,66 @@ def card_html(n, w, h, today, idx=None, total=None):
 </div></body></html>"""
 
 
-def intro_html(w, h, today, n_items):
+# Χρώματα έμφασης της εισαγωγής. Αλλάζουν κυκλικά κάθε εβδομάδα (αριθμός εβδομάδας % 4),
+# ώστε δύο διαδοχικά Shorts να μη μοιάζουν ίδια στη λίστα του YouTube.
+ACCENTS = ["#ffb547",   # πορτοκαλί (το χρώμα του site)
+           "#38e8c6",   # τιρκουάζ
+           "#ff6fae",   # ροζ
+           "#7fb2ff"]   # γαλάζιο
+
+
+def accent_for(day):
+    """Το χρώμα έμφασης της εβδομάδας στην οποία ανήκει η ημερομηνία day."""
+    # Μετράμε εβδομάδες συνεχόμενα από μια σταθερή αρχή: το toordinal() δίνει 1 για τη Δευτέρα
+    # 1/1 του έτους 1, άρα (toordinal()-1)//7 αλλάζει κάθε Δευτέρα. Έτσι δύο διαδοχικές εβδομάδες
+    # έχουν ΠΑΝΤΑ άλλο χρώμα, ακόμη και στην αλλαγή του χρόνου. Με τον αριθμό εβδομάδας
+    # του έτους, η 53η και η 1η εβδομάδα θα έπεφταν στο ίδιο χρώμα.
+    week = (day.toordinal() - 1) // 7
+    return ACCENTS[week % len(ACCENTS)]
+
+
+def week_range_text(start, end):
+    """Οι ημερομηνίες της εβδομάδας με κεφαλαία, π.χ. «14–21 DEC» ή «28 DEC – 4 JAN»."""
+    m1, m2 = MONTHS[start.month - 1].upper(), MONTHS[end.month - 1].upper()
+    if start.month == end.month:
+        return f"{start.day}–{end.day} {m2}"
+    return f"{start.day} {m1} – {end.day} {m2}"
+
+
+def intro_html(w, h, today, n_items, new_calls=(), accent=None):
+    """Το πρώτο καρέ του Short. Συνήθως γίνεται και μικρογραφία, γι' αυτό δείχνει μεγάλα
+    τις ημερομηνίες, τα νέα callsigns της εβδομάδας και ένα χρώμα που αλλάζει κάθε εβδομάδα."""
     end = today + dt.timedelta(days=7)
+    ac = accent or accent_for(today)
+    dates = week_range_text(today, end)
+    # Μέγεθος γραμμάτων ανάλογα με το μήκος: «14–21 DEC» χωράει πολύ μεγάλο,
+    # το «28 DEC – 4 JAN» θέλει μικρότερο για να μην ξεπεράσει το πλάτος 1080px.
+    dsize = 150 if len(dates) <= 10 else 104
+    # Τα 2–3 νέα callsigns. Το καθένα σε δικό του <span> με nowrap: αν δεν χωράνε σε
+    # μία γραμμή, πάνε στην επόμενη ολόκληρα, χωρίς να κοπεί κάποιο στη μέση.
+    calls = list(new_calls)[:3]
+    longest = max((len(c) for c in calls), default=0)
+    csize = 92 if longest <= 6 else 76 if longest <= 9 else 60 if longest <= 14 else 44
+    # Πολύ μεγάλα ονόματα (π.χ. contests) αφήνονται να σπάσουν σε λέξεις, αλλιώς θα έβγαιναν έξω.
+    calls_html = "".join(f'<span style="white-space:{"nowrap" if len(c) <= 20 else "normal"}">{e(c)}</span>'
+                         for c in calls)
+    calls_block = (f'<div style="font-size:34px;letter-spacing:.3em;color:#8b9ab3;margin-top:70px">NEW THIS WEEK</div>'
+                   f'<div class="mono calls" style="font-size:{csize}px">{calls_html}</div>') if calls else ""
     return f"""<html><head><style>{FONTS}
-.c{{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}}
+.c{{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:0 60px}}
+.calls{{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 44px;font-weight:800;margin-top:18px;line-height:1.1}}
 </style></head><body><div class="bgfx"></div><div class="wf" style="top:0"></div><div class="wf" style="bottom:0;transform:scaleY(-1)"></div>
 <div class="rings" style="width:1300px;height:1300px;left:-110px;top:310px"></div>
-<div class="rings" style="width:900px;height:900px;left:90px;top:510px;border-color:#ffb54744"></div>
+<div class="rings" style="width:900px;height:900px;left:90px;top:510px;border-color:{ac}55"></div>
 <div class="rings" style="width:520px;height:520px;left:280px;top:700px"></div>
 <div class="c">
- <div class="mono" style="font-size:44px;letter-spacing:.3em;color:#ffb547">THIS WEEK IN</div>
- <div class="mono" style="font-size:300px;font-weight:800;line-height:1;text-shadow:0 0 70px #38e8c688">DX</div>
- <div class="mono" style="font-size:46px;color:#c3cde0;margin-top:30px">{fdate(today)} – {fdate(end)} {end.year}</div>
- <div style="font-size:40px;color:#8b9ab3;margin-top:70px">{n_items} stations to put in your log</div>
- <div class="mono" style="font-size:56px;font-weight:700;letter-spacing:.12em;margin-top:120px">{CALL}</div>
+ <div class="mono" style="font-size:44px;letter-spacing:.3em;color:{ac}">THIS WEEK IN</div>
+ <div class="mono" style="font-size:250px;font-weight:800;line-height:1;text-shadow:0 0 70px {ac}88">DX</div>
+ <div class="mono" style="font-size:{dsize}px;font-weight:800;line-height:1.05;color:{ac};margin-top:24px;white-space:nowrap">{dates}</div>
+ <div class="mono" style="font-size:40px;color:#c3cde0;margin-top:14px">{end.year}</div>
+ {calls_block}
+ <div style="font-size:38px;color:#8b9ab3;margin-top:60px">{n_items} stations to put in your log</div>
+ <div class="mono" style="font-size:52px;font-weight:700;letter-spacing:.12em;margin-top:70px">{CALL}</div>
 </div></body></html>"""
 
 
@@ -243,18 +291,88 @@ def cmd_cards(ids):
     return outs
 
 
-def cmd_short():
-    data = load(); today = dt.date.today()
+# ---------- ιστορικό των Shorts ----------
+# Το social_history.json κρατά ποια callsigns μπήκαν σε κάθε Short, π.χ.
+#   {"shorts": {"2026-12-14": ["3B9KW", "VP2V/W5ABC"], "2026-12-21": [...]}}
+# Το χρειαζόμαστε για να βάζουμε πρώτους τους σταθμούς που δεν είχε το προηγούμενο Short.
+# Μπαίνει στο git (όχι στο social/out), ώστε να το βρίσκει και η επόμενη εκτέλεση.
+HISTORY = os.path.join(ROOT, "social_history.json")
+
+
+def load_history():
+    if not os.path.exists(HISTORY):
+        return {"shorts": {}}
+    return json.load(open(HISTORY, encoding="utf-8"))
+
+
+def save_history(hist):
+    # sort_keys: οι ημερομηνίες μένουν με τη σειρά, ώστε η αλλαγή στο git να φαίνεται καθαρά.
+    with open(HISTORY, "w", encoding="utf-8", newline="\n") as f:
+        json.dump(hist, f, ensure_ascii=False, indent=2, sort_keys=True)
+        f.write("\n")
+
+
+def previous_calls(hist, today):
+    """Τα callsigns του τελευταίου Short ΠΡΙΝ από σήμερα. Αν το Short ξαναφτιαχτεί την
+    ίδια μέρα, η σημερινή εγγραφή δεν μετράει ως «προηγούμενη»."""
+    older = sorted(d for d in hist.get("shorts", {}) if d < today.isoformat())
+    return hist["shorts"][older[-1]] if older else []
+
+
+def call_of(n):
+    """Το callsign μιας είδησης με κεφαλαία (ή το id της, αν δεν έχει callsign)."""
+    return (n.get("call") or n.get("id") or "").strip().upper()
+
+
+def order_new_first(items, prev):
+    """Πρώτα οι σταθμοί που ΔΕΝ ήταν στο προηγούμενο Short, μετά όσοι συνεχίζουν.
+    Μέσα σε κάθε ομάδα κρατά την αρχική σειρά (πρώτα όσοι είναι ήδη στον αέρα)."""
+    prev_set = {c.upper() for c in prev}
+    new = [n for n in items if call_of(n) not in prev_set]
+    old = [n for n in items if call_of(n) in prev_set]
+    ordered = new + old
+    # Αν δεν υπάρχει κανένας νέος σταθμός, το πρώτο callsign θα ήταν ίδιο με της
+    # προηγούμενης εβδομάδας. Τότε στέλνουμε εκείνον τον σταθμό στο τέλος.
+    if prev and len(ordered) > 1 and call_of(ordered[0]) == prev[0].upper():
+        ordered = ordered[1:] + ordered[:1]
+    return ordered, new
+
+
+def youtube_title(calls, limit=100):
+    """Τίτλος έως 100 χαρακτήρες (όριο του YouTube). Αν δεν χωράνε όλα τα callsigns,
+    κρατά όσα πρώτα χωράνε και προσθέτει « & more»."""
+    head, tail = "This Week in DX: ", " #shorts"
+    for k in range(len(calls), 0, -1):
+        more = " & more" if k < len(calls) else ""
+        t = head + ", ".join(calls[:k]) + more + tail
+        if len(t) <= limit:
+            return t
+    return (head + calls[0])[: limit - len(tail)] + tail   # ένα πολύ μακρύ callsign: κόβεται
+
+
+def cmd_short(today=None):
+    data = load(); today = today or dt.date.today()
     horizon = today + dt.timedelta(days=7)
     def ok(n):
         s, en = pdate(n.get("start")), pdate(n.get("end")) or pdate(n.get("start"))
         return s and en >= today and s <= horizon
-    items = sorted([n for n in data["items"] if ok(n)], key=lambda n: (pdate(n["start"]) > today, n["start"]))[:6]
-    if not items:
+    # Όλες οι ειδήσεις της εβδομάδας: πρώτα όσες είναι ήδη στον αέρα, μετά κατά ημερομηνία έναρξης.
+    pool = sorted([n for n in data["items"] if ok(n)], key=lambda n: (pdate(n["start"]) > today, n["start"]))
+    if not pool:
         print("Δεν υπάρχουν ενεργές ειδήσεις για βίντεο."); return None
+    # Οι νέοι σταθμοί μπαίνουν μπροστά ΠΡΙΝ κρατήσουμε τους 6, ώστε να μη χαθούν
+    # πίσω από μεγάλες DXpeditions που κρατούν 2–3 εβδομάδες.
+    hist = load_history()
+    prev = previous_calls(hist, today)
+    ordered, new = order_new_first(pool, prev)
+    items = ordered[:6]
+    new_calls = [call_of(n) for n in new if n in items]
+    if not new_calls:          # καμία νέα: η εισαγωγή δείχνει τα πρώτα της λίστας
+        new_calls = [call_of(n) for n in items]
+    accent = accent_for(today)
     W, H = 1080, 1920
     work = os.path.join(OUT, "_short"); shutil.rmtree(work, ignore_errors=True); os.makedirs(work)
-    scenes = [("intro", intro_html(W, H, today, len(items)), 3.2, "CQ DX")]
+    scenes = [("intro", intro_html(W, H, today, len(items), new_calls[:3], accent), 3.2, "CQ DX")]
     for i, n in enumerate(items, 1):
         scenes.append((f"s{i}", card_html(n, W, H, today, i, len(items)), 4.8, n.get("call") or ""))
     scenes.append(("outro", outro_html(W, H), 3.8, "73 SK"))
@@ -279,22 +397,37 @@ def cmd_short():
     out = os.path.join(OUT, f"short-{today.isoformat()}.mp4"); tmp = out[:-4] + ".tmp.mp4"
     ff(["-i", silent, "-i", wav, "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "128k", "-shortest", tmp])
     os.replace(tmp, out)
-    calls = ", ".join(n.get("call") for n in items)
-    txt = (f"TITLE: This Week in DX: {calls} #shorts\n\n"
-           f"DESCRIPTION:\nDXpeditions and DX stations on the air this week ({fdate(today)} – {fdate(horizon)} {horizon.year}):\n" +
+    # Εξώφυλλο: το καρέ της εισαγωγής και ως ξεχωριστό PNG (1080×1920), για να ανεβαίνει
+    # ως μικρογραφία στο YouTube/Instagram όπου επιτρέπεται.
+    shutil.copyfile(os.path.join(work, "intro.png"), out[:-4] + "-cover.png")
+    title = youtube_title([n.get("call") or "" for n in items])
+    # Χωρίς «TITLE:» / «DESCRIPTION:» μέσα στο κείμενο: οι επικεφαλίδες ===== είναι σε
+    # δικές τους γραμμές, για να αντιγράφεται μόνο το κείμενο που χρειάζεται.
+    txt = (f"{title}\n"
+           "===== YOUTUBE: ΠΕΡΙΓΡΑΦΗ =====\n"
+           f"DXpeditions and DX stations on the air this week ({fdate(today)} – {fdate(horizon)} {horizon.year}):\n" +
            "".join(f"• {n.get('call')} – {n.get('entity_en') or ''} ({dates_text(n)}): {SITE_SHORT}/dx/{n.get('slug') or ''}/\n" for n in items) +
            f"\nSources are listed on each page.\nSubscribe for weekly DX news: https://www.youtube.com/@SV7FSG\nInstagram: @sv7fsg\n73 de {CALL}\n\n#hamradio #amateurradio #DX #DXpedition #shorts\n")
     ig = (f"📡 This Week in DX · {fdate(today)} – {fdate(horizon)} {horizon.year}\n\nOn the air this week:\n" +
           "".join(f"📻 {n.get('call')} – {re.sub(r'\\s*\\(.*?\\)', '', n.get('entity_en') or '')}\n" for n in items) +
           "\n🎧 Turn the sound on: each callsign in CW!\n🔗 Dates, bands & QSL info: link in bio\n▶ New video every Monday\n\n"
           f"73 de {CALL}\n\n#hamradio #amateurradio #DX #DXpedition #CW #morsecode #FT8 #reels\n")
-    txt = "===== YOUTUBE =====\n" + txt + "\n===== INSTAGRAM REEL (λεζάντα) =====\n" + ig
+    txt = ("===== YOUTUBE: ΤΙΤΛΟΣ (αντέγραψε μόνο την επόμενη γραμμή) =====\n" + txt +
+           "===== INSTAGRAM REEL: ΛΕΖΑΝΤΑ =====\n" + ig)
     open(out[:-4] + ".txt", "w", encoding="utf-8").write(txt)
+    # Γράφουμε στο ιστορικό τα callsigns αυτού του Short (η ίδια μέρα ξαναγράφεται).
+    hist.setdefault("shorts", {})[today.isoformat()] = [call_of(n) for n in items]
+    save_history(hist)
     print(out)
+    print(out[:-4] + "-cover.png")
     return out
 
 
 if __name__ == "__main__":
     if len(sys.argv) < 2 or sys.argv[1] not in ("cards", "short"):
         print(__doc__); sys.exit(1)
-    cmd_cards(sys.argv[2:]) if sys.argv[1] == "cards" else cmd_short()
+    if sys.argv[1] == "cards":
+        cmd_cards(sys.argv[2:])
+    else:
+        # Για δοκιμές: python3 social.py short 2026-12-21 φτιάχνει το Short σαν να ήταν εκείνη η μέρα.
+        cmd_short(dt.date.fromisoformat(sys.argv[2]) if len(sys.argv) > 2 else None)
