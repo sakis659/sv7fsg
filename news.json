@@ -1,6 +1,133 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "items": [
+    {
+      "id": "2026-12-ue27ny",
+      "type": "special",
+      "call": "UE27NY / R2027NY & co.",
+      "entity": "Ρωσία",
+      "entity_en": "Russia",
+      "start": "2026-12-30",
+      "end": "2027-01-10",
+      "bands": [],
+      "modes": [],
+      "qsl": "RQ7L",
+      "summary": "Δώδεκα ειδικά διακριτικά βγαίνουν στον αέρα για τον ετήσιο μαραθώνιο «Russian New Year», από 30 Δεκεμβρίου έως 10 Ιανουαρίου: R027NY, R2027NY, UE27A, UE27C, UE27HNY, UE27L, UE27N, UE27NY, UE27O, UE27S, UE27X και UE27Z. Τον διοργανώνουν το Miller DX Club και το τμήμα Ροστόφ της ρωσικής ένωσης SRR, με πιστοποιητικά στο hamlog.online. Μπάντες και modes δεν έχουν ανακοινωθεί.",
+      "summary_en": "Twelve special callsigns will be on the air for the annual \"Russian New Year\" radio marathon from 30 December to 10 January: R027NY, R2027NY, UE27A, UE27C, UE27HNY, UE27L, UE27N, UE27NY, UE27O, UE27S, UE27X and UE27Z. It is organised by the Miller DX Club and the Rostov branch of the Russian society SRR, with certificates available at hamlog.online. Bands and modes have not been announced.",
+      "sources": [
+        {
+          "name": "425 DX News #1859",
+          "url": "https://swarl.org/news/2026-12-18/425-dx-news-1859"
+        }
+      ],
+      "added": "2026-12-20",
+      "slug": "ue27ny-r2027ny-co-russia-2026"
+    },
+    {
+      "id": "2027-01-sartg-ny-rtty",
+      "type": "contest",
+      "call": "SARTG New Year RTTY Contest",
+      "entity": "Contest",
+      "entity_en": "Contest",
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "bands": [
+        "80m",
+        "40m"
+      ],
+      "modes": [
+        "RTTY"
+      ],
+      "qsl": "",
+      "summary": "Τρίωρο contest RTTY για το πρωί της Πρωτοχρονιάς, 08:00–11:00 UTC (10:00–13:00 ώρα Ελλάδας), στα 80 και 40 μέτρα. Δίνετε RST, αύξοντα αριθμό, το όνομά σας και «Καλή Χρονιά» στη γλώσσα σας, ολογράφως και όχι με συντομογραφία. Τα logs πρέπει να φτάσουν στη SARTG έως 31 Ιανουαρίου.",
+      "summary_en": "A three-hour RTTY contest for New Year's morning, 0800–1100 UTC on 80 and 40 metres. The exchange is RST, serial number, your name and \"Happy New Year\" in your own language, written out in full rather than abbreviated. Logs must reach SARTG by 31 January.",
+      "sources": [
+        {
+          "name": "SARTG – New Year RTTY rules",
+          "url": "https://www.sartg.com/contest/nyrules.htm"
+        },
+        {
+          "name": "LA Contest Club",
+          "url": "https://www.contesting.no/2026/12/sartg-newyear-rtty-contest-2027/"
+        }
+      ],
+      "added": "2026-12-20",
+      "slug": "sartg-new-year-rtty-contest-2027"
+    },
+    {
+      "id": "2027-01-straight-key-night",
+      "type": "news",
+      "call": "ARRL Straight Key Night",
+      "entity": "Παγκόσμια",
+      "entity_en": "Worldwide",
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "bands": [
+        "HF"
+      ],
+      "modes": [
+        "CW"
+      ],
+      "qsl": "",
+      "summary": "Η ARRL μάς καλεί να περάσουμε την Πρωτοχρονιά με το χειριστήριο, από τις 00:00 έως τις 23:59 UTC της 1ης Ιανουαρίου (02:00 έως 01:59 της επομένης, ώρα Ελλάδας). Δεν είναι contest και δεν υπάρχει βαθμολογία: προτιμώνται απλά χειριστήρια ή bugs, και στέλνετε «SKN» μαζί με το report. Έως 31 Ιανουαρίου μπορείτε να ψηφίσετε στο straightkey@arrl.org το καλύτερο χέρι και το πιο ενδιαφέρον QSO.",
+      "summary_en": "The ARRL invites CW operators to spend New Year's Day on the key, from 0000 to 2359 UTC on 1 January. It is not a contest and nothing is scored: straight keys and bugs are preferred, and you send \"SKN\" with the signal report. Votes for Best Fist and Most Interesting QSO can be sent to straightkey@arrl.org until 31 January.",
+      "sources": [
+        {
+          "name": "ARRL – Straight Key Night",
+          "url": "https://www.arrl.org/straight-key-night"
+        }
+      ],
+      "added": "2026-12-20",
+      "slug": "arrl-straight-key-night-worldwide-2027"
+    },
+    {
+      "id": "2027-01-cr50nh",
+      "type": "special",
+      "call": "CR50NH",
+      "entity": "Πορτογαλία",
+      "entity_en": "Portugal",
+      "start": "2027-01-01",
+      "end": "2027-01-31",
+      "bands": [],
+      "modes": [],
+      "qsl": "LoTW, home call (CT4NH)",
+      "summary": "Ο Luis, CT4NH, συμπληρώνει 50 χρόνια στον ραδιοερασιτεχνισμό και το γιορτάζει με το ειδικό διακριτικό CR50NH σε όλη τη διάρκεια του Ιανουαρίου. Η επιβεβαίωση γίνεται μέσω LoTW ή στο κανονικό του διακριτικό. Μπάντες και modes δεν έχουν ανακοινωθεί.",
+      "summary_en": "Luis, CT4NH, is celebrating 50 years in amateur radio with the special callsign CR50NH throughout January. Contacts can be confirmed via LoTW or his home call. Bands and modes have not been announced.",
+      "sources": [
+        {
+          "name": "425 DX News #1859",
+          "url": "https://swarl.org/news/2026-12-18/425-dx-news-1859"
+        }
+      ],
+      "added": "2026-12-20",
+      "slug": "cr50nh-portugal-2027"
+    },
+    {
+      "id": "2026-12-8j70jare",
+      "type": "special",
+      "call": "8J70JARE",
+      "entity": "Ιαπωνία",
+      "entity_en": "Japan",
+      "start": "2026-05-22",
+      "end": "2027-01-29",
+      "bands": [],
+      "modes": [],
+      "qsl": "Bureau (automatic), direct via JG2MLI",
+      "summary": "Μένει λίγο περισσότερο από ένας μήνας για το 8J70JARE, που τιμά τα 70 χρόνια της ιαπωνικής αποστολής στην Ανταρκτική και την ίδρυση του σταθμού Syowa στις 29 Ιανουαρίου 1957. Το διακριτικό ακούγεται από διάφορα σημεία της Ιαπωνίας, όχι από την Ανταρκτική, έως τις 29 Ιανουαρίου. Οι κάρτες στέλνονται αυτόματα μέσω bureau.",
+      "summary_en": "Just over a month remains to work 8J70JARE, marking 70 years of the Japanese Antarctic Research Expedition and the founding of Syowa Station on 29 January 1957. The call is used from locations around Japan, not from Antarctica, until 29 January. Cards go out automatically via the bureau.",
+      "sources": [
+        {
+          "name": "DX-World bulletin 692",
+          "url": "https://www.dx-world.net/wp-content/uploads/2026/12/DX_692.pdf"
+        },
+        {
+          "name": "Amateur Radio Newsline",
+          "url": "https://www.arnewsline.org/news-text/2026/5/1/japanese-amateurs-give-warm-reception-to-antarctic-research"
+        }
+      ],
+      "added": "2026-12-20",
+      "slug": "8j70jare-japan-2026"
+    },
     {
       "id": "2026-12-a33aa",
       "type": "dxpedition",
@@ -39,9 +166,8 @@
       "call": "6W1RD",
       "entity": "Σενεγάλη",
       "entity_en": "Senegal",
-      "start": "2027-01-03",
+      "start": "2027-01-04",
       "end": "2027-01-15",
-      "approx": true,
       "bands": [
         "80–6m"
       ],
@@ -51,12 +177,16 @@
         "FT4"
       ],
       "qsl": "EA7FTR",
-      "summary": "Ο Billy, F4GJE, μετά την παρουσία του ως C5H στην Γκάμπια, συνεχίζει στη Σενεγάλη ως 6W1RD, κοντά στο Ντακάρ, έως τις 15 Ιανουαρίου. Η ακριβής ημέρα έναρξης δεν έχει ανακοινωθεί· την υπολογίζουμε αμέσως μετά το τέλος του C5H στις 3 Ιανουαρίου. Οι μπάντες και τα modes βασίζονται σε προηγούμενες δραστηριότητές του.",
-      "summary_en": "After his C5H activity in The Gambia, Billy, F4GJE, moves on to Senegal as 6W1RD, near Dakar, until 15 January. No exact start date has been announced; we assume it follows the end of C5H on 3 January. Bands and modes are based on his previous activity.",
+      "summary": "Ο Billy, F4GJE, μετά την παρουσία του ως C5H στην Γκάμπια, συνεχίζει στη Σενεγάλη ως 6W1RD, κοντά στο Ντακάρ, από τις 4 έως τις 15 Ιανουαρίου. Θα δουλέψει από 80 έως 6 μέτρα, με SSB, FT8 και FT4.",
+      "summary_en": "After his C5H activity in The Gambia, Billy, F4GJE, moves on to Senegal as 6W1RD, near Dakar, from 4 to 15 January. He will operate on 80–6 m using SSB, FT8 and FT4.",
       "sources": [
         {
           "name": "DX-World – 6W1RD",
           "url": "https://www.dx-world.net/6w1rd-senegal/"
+        },
+        {
+          "name": "NG3K ADXO",
+          "url": "https://www.ng3k.com/misc/adxo.html"
         }
       ],
       "added": "2026-12-19",
