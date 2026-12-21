@@ -1,6 +1,118 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "items": [
+    {
+      "id": "2027-02-t8kt",
+      "type": "dxpedition",
+      "call": "T8KT",
+      "entity": "Παλάου",
+      "entity_en": "Palau",
+      "start": "2027-02-10",
+      "end": "2027-02-18",
+      "bands": [
+        "160–6m"
+      ],
+      "modes": [
+        "CW",
+        "SSB",
+        "Digi"
+      ],
+      "qsl": "JF3PLF, LoTW, Club Log OQRS",
+      "summary": "Δωδεκαμελής ιαπωνική ομάδα θα εκπέμπει από το Παλάου 10–18 Φεβρουαρίου για τα 80 χρόνια του JARL Kyoto Club, με κοινό διακριτικό T8KT και ατομικά T88 (π.χ. T88YL, T88FW, T88CC). Ο σταθμός θα στηθεί στο Palau Radio Club, με δραστηριότητα από τα 160 έως τα 6 μέτρα σε CW, SSB και digital. QSL μέσω JF3PLF, LoTW και Club Log OQRS.",
+      "summary_en": "A twelve-strong Japanese team will be on the air from Palau on 10–18 February to mark the 80th anniversary of the JARL Kyoto Club, using the club call T8KT alongside individual T88 calls (e.g. T88YL, T88FW, T88CC). They will operate from the Palau Radio Club on 160–6 metres in CW, SSB and digital modes. QSL via JF3PLF, LoTW and Club Log OQRS.",
+      "sources": [
+        {
+          "name": "DX-World",
+          "url": "https://www.dx-world.net/t8kt-palau/"
+        }
+      ],
+      "added": "2026-12-21",
+      "slug": "t8kt-palau-2027"
+    },
+    {
+      "id": "2026-12-original-qrp",
+      "type": "contest",
+      "call": "Original QRP Contest (winter)",
+      "entity": "Contest",
+      "entity_en": "Contest",
+      "start": "2026-12-26",
+      "end": "2026-12-27",
+      "bands": [
+        "80m",
+        "40m",
+        "20m"
+      ],
+      "modes": [
+        "CW"
+      ],
+      "qsl": "",
+      "summary": "Το χειμερινό Original QRP Contest της QRP Contest Community γίνεται από Σάββατο 26/12 στις 15:00 UTC έως Κυριακή 27/12 στις 15:00 UTC, μόνο CW στα 80, 40 και 20 μέτρα, με υποχρεωτική ανάπαυση τουλάχιστον 9 ωρών. Κατηγορίες ισχύος VLP (1 W), QRP (5 W) και MP (20 W)· ανταλλάσσετε RST, αύξοντα αριθμό και κατηγορία (π.χ. 559001/QRP) και φωνάζετε «CQ OQRP». Καλή ευκαιρία για όσους δουλεύουν με μικρή ισχύ στις γιορτές.",
+      "summary_en": "The winter Original QRP Contest of the QRP Contest Community runs from 1500 UTC Saturday 26 December to 1500 UTC Sunday 27 December, CW only on 80, 40 and 20 metres, with a mandatory rest of at least 9 hours. Power classes are VLP (1 W), QRP (5 W) and MP (20 W); the exchange is RST, serial number and class (e.g. 559001/QRP), and the call is \"CQ OQRP\". A nice holiday outing for low-power operators.",
+      "sources": [
+        {
+          "name": "WA7BNM Contest Calendar",
+          "url": "https://www.contestcalendar.com/contestcal.php?type=all"
+        },
+        {
+          "name": "Original QRP Contest – rules",
+          "url": "https://www.qsl.net/yt1dz/contests_files/htmlrules/original.html"
+        }
+      ],
+      "added": "2026-12-21",
+      "slug": "original-qrp-contest-winter-2026"
+    },
+    {
+      "id": "2027-01-eucw-160m",
+      "type": "contest",
+      "call": "EUCW 160m Contest",
+      "entity": "Contest",
+      "entity_en": "Contest",
+      "start": "2027-01-02",
+      "end": "2027-01-03",
+      "bands": [
+        "160m"
+      ],
+      "modes": [
+        "CW"
+      ],
+      "qsl": "",
+      "summary": "Το καθιερωμένο πρωτοχρονιάτικο contest της EUCW στα 160 μέτρα, μόνο CW, σε δύο σκέλη: Σάββατο 2/1 20:00–23:00 UTC και Κυριακή 3/1 04:00–07:00 UTC. Είναι αφιερωμένο στην τηλεγραφία και στους συλλόγους-μέλη της EUCW, και τα χειμωνιάτικα βράδια ευνοούν τη διάδοση στα 160 μέτρα.",
+      "summary_en": "The traditional New Year EUCW contest on 160 metres, CW only, in two legs: Saturday 2 January 2000–2300 UTC and Sunday 3 January 0400–0700 UTC. It celebrates telegraphy and the EUCW member clubs, and winter nights favour Top Band propagation.",
+      "sources": [
+        {
+          "name": "WA7BNM Contest Calendar",
+          "url": "https://www.contestcalendar.com/contestcal.php?type=all"
+        }
+      ],
+      "added": "2026-12-21",
+      "slug": "eucw-160m-contest-2027"
+    },
+    {
+      "id": "2027-01-arrl-kids-day",
+      "type": "news",
+      "call": "ARRL Kids Day",
+      "entity": "Παγκοσμίως",
+      "entity_en": "Worldwide",
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "bands": [],
+      "modes": [],
+      "qsl": "",
+      "summary": "Το χειμερινό ARRL Kids Day γίνεται το Σάββατο 2 Ιανουαρίου, 18:00–23:59 UTC. Οι αδειούχοι καλούνται να βάλουν παιδιά στο μικρόφωνο, με σύντομες επαφές όπου λένε όνομα, ηλικία, τοποθεσία και αγαπημένο χρώμα, φωνάζοντας «CQ Kids Day». Όλοι οι συμμετέχοντες μπορούν να κατεβάσουν πιστοποιητικό συμμετοχής.",
+      "summary_en": "The winter ARRL Kids Day takes place on Saturday 2 January, 1800–2359 UTC. Licensed hams are encouraged to put children on the mic for short contacts exchanging name, age, location and favourite colour, calling \"CQ Kids Day\". Every participant can download a certificate of participation.",
+      "sources": [
+        {
+          "name": "ARRL – Kids Day",
+          "url": "https://www.arrl.org/Kids-Day"
+        },
+        {
+          "name": "WA7BNM Contest Calendar",
+          "url": "https://www.contestcalendar.com/contestcal.php?type=all"
+        }
+      ],
+      "added": "2026-12-21",
+      "slug": "arrl-kids-day-worldwide-2027"
+    },
     {
       "id": "2026-12-ue27ny",
       "type": "special",
