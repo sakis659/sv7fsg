@@ -1,6 +1,107 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "items": [
+    {
+      "id": "2026-12-ct8-dm9ee",
+      "type": "dx",
+      "call": "CT8/DM9EE",
+      "entity": "Αζόρες",
+      "entity_en": "Azores",
+      "start": "2026-12-25",
+      "end": "2027-01-09",
+      "bands": [
+        "80–10m"
+      ],
+      "modes": [],
+      "qsl": "",
+      "summary": "Ο Carsten, DM9EE, περνά τις γιορτές στις Αζόρες και θα βγαίνει ως CT8/DM9EE από τις 25 Δεκεμβρίου έως τις 9 Ιανουαρίου. Σχεδιάζει δραστηριότητα από τα 80 έως τα 10 μέτρα· τα 160 μάλλον όχι, γιατί ο χώρος για κεραία είναι μικρός. Ευκαιρία για CT8 στα χαμηλά συχνά και από την Ελλάδα· οδηγίες για QSL δεν έχουν ανακοινωθεί ακόμη.",
+      "summary_en": "Carsten, DM9EE, is spending the holidays in the Azores and will sign CT8/DM9EE from 25 December to 9 January. He plans to be active on 80 to 10 metres; 160 m is unlikely because there is little room for an antenna. QSL details have not been announced yet.",
+      "sources": [
+        {
+          "name": "DX-World",
+          "url": "https://www.dx-world.net/ct8-dm9ee-azores/"
+        }
+      ],
+      "added": "2026-12-22",
+      "slug": "ct8-dm9ee-azores-2026"
+    },
+    {
+      "id": "2027-01-va3qsl-pj6-pj7-fs",
+      "type": "dx",
+      "call": "VA3QSL (PJ6/PJ7/FS)",
+      "entity": "Σάμπα, Άγιος Μαρτίνος",
+      "entity_en": "Saba, Sint Maarten & Saint Martin",
+      "start": "2027-01-07",
+      "end": "2027-02-24",
+      "bands": [
+        "HF"
+      ],
+      "modes": [
+        "SSB",
+        "CW",
+        "Digi"
+      ],
+      "qsl": "Home call (bureau/direct), LoTW",
+      "summary": "Ο Jeff, VA3QSL, κάνει περιοδεία στην Καραϊβική: PJ6/VA3QSL από τη Σάμπα (NA-145) 7–11 Ιανουαρίου, PJ7/VA3QSL από το ολλανδικό Sint Maarten (NA-105) 11/1–1/2 και 17–24/2, και FS/VA3QSL από το γαλλικό Saint Martin 1–17 Φεβρουαρίου. Δουλεύει σε στυλ διακοπών με IC-7000 και Buddipole σε SSB, CW και digital. QSL μέσω bureau ή direct στο προσωπικό του διακριτικό και LoTW.",
+      "summary_en": "Jeff, VA3QSL, is touring the Caribbean: PJ6/VA3QSL from Saba (NA-145) on 7–11 January, PJ7/VA3QSL from Dutch Sint Maarten (NA-105) on 11 January–1 February and 17–24 February, and FS/VA3QSL from French Saint Martin on 1–17 February. Holiday-style operation with an IC-7000 and a Buddipole on SSB, CW and digital. QSL via his home call (bureau or direct) and LoTW.",
+      "sources": [
+        {
+          "name": "DX-World",
+          "url": "https://www.dx-world.net/pj6-pj7-fs-va3qsl/"
+        }
+      ],
+      "added": "2026-12-22",
+      "slug": "va3qsl-saba-sint-maarten-2027"
+    },
+    {
+      "id": "2027-02-6o6x",
+      "type": "dxpedition",
+      "call": "6O6X",
+      "entity": "Σομαλία (Σομαλιλάνδη)",
+      "entity_en": "Somalia (Somaliland)",
+      "start": "2027-02-15",
+      "end": "",
+      "approx": true,
+      "bands": [
+        "HF"
+      ],
+      "modes": [],
+      "qsl": "M0URX, LoTW",
+      "summary": "Βελγική ομάδα με επικεφαλής τους ON5UR και ON8AZ ετοιμάζει DXpedition στη Σομαλία ως 6O6X, με βάση την Μπερμπερά της Σομαλιλάνδης. Αναχωρούν στις 13 Φεβρουαρίου και η εκπομπή αναμένεται να ξεκινήσει γύρω στις 15/2, με 5–6 σταθμούς HF, ενώ εξετάζονται και QO-100 και EME. QSL μέσω M0URX και LoTW.",
+      "summary_en": "A Belgian team led by ON5UR and ON8AZ is preparing a DXpedition to Somalia as 6O6X, based in Berbera, Somaliland. They depart on 13 February and expect to be on the air from around 15 February with 5–6 HF stations; QO-100 and EME are also being looked at. QSL via M0URX and LoTW.",
+      "sources": [
+        {
+          "name": "DX-World",
+          "url": "https://www.dx-world.net/6o6x-somalia/"
+        }
+      ],
+      "added": "2026-12-22",
+      "slug": "6o6x-somalia-2027"
+    },
+    {
+      "id": "2026-12-12-days-of-christmas",
+      "type": "special",
+      "call": "12 Days of Christmas",
+      "entity": "ΗΠΑ",
+      "entity_en": "USA",
+      "start": "2026-12-14",
+      "end": "2026-12-25",
+      "bands": [
+        "HF"
+      ],
+      "modes": [],
+      "qsl": "e-certificate",
+      "summary": "Μέχρι και τα Χριστούγεννα (25/12, 23:59 UTC) βγαίνουν δώδεκα αμερικανικοί σταθμοί, ένας για κάθε «δώρο» του γνωστού κάλαντου, από τον W2P έως τον W2D, μαζί με δύο σταθμούς μπόνους, τους VA2XMS και GB12XMAS. Με μία επαφή κερδίζετε ηλεκτρονικό δίπλωμα, ενώ για όλους τους 12 υπάρχει το «Clean Sweep». Τα διπλώματα θα είναι διαθέσιμα μετά τις 31 Ιανουαρίου· δεν στέλνονται κάρτες QSL.",
+      "summary_en": "Until Christmas Day (25 December, 2359 UTC) twelve US stations are on the air, one for each gift in the well-known carol, from W2P through W2D, plus two bonus stations, VA2XMS and GB12XMAS. One contact earns a downloadable certificate, and working all 12 earns the Clean Sweep. Certificates will be available after 31 January; no QSL cards are issued.",
+      "sources": [
+        {
+          "name": "POTACAT – 12 Days of Christmas",
+          "url": "https://potacat.com/events/12-days-of-christmas/"
+        }
+      ],
+      "added": "2026-12-22",
+      "slug": "12-days-of-christmas-usa-2026"
+    },
     {
       "id": "2027-02-t8kt",
       "type": "dxpedition",
