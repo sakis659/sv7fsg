@@ -1,6 +1,125 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "items": [
+    {
+      "id": "2026-12-baofeng-dm-32",
+      "type": "news",
+      "call": "Baofeng DM-32",
+      "entity": "Ασφάλεια εξοπλισμού – DMR",
+      "entity_en": "Equipment security – DMR",
+      "start": "",
+      "end": "",
+      "approx": true,
+      "bands": [
+        "VHF/UHF"
+      ],
+      "modes": [
+        "DMR"
+      ],
+      "qsl": "",
+      "summary": "Το γερμανικό DARC προειδοποιεί για κενό ασφαλείας στο φορητό DMR Baofeng DM-32: σύμφωνα με την ανακοίνωση, κάποιος μπορεί να πάρει τον έλεγχο του πομποδέκτη μέσω του αέρα, χωρίς να τον αγγίξει. Διόρθωση από τον κατασκευαστή δεν έχει ανακοινωθεί ακόμη. Όσοι έχουν DM-32 καλό είναι να παρακολουθούν για νέο firmware και ως τότε να είναι προσεκτικοί στη χρήση του.",
+      "summary_en": "Germany's DARC warns of a security flaw in the Baofeng DM-32 DMR handheld: according to the report, an attacker can take control of the radio over the air without physical access. No fix from the manufacturer has been announced yet. DM-32 owners should watch for a firmware update and use the radio with care until then.",
+      "sources": [
+        {
+          "name": "DARC",
+          "url": "https://www.darc.de/nachrichten/meldungen/aktuelles-details/news/sicherheitsluecke-baofeng-dm-32-laesst-sich-ueber-funk-hacken/"
+        },
+        {
+          "name": "DXQSL",
+          "url": "https://dxqsl.com/ham-news/germany-dl-security-flaw-found-in-baofeng-dm-32-allows-radio-hacking/"
+        }
+      ],
+      "added": "2026-12-23",
+      "slug": "baofeng-dm-32-equipment-security-dmr-2026"
+    },
+    {
+      "id": "2026-12-anda-award",
+      "type": "news",
+      "call": "ANDA Award",
+      "entity": "Ανταρκτική – Δίπλωμα",
+      "entity_en": "Antarctica – Award",
+      "start": "",
+      "end": "",
+      "bands": [
+        "All bands"
+      ],
+      "modes": [
+        "Digital"
+      ],
+      "qsl": "ADIF upload",
+      "summary": "Το Digital Modes Club ξεκίνησε νέο δίπλωμα για QSO με 109 ερευνητικούς σταθμούς της Ανταρκτικής και των υποανταρκτικών νησιών, μόνο σε ψηφιακά modes και σε οποιαδήποτε μπάντα και ημερομηνία. Υπάρχουν πέντε βαθμίδες, στους 10, 20, 30, 40 και 50 σταθμούς, και δεν χρειάζονται κάρτες QSL: ανεβάζεις το log σε ADIF. Καλή αφορμή τώρα που είναι στον αέρα σταθμοί όπως οι RI1ANI, KC4USV και FT4YM.",
+      "summary_en": "The Digital Modes Club has launched a new award for contacts with 109 research stations in Antarctica and the subantarctic islands, digital modes only, on any band and any date. There are five levels, at 10, 20, 30, 40 and 50 stations, and no QSL cards are needed: you upload your log as ADIF. A good excuse to chase stations such as RI1ANI, KC4USV and FT4YM, which are on the air now.",
+      "sources": [
+        {
+          "name": "Digital Modes Club",
+          "url": "https://digitalmodes.club/awards/anda/"
+        },
+        {
+          "name": "DXQSL",
+          "url": "https://dxqsl.com/ham-news/digital-modes-club-launches-the-antarctic-digital-award/"
+        }
+      ],
+      "added": "2026-12-23",
+      "slug": "anda-award-antarctica-award-2026"
+    },
+    {
+      "id": "2026-12-oscar-1",
+      "type": "satellite",
+      "call": "OSCAR 1 – 65 years",
+      "entity": "Δορυφόροι – Επέτειος",
+      "entity_en": "Satellites – Anniversary",
+      "start": "",
+      "end": "",
+      "bands": [
+        "2m (~145 MHz)"
+      ],
+      "modes": [
+        "CW"
+      ],
+      "qsl": "",
+      "summary": "Ο Δεκέμβριος σημαδεύει 65 χρόνια από την εκτόξευση του OSCAR 1 (12/12/1961), του πρώτου ραδιοερασιτεχνικού δορυφόρου. Με μόλις 140 mW εξέπεμπε «HI» σε CW γύρω στους 145 MHz και τον άκουσαν πάνω από 570 σταθμοί σε 28 χώρες. Στην ίδια ενημέρωση της AMSAT αναφέρεται ότι η αστροναύτης Rabea Rogge (LB9NJ) είναι πρέσβειρα νέας διαστημικής έκθεσης στο Βερολίνο, όπου εκτίθεται το IC-705 που χρησιμοποίησε σε τροχιά.",
+      "summary_en": "December marks 65 years since the launch of OSCAR 1 on 12 December 1961, the first amateur radio satellite. With just 140 mW it sent \"HI\" in CW near 145 MHz and was heard by more than 570 stations in 28 countries. The same AMSAT bulletin notes that astronaut Rabea Rogge (LB9NJ) is ambassador of a new space exhibition in Berlin, which displays the IC-705 she used in orbit.",
+      "sources": [
+        {
+          "name": "AMSAT ANS-354",
+          "url": "https://www.amsat.org/ans-354-amsat-news-service-weekly-bulletins/"
+        },
+        {
+          "name": "DXQSL",
+          "url": "https://dxqsl.com/ham-news/oscar-1-anniversary-and-astronaut-rabea-rogge-named-berlin-space-exhibition-ambassador/"
+        }
+      ],
+      "added": "2026-12-23",
+      "approx": true,
+      "slug": "oscar-1-65-years-satellites-anniversary-2026"
+    },
+    {
+      "id": "2026-12-sz8les",
+      "type": "news",
+      "call": "SZ8LES",
+      "entity": "Λέσβος – Σύλλογος Ραδιοερασιτεχνών",
+      "entity_en": "Lesvos, Greece – Radio club",
+      "start": "",
+      "end": "",
+      "approx": true,
+      "bands": [],
+      "modes": [],
+      "qsl": "",
+      "summary": "Ο Σύλλογος Ραδιοερασιτεχνών Λέσβου καλωσορίζει τρία νέα μέλη που πέρασαν τις εξετάσεις για πτυχίο ραδιοερασιτέχνη τον Δεκέμβριο. Νωρίτερα, στις 7 Δεκεμβρίου, ο σύλλογος συμμετείχε σε ημέρα εθελοντισμού στην Αγία Μαρίνα και έκανε άσκηση επικοινωνιών έκτακτης ανάγκης, με τα μέλη να καλούν τον σταθμό του συλλόγου SZ8LES. Οι μηνιαίες ασκήσεις συνεχίζονται, καλή ευκαιρία για τους νέους να βγουν στον αέρα.",
+      "summary_en": "The Lesvos amateur radio club welcomes three new members who passed the amateur licence exams in December. Earlier, on 7 December, the club took part in a volunteering day at Agia Marina and ran an emergency-communications drill, with members calling the club station SZ8LES. The monthly drills continue, a good chance for newcomers to get on the air.",
+      "sources": [
+        {
+          "name": "SYRA Lesvos",
+          "url": "https://syralesvou.blogspot.com/2026/12/blog-post_18.html"
+        },
+        {
+          "name": "SYRA Lesvos (drill)",
+          "url": "https://syralesvou.blogspot.com/2026/12/blog-post.html"
+        }
+      ],
+      "added": "2026-12-23",
+      "slug": "sz8les-lesvos-greece-radio-club-2026"
+    },
     {
       "id": "2026-12-ct8-dm9ee",
       "type": "dx",
