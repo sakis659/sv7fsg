@@ -1,6 +1,115 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "items": [
+    {
+      "id": "2026-12-iss-sstv",
+      "type": "satellite",
+      "call": "ISS SSTV – Holidays 2026",
+      "entity": "Διεθνής Διαστημικός Σταθμός",
+      "entity_en": "International Space Station",
+      "start": "2026-12-31",
+      "end": "2027-01-07",
+      "approx": true,
+      "bands": [
+        "70cm (437.550 MHz)"
+      ],
+      "modes": [
+        "SSTV (Robot 36)"
+      ],
+      "qsl": "ARISS SSTV certificate",
+      "summary": "Το ARISS ανακοίνωσε εορταστικό SSTV event από τον ISS, από 31/12 έως περίπου 7/1, στα 437,550 MHz (όχι στα 145,800) σε Robot 36. Οι εικόνες θα περιλαμβάνουν και εορταστική φωτογραφία του πληρώματος. Αρκεί ένας δέκτης UHF και ένα πρόγραμμα αποκωδικοποίησης· όσοι ανεβάσουν τις εικόνες τους στη γκαλερί του ARISS μπορούν να πάρουν βεβαίωση. Οι ακριβείς ώρες έναρξης και λήξης δεν έχουν ανακοινωθεί ακόμη.",
+      "summary_en": "ARISS has announced a holiday SSTV event from the ISS, from 31 December to about 7 January, on 437.550 MHz (not 145.800) in Robot 36. The images will include a holiday photo of the crew. A UHF receiver and decoding software are enough, and anyone who uploads their images to the ARISS gallery can claim a certificate. Exact start and end times have not been announced yet.",
+      "sources": [
+        {
+          "name": "ARISS",
+          "url": "https://www.ariss.org/upcoming-sstv-events.html"
+        }
+      ],
+      "added": "2026-12-24",
+      "slug": "iss-sstv-holidays-2026-international-space-station-2026"
+    },
+    {
+      "id": "2027-01-ft5yk",
+      "type": "dxpedition",
+      "call": "FT5YK",
+      "entity": "Ανταρκτική – Νότιες Σέτλαντ και Graham Land",
+      "entity_en": "Antarctica – South Shetland Is. & Graham Land",
+      "start": "2027-01-04",
+      "end": "2027-01-24",
+      "approx": true,
+      "bands": [
+        "40m",
+        "20m"
+      ],
+      "modes": [
+        "CW",
+        "SSB"
+      ],
+      "qsl": "",
+      "summary": "Ο F5PFP θα βγει ως FT5YK από ιστιοφόρο της French Polar Team, που αναχωρεί από τη Γη του Πυρός γύρω στις 4/1 για τις Νότιες Σέτλαντ και την Ανταρκτική Χερσόνησο (Graham Land), με επιστροφή γύρω στις 20/1. Θα εκπέμπει κυρίως στα 20 και 40 m, περίπου 22:00–03:00 UTC, χωρίς FT8. Το πρόγραμμα εξαρτάται πλήρως από τον καιρό, άρα οι ημερομηνίες είναι ενδεικτικές.",
+      "summary_en": "F5PFP will sign FT5YK from a French Polar Team sailing boat leaving Tierra del Fuego around 4 January for the South Shetland Islands and the Antarctic Peninsula (Graham Land), returning around 20 January. He plans to be mainly on 20 and 40 m, roughly 2200–0300 UTC, with no FT8. The plan depends entirely on the weather, so the dates are only indicative.",
+      "sources": [
+        {
+          "name": "DX-World",
+          "url": "https://www.dx-world.net/the-2027-french-polar-team-expedition/"
+        }
+      ],
+      "added": "2026-12-24",
+      "slug": "ft5yk-antarctica-south-shetland-is-graham-land-2027"
+    },
+    {
+      "id": "2027-01-yc8rpk",
+      "type": "satellite",
+      "call": "YC8RPK/P & YD8 team",
+      "entity": "Ινδονησία – Salimburung, Β. Σουλαβέζι (IOTA OC-236)",
+      "entity_en": "Indonesia – Salimburung Island, North Sulawesi (IOTA OC-236)",
+      "start": "2027-01-08",
+      "end": "2027-01-10",
+      "bands": [
+        "Satellite (LEO, FM)"
+      ],
+      "modes": [
+        "FM"
+      ],
+      "qsl": "",
+      "summary": "Ομάδα Ινδονήσιων ραδιοερασιτεχνών (YC8RPK/P, YD8RMT/P, YD8RWE/P, YD8SJM/P, YD8RFJ/P) θα βγει από το νησί Salimburung, IOTA OC-236, στο τετράγωνο PJ20jv. Η δραστηριότητα θα γίνει αποκλειστικά μέσω δορυφόρων LEO σε FM, όχι στα HF. Από την Ελλάδα το κοινό παράθυρο είναι μικρό, αλλά αξίζει για όσους κυνηγούν σπάνια τετράγωνα μέσω δορυφόρου.",
+      "summary_en": "A team of Indonesian amateurs (YC8RPK/P, YD8RMT/P, YD8RWE/P, YD8SJM/P, YD8RFJ/P) will operate from Salimburung Island, IOTA OC-236, grid PJ20jv. The activity is exclusively via LEO satellites in FM, with no HF. Mutual windows from Europe are short, but it is a nice target for satellite grid chasers.",
+      "sources": [
+        {
+          "name": "DX-World",
+          "url": "https://www.dx-world.net/satellite-activity-from-north-sulawesi-oc-236/"
+        }
+      ],
+      "added": "2026-12-24",
+      "slug": "yc8rpk-p-yd8-team-indonesia-salimburung-island-north-sulawesi-2027"
+    },
+    {
+      "id": "2026-12-vk6bwi",
+      "type": "dx",
+      "call": "VK6BWI/P",
+      "entity": "Barrow Island, Δυτική Αυστραλία (IOTA OC-140)",
+      "entity_en": "Barrow Island, Western Australia (IOTA OC-140)",
+      "start": "2026-12-22",
+      "end": "",
+      "approx": true,
+      "bands": [
+        "HF"
+      ],
+      "modes": [
+        "SSB"
+      ],
+      "qsl": "",
+      "summary": "Ο Jay (VK6JSW) εργάζεται στο Barrow Island, ένα σπάνιο νησί για το IOTA (OC-140), και βγαίνει ως VK6BWI/P μετά τη δουλειά, συνήθως από την ακτή, με IC-7300 και κάθετη κεραία. Δουλεύει δύο εβδομάδες μέσα και δύο έξω, άρα η δραστηριότητα είναι περιοδική και χωρίς σταθερό πρόγραμμα. Το νησί μετράει και για POTA (AU-0174, AU-3360).",
+      "summary_en": "Jay (VK6JSW) works on Barrow Island, a rare IOTA (OC-140), and operates as VK6BWI/P after work hours, usually from the shore, with an IC-7300 and a vertical. He works two weeks on and two weeks off, so activity is intermittent with no fixed schedule. The island also counts for POTA (AU-0174, AU-3360).",
+      "sources": [
+        {
+          "name": "DX-World",
+          "url": "https://www.dx-world.net/vk6bwi-p-barrow-island-oc-140/"
+        }
+      ],
+      "added": "2026-12-24",
+      "slug": "vk6bwi-p-barrow-island-western-australia-2026"
+    },
     {
       "id": "2026-12-baofeng-dm-32",
       "type": "news",
