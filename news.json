@@ -1,6 +1,81 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "items": [
+    {
+      "id": "2026-12-px6w",
+      "type": "dxpedition",
+      "call": "PX6W",
+      "entity": "Βραζιλία – Νησί Boipeba, Bahia (IOTA SA-080)",
+      "entity_en": "Brazil – Boipeba Island, Bahia (IOTA SA-080)",
+      "start": "2026-12-27",
+      "end": "2026-12-30",
+      "bands": [],
+      "modes": [],
+      "qsl": "Club Log OQRS",
+      "summary": "Ο Renato, PY8WW, θα είναι QRV με το ειδικό διακριτικό PX6W από το νησί Boipeba στην πολιτεία Bahia της Βραζιλίας (IOTA SA-080), από 27 έως 30/12. Πρόκειται για δραστηριότητα σε στυλ διακοπών, οπότε οι ώρες θα εξαρτώνται από τον ελεύθερο χρόνο και τις τοπικές συνθήκες. Καλή ευκαιρία για τους κυνηγούς IOTA.",
+      "summary_en": "Renato, PY8WW, will be active with the special callsign PX6W from Boipeba Island in Bahia, Brazil (IOTA SA-080), from 27 to 30 December. It is a holiday-style operation, so operating times will depend on his free time and local conditions. A nice chance for IOTA chasers.",
+      "sources": [
+        {
+          "name": "DX-World",
+          "url": "https://www.dx-world.net/px6w-boipeba-island-sa-080/"
+        }
+      ],
+      "added": "2026-12-25",
+      "slug": "px6w-brazil-boipeba-island-bahia-2026"
+    },
+    {
+      "id": "2026-12-iss-radio-off",
+      "type": "news",
+      "call": "ISS – Radio Power Down",
+      "entity": "Διεθνής Διαστημικός Σταθμός",
+      "entity_en": "International Space Station",
+      "start": "",
+      "end": "",
+      "bands": [
+        "2m (145.800 MHz)"
+      ],
+      "modes": [
+        "FM"
+      ],
+      "qsl": "",
+      "summary": "Σύμφωνα με το ARISS, οι ραδιοερασιτεχνικοί σταθμοί του ISS (Columbus και ρωσικό Service Module) έκλεισαν στις 22/12 λόγω διαστημικών περιπάτων για επισκευή του συστήματος ψύξης, που έχουν προγραμματιστεί για 24, 26 και 29/12. Η επανενεργοποίηση αναμένεται όχι νωρίτερα από τις 28/12, οπότε μέχρι τότε δεν θα ακούγεται τίποτα στα 145,800 MHz. Το εορταστικό SSTV event της 31/12 παραμένει στο πρόγραμμα, αλλά καλό είναι να ελέγξετε ξανά πριν από τη λήψη.",
+      "summary_en": "According to ARISS, the amateur radio stations on the ISS (Columbus and the Russian Service Module) were powered down on 22 December because of spacewalks to repair the cooling system, planned for 24, 26 and 29 December. Power-up is expected no earlier than 28 December, so 145.800 MHz will stay silent until then. The holiday SSTV event from 31 December is still on the schedule, but check again before listening.",
+      "sources": [
+        {
+          "name": "ARISS",
+          "url": "https://www.ariss.org/upcoming-educational-contacts.html"
+        }
+      ],
+      "added": "2026-12-25",
+      "slug": "iss-radio-power-down-international-space-station-2026"
+    },
+    {
+      "id": "2027-01-darc-10m",
+      "type": "contest",
+      "call": "DARC 10m Contest",
+      "entity": "Παγκόσμιο",
+      "entity_en": "Worldwide",
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "bands": [
+        "10m"
+      ],
+      "modes": [
+        "CW",
+        "SSB"
+      ],
+      "qsl": "",
+      "summary": "Το σύντομο contest της DARC στα 10 m γίνεται την Κυριακή 10/1, 09:00–10:59 UTC, σε CW και SSB. Ανταλλάσσεται RS(T) και αύξων αριθμός, ενώ οι Γερμανοί δίνουν και το DOK τους, που μετράει ως πολλαπλασιαστής. Δύο ώρες μόνο, ιδανικές για να δοκιμάσετε τη διάδοση στα 10 m ένα χειμωνιάτικο πρωί.",
+      "summary_en": "DARC's short 10 m contest takes place on Sunday 10 January, 0900–1059 UTC, on CW and SSB. The exchange is RS(T) plus a serial number, and German stations also send their DOK, which counts as a multiplier. Just two hours, ideal for testing 10 m propagation on a winter morning.",
+      "sources": [
+        {
+          "name": "DARC",
+          "url": "https://www.darc.de/der-club/referate/conteste/darc-10m-contest/rules"
+        }
+      ],
+      "added": "2026-12-25",
+      "slug": "darc-10m-contest-2027"
+    },
     {
       "id": "2026-12-iss-sstv",
       "type": "satellite",
