@@ -1,6 +1,96 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-25",
   "digests": [
+    {
+      "id": "2026-12-25",
+      "date": "2026-12-25",
+      "title_en": "EASA puts GNSS interference among its top safety topics, Finland shoots down an object from the east, a diamond sensor for GPS-free navigation, an Iridium backup for business jets",
+      "title_el": "Η EASA βάζει τις παρεμβολές GNSS στα κορυφαία θέματα ασφάλειας, η Φινλανδία καταρρίπτει αντικείμενο από τα ανατολικά, αισθητήρας διαμαντιού για πλοήγηση χωρίς GPS, εφεδρεία Iridium για επιχειρηματικά αεροσκάφη",
+      "intro_en": "Europe's aviation safety agency has named GNSS interference and unauthorised drones in its first list of ten top safety topics. Finland fired on an aerial object inside its own territory for the first time since the Second World War. Two projects show how aviation is preparing for a sky where GPS cannot always be trusted.",
+      "intro_el": "Ο ευρωπαϊκός οργανισμός ασφάλειας αεροπορίας κατέταξε τις παρεμβολές GNSS και τα μη εξουσιοδοτημένα drones στον πρώτο του κατάλογο με τα δέκα κορυφαία θέματα ασφάλειας. Η Φινλανδία άνοιξε πυρ εναντίον εναέριου αντικειμένου στο έδαφός της για πρώτη φορά μετά τον Β΄ Παγκόσμιο Πόλεμο. Δύο έργα δείχνουν πώς η αεροπορία προετοιμάζεται για έναν ουρανό όπου το GPS δεν είναι πάντα αξιόπιστο.",
+      "items": [
+        {
+          "topic": "policy",
+          "title_en": "EASA's 2027 safety plan lists GNSS interference and unauthorised drones among ten top topics",
+          "summary_en": "On 22 December EASA published the 2027 edition of the European Plan for Aviation Safety, and for the first time it names ten top safety topics that will be revised in later years. GNSS interference is on the list, alongside conflicts with unauthorised drones, runway incursions, mid-air collisions, bird strikes and on-board fires including lithium battery fires. According to a summary of the plan, the impact of GNSS interference on civil operations is the only one of 125 issues in EASA's safety risk portfolio rated in the high range. The plan builds on the joint EASA and EUROCONTROL action plan on GNSS interference published earlier in 2026. Aircraft can still fly safely without satellite navigation, but interference reduces the margins that crews and controllers rely on.",
+          "title_el": "Το σχέδιο ασφάλειας της EASA για το 2027 βάζει παρεμβολές GNSS και drones στα δέκα κορυφαία θέματα",
+          "summary_el": "Στις 22 Δεκεμβρίου η EASA δημοσίευσε το Ευρωπαϊκό Σχέδιο Ασφάλειας Αεροπορίας 2027, με πρώτη φορά κατάλογο δέκα κορυφαίων θεμάτων: ανάμεσά τους οι παρεμβολές GNSS και οι συγκρούσεις με μη εξουσιοδοτημένα drones. Σύμφωνα με περίληψη του σχεδίου, οι παρεμβολές GNSS είναι το μόνο από 125 ζητήματα που κατατάσσεται σε υψηλό κίνδυνο. Για όσους πετούν στο Αιγαίο και κοντά σε περιοχές κρίσεων, είναι ένδειξη ότι θα ακολουθήσουν νέες οδηγίες και εκπαίδευση.",
+          "sources": [
+            {
+              "name": "EASA",
+              "url": "https://www.easa.europa.eu/en/node/144666"
+            },
+            {
+              "name": "Lovguiden",
+              "url": "https://www.lovguiden.dk/en/det-offentlige/eu-luftfartssikkerhedsagentur/2026-12-22-easa-names-ten-top-aviation-safety-risks-in-european-plan-for-2027"
+            }
+          ]
+        },
+        {
+          "topic": "drones",
+          "title_en": "Finland shoots down an aerial object that crossed its eastern border",
+          "summary_en": "On 23 December, shortly before noon, Finnish fighter jets shot down an object over a sparsely populated area about 20 km northeast of Pihtipudas in central Finland. The air force first described it as a suspected drone and later said it could also be a missile; officials did not say who launched it. It had crossed the eastern border from Russia, and the Border Guard opened an investigation and contacted Russian border authorities. Air Force Commander Timo Herranen said it was believed to be the first time since the Second World War that Finland had fired on a hostile target within its borders. No injuries were reported and the public was asked to stay away while the wreckage was recovered.",
+          "title_el": "Η Φινλανδία κατέρριψε εναέριο αντικείμενο που πέρασε από τα ανατολικά σύνορα",
+          "summary_el": "Φινλανδικά μαχητικά κατέρριψαν στις 23 Δεκεμβρίου αντικείμενο στην κεντρική Φινλανδία, που είχε περάσει τα σύνορα από τη Ρωσία· οι αρχές δεν έχουν πει αν ήταν drone ή πύραυλος ούτε ποιος το εκτόξευσε. Είναι, σύμφωνα με τον διοικητή της Πολεμικής Αεροπορίας, η πρώτη τέτοια βολή στο φινλανδικό έδαφος μετά τον Β΄ Παγκόσμιο Πόλεμο. Δείχνει πόσο γρήγορα αλλάζει η αντιμετώπιση των drones στα ανατολικά σύνορα της ΕΕ.",
+          "sources": [
+            {
+              "name": "1News (AP)",
+              "url": "https://www.1news.co.nz/2026/12/24/finnish-jets-shoot-down-suspected-drone-or-missile-in-countrys-airspace/"
+            },
+            {
+              "name": "The Kyiv Independent",
+              "url": "https://kyivindependent.com/finland-shoots-down-unidentified-aerial-object-that-entered-airspace-from-russia/"
+            }
+          ]
+        },
+        {
+          "topic": "gnss",
+          "title_en": "MIT's diamond quantum sensor brings vector magnetic navigation closer to aircraft",
+          "summary_en": "MIT Lincoln Laboratory described on 18 December a magnetic navigation sensor based on a diamond with nitrogen-vacancy centres, meant to work when GPS is jammed or spoofed. Existing magnetic navigation sensors measure only the strength of the Earth's field; this one also measures its direction, which the lab says gives more information and better accuracy. Flight tests in 2022 showed about a twofold accuracy improvement over scalar sensors in typical conditions, with further successful tests in 2025 and 2026; no positional error in metres has been published. The sensor was transferred in 2025 to Frequency Electronics, which is working on size, weight and power and on integration onto an aircraft. The long-term aim is a chip-scale version.",
+          "title_el": "Αισθητήρας διαμαντιού του MIT για πλοήγηση με το μαγνητικό πεδίο της Γης",
+          "summary_el": "Το MIT Lincoln Laboratory παρουσίασε αισθητήρα που μετρά όχι μόνο την ένταση αλλά και την κατεύθυνση του γήινου μαγνητικού πεδίου, ώστε ένα αεροσκάφος να εντοπίζει τη θέση του χωρίς GPS. Οι δοκιμές έδειξαν περίπου διπλάσια ακρίβεια από τους απλούστερους αισθητήρες, αλλά δεν έχουν δημοσιευθεί νούμερα σε μέτρα. Είναι ακόμη σε στάδιο ανάπτυξης, όχι προϊόν.",
+          "sources": [
+            {
+              "name": "MIT News",
+              "url": "https://news.mit.edu/2026/quantum-magnetic-sensor-enables-navigation-in-gps-denied-environments-1218"
+            },
+            {
+              "name": "XenoSpectrum",
+              "url": "https://xenospectrum.com/en/mit-diamond-magnetic-navigation-flight-tests/"
+            }
+          ]
+        },
+        {
+          "topic": "satellite",
+          "title_en": "Skyband M100 uses Iridium signals to warn business jets of GPS jamming and spoofing",
+          "summary_en": "Skyband Systems presented the M100, a receive-only avionics box that uses Iridium's positioning and timing signal, described as about 30 dB stronger than GPS. It cross-checks the GPS position against its own and turns on a cockpit light if they disagree, and it can output an independent position to other avionics. It connects to an aircraft's existing Iridium antenna. The company says DO-160 environmental testing is complete and expects an FAA supplemental type certificate for several Embraer business jets by the end of 2026, first only as a situational awareness aid; use for en-route navigation is still in development.",
+          "title_el": "Το Skyband M100 χρησιμοποιεί σήματα Iridium για να προειδοποιεί για jamming και spoofing",
+          "summary_el": "Συσκευή μόνο λήψης για επιχειρηματικά αεροσκάφη συγκρίνει τη θέση του GPS με θέση από τους δορυφόρους Iridium και ανάβει ένδειξη στο πιλοτήριο όταν διαφωνούν. Η εταιρεία περιμένει πιστοποίηση FAA για αεροσκάφη Embraer ως βοήθημα επίγνωσης κατάστασης, όχι ακόμη για πλοήγηση. Δείχνει ότι οι ανεξάρτητες πηγές θέσης από χαμηλή τροχιά γίνονται πρακτική λύση.",
+          "sources": [
+            {
+              "name": "AviNews",
+              "url": "https://avi-go.com/news/articles/9ae9daa192d055cf1fa3c389cbe7322e"
+            }
+          ]
+        }
+      ],
+      "tip": {
+        "title_en": "Practical tip: Bluetooth calls broken on Windows 11? There is a fix",
+        "text_en": "The December security update KB5135566 broke Bluetooth hands-free calling on Windows 11: headsets still pair, but calls through Phone Link and similar apps fail, sometimes with the message that the PC could not connect to the phone. Microsoft fixed it on 11 December with KB5143899 for versions 24H2, 25H2 and 26H2 (KB5143901 for 26H1). It is offered as an optional update, so go to Settings > Windows Update > Check for updates and install it if it appears. Bluetooth speakers and headphones for music were not affected.",
+        "title_el": "Πρακτική συμβουλή: δεν δουλεύουν οι κλήσεις Bluetooth στα Windows 11; Υπάρχει διόρθωση",
+        "text_el": "Η ενημέρωση ασφαλείας Δεκεμβρίου KB5135566 χάλασε τις κλήσεις hands-free μέσω Bluetooth στα Windows 11 (π.χ. στο Phone Link), ενώ τα ακουστικά συνεχίζουν να συνδέονται. Η Microsoft τη διόρθωσε στις 11 Δεκεμβρίου με την KB5143899 (KB5143901 για την έκδοση 26H1), που δίνεται ως προαιρετική ενημέρωση: Ρυθμίσεις > Windows Update > Έλεγχος για ενημερώσεις. Η μουσική σε ηχεία και ακουστικά δεν επηρεάστηκε.",
+        "sources": [
+          {
+            "name": "BleepingComputer",
+            "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/"
+          },
+          {
+            "name": "M365 Admin",
+            "url": "https://m365admin.handsontek.net/band-update-released-address-issue-affecting-applications-using-bluetooth-hands-free-calling/"
+          }
+        ]
+      }
+    },
     {
       "id": "2026-12-18",
       "date": "2026-12-18",
