@@ -1,6 +1,65 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "items": [
+    {
+      "id": "2027-01-v47ja",
+      "type": "dx",
+      "call": "V47JA",
+      "entity": "Σεντ Κιτς και Νέβις – Calypso Bay, St. Kitts",
+      "entity_en": "St Kitts & Nevis – Calypso Bay, St. Kitts",
+      "start": "2027-01-04",
+      "end": "2027-01-08",
+      "bands": [
+        "160–6m"
+      ],
+      "modes": [
+        "SSB",
+        "FT8"
+      ],
+      "qsl": "LoTW, direct",
+      "summary": "Ο John, W5JON, επιστρέφει στο σπίτι του στο Calypso Bay του St. Kitts και θα είναι QRV ως V47JA από 4 έως 8/1/2027. Θα δουλέψει από 160 έως 6 μέτρα σε SSB και FT8, με τελικό ενισχυτή και beam για τις υψηλές μπάντες, οπότε το σήμα του συνήθως φτάνει καλά στην Ευρώπη. QSL μέσω LoTW ή direct.",
+      "summary_en": "John, W5JON, heads back to his home at Calypso Bay on St. Kitts and will be on the air as V47JA from 4 to 8 January 2027. He plans to cover 160 to 6 metres on SSB and FT8, running an amplifier and a beam for the higher bands, so his signal usually reaches Europe well. QSL via LoTW or direct.",
+      "sources": [
+        {
+          "name": "DX-World",
+          "url": "https://www.dx-world.net/v47ja-st-kitts/"
+        },
+        {
+          "name": "NG3K ADXO",
+          "url": "https://www.ng3k.com/misc/adxo.html"
+        }
+      ],
+      "added": "2026-12-26",
+      "slug": "v47ja-st-kitts-nevis-calypso-bay-st-kitts-2027"
+    },
+    {
+      "id": "2027-07-oj0q",
+      "type": "dxpedition",
+      "call": "OJ0Q",
+      "entity": "Market Reef (IOTA EU-053)",
+      "entity_en": "Market Reef (IOTA EU-053)",
+      "start": "",
+      "end": "",
+      "approx": true,
+      "bands": [],
+      "modes": [
+        "CW",
+        "SSB",
+        "FT8",
+        "RTTY"
+      ],
+      "qsl": "LoTW, Club Log OQRS",
+      "summary": "Ομάδα με τους OG2M, DL4SVA, DL4BBH και DL2VFR ανακοίνωσε δραστηριότητα ως OJ0Q από τη βραχονησίδα Market Reef (IOTA EU-053) το καλοκαίρι του 2027, με παράλληλη δουλειά και από τα νησιά Åland (OH0). Οι ακριβείς ημερομηνίες θα ανακοινωθούν αργότερα. Αναμένονται CW, SSB, FT8 και RTTY, με QSL μέσω LoTW και Club Log OQRS.",
+      "summary_en": "A team of OG2M, DL4SVA, DL4BBH and DL2VFR has announced an OJ0Q activation from Market Reef (IOTA EU-053) in summer 2027, with side activity from the Åland Islands (OH0) as well. Exact dates are still to be announced. Expect CW, SSB, FT8 and RTTY, with QSL via LoTW and Club Log OQRS.",
+      "sources": [
+        {
+          "name": "DX-World",
+          "url": "https://www.dx-world.net/oj0q-market-reef/"
+        }
+      ],
+      "added": "2026-12-26",
+      "slug": "oj0q-market-reef-2026"
+    },
     {
       "id": "2026-12-px6w",
       "type": "dxpedition",
