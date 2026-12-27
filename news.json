@@ -1,6 +1,148 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "items": [
+    {
+      "id": "2027-01-wwa-2027",
+      "type": "special",
+      "call": "World Wide Award 2027 (SX27W)",
+      "entity": "Παγκόσμιο – με ελληνικό σταθμό SX27W",
+      "entity_en": "Worldwide – with Greek station SX27W",
+      "start": "2027-01-01",
+      "end": "2027-01-31",
+      "bands": [
+        "80m",
+        "40m",
+        "20m",
+        "15m",
+        "10m"
+      ],
+      "modes": [
+        "CW",
+        "SSB",
+        "Digital"
+      ],
+      "qsl": "",
+      "summary": "Το ελληνικό SX27W συμμετέχει μαζί με δεκάδες ειδικούς σταθμούς από όλο τον κόσμο (οι περισσότεροι με κατάληξη WWA) στο 4ο World Wide Award, που τρέχει όλο τον Ιανουάριο 2027. Δουλεύουν σε CW, SSB και ψηφιακά στα 80, 40, 20, 15 και 10m, και η πρόοδος των κυνηγών καταγράφεται ζωντανά στο hamaward.cloud.",
+      "summary_en": "Greece's SX27W joins dozens of special stations worldwide, most with a WWA suffix, for the 4th World Wide Award, running throughout January 2027. Activity is on CW, SSB and digital on 80, 40, 20, 15 and 10m, and chasers' progress is tracked live on hamaward.cloud.",
+      "sources": [
+        {
+          "name": "425 DX News #1860",
+          "url": "https://swarl.org/news/2026-12-26/425-dx-news-1860"
+        },
+        {
+          "name": "WWA – Rules",
+          "url": "https://hamaward.cloud/wwa/rules"
+        }
+      ],
+      "added": "2026-12-27",
+      "slug": "world-wide-award-2027-sx27w-worldwide-with-greek-station-sx27w-2027"
+    },
+    {
+      "id": "2027-01-k3y",
+      "type": "special",
+      "call": "K3Y",
+      "entity": "ΗΠΑ – Straight Key Century Club",
+      "entity_en": "USA – Straight Key Century Club",
+      "start": "2027-01-02",
+      "end": "2027-01-31",
+      "bands": [],
+      "modes": [
+        "CW"
+      ],
+      "qsl": "",
+      "summary": "Το SKCC γιορτάζει κάθε Ιανουάριο την ίδρυσή του (2006) με τον σταθμό K3Y, που ακούγεται από όλες τις δέκα αμερικανικές περιοχές (K3Y/0 έως K3Y/9) καθώς και ως K3Y/KH6, /KL7 και /KP4. Όλες οι επαφές γίνονται σε CW με straight key, bug ή cootie. Καλή ευκαιρία για όσους θέλουν μηχανικό κλειδί και αμερικανικές περιοχές.",
+      "summary_en": "Every January the SKCC celebrates its 2006 founding with K3Y, on the air from all ten US call areas (K3Y/0 to K3Y/9) plus K3Y/KH6, /KL7 and /KP4. All contacts are CW using straight keys, bugs or cooties. A good chance to work the US call areas with a mechanical key.",
+      "sources": [
+        {
+          "name": "425 DX News #1860",
+          "url": "https://swarl.org/news/2026-12-26/425-dx-news-1860"
+        },
+        {
+          "name": "SKCC – K3Y",
+          "url": "https://www.skccgroup.com/k3y/k3y.php"
+        }
+      ],
+      "added": "2026-12-27",
+      "slug": "k3y-usa-straight-key-century-club-2027"
+    },
+    {
+      "id": "2027-01-gb2kw",
+      "type": "special",
+      "call": "GB2KW / GB8KW & co.",
+      "entity": "Ηνωμένο Βασίλειο – επέτειος KW Electronics",
+      "entity_en": "United Kingdom – KW Electronics anniversary",
+      "start": "2027-01-01",
+      "end": "2027-01-30",
+      "bands": [],
+      "modes": [],
+      "qsl": "LoTW (GB2KW)",
+      "summary": "Ο Ιανουάριος είναι αφιερωμένος στη βρετανική KW Electronics, που έφτιαχνε λυχνιακούς πομποδέκτες τις δεκαετίες '60 και '70. Το GB2KW, κοντά στο Inverness, θα είναι QRV 1–30 Ιανουαρίου με παλιά KW μηχανήματα, ενώ θα ακουστούν και άλλα σήματα (GB4KW, GB5KW, GB6KW, GB0KW κ.ά.). Το Σαββατοκύριακο 9–10 Ιανουαρίου ο Cray Valley RS βγαίνει ως GB8KW.",
+      "summary_en": "January celebrates KW Electronics, the British maker of valve transceivers in the 1960s and '70s. GB2KW, near Inverness, will be QRV 1–30 January using vintage KW gear, and other calls such as GB4KW, GB5KW, GB6KW and GB0KW will also appear. On the 9–10 January 'KW Weekend' the Cray Valley RS operates as GB8KW.",
+      "sources": [
+        {
+          "name": "425 DX News #1860",
+          "url": "https://swarl.org/news/2026-12-26/425-dx-news-1860"
+        }
+      ],
+      "added": "2026-12-27",
+      "slug": "gb2kw-gb8kw-co-united-kingdom-kw-electronics-anniversary-2027"
+    },
+    {
+      "id": "2027-01-cq-dx-marathon",
+      "type": "news",
+      "call": "CQ DX Marathon 2027",
+      "entity": "Ετήσιος διαγωνισμός DX του CQ",
+      "entity_en": "CQ's year-long DX competition",
+      "start": "2027-01-01",
+      "end": "2027-12-31",
+      "bands": [],
+      "modes": [],
+      "qsl": "",
+      "summary": "Με την αλλαγή του χρόνου ο μετρητής μηδενίζει: το CQ DX Marathon 2027 ξεκινά 1 Ιανουαρίου 00:00 UTC και τελειώνει 31 Δεκεμβρίου. Μετράνε οι χώρες DXCC και οι ζώνες CQ που δουλεύεις μέσα στη χρονιά, χωρίς να χρειάζονται QSL. Καλό κίνητρο για να κρατάς log όλο το 2027.",
+      "summary_en": "The counter resets with the new year: CQ DX Marathon 2027 runs from 00:00 UTC on 1 January to 31 December. Your score is the DXCC entities and CQ zones worked during the year, with no QSLs needed. A good reason to keep logging all through 2027.",
+      "sources": [
+        {
+          "name": "425 DX News #1860",
+          "url": "https://swarl.org/news/2026-12-26/425-dx-news-1860"
+        },
+        {
+          "name": "CQ DX Marathon",
+          "url": "https://www.dxmarathon.com/"
+        }
+      ],
+      "added": "2026-12-27",
+      "slug": "cq-dx-marathon-2027-cq-s-year-long-dx-competition-2027"
+    },
+    {
+      "id": "2027-01-ii8acn",
+      "type": "special",
+      "call": "II8ACN / IR8LVC",
+      "entity": "Ιταλία – Νάπολη",
+      "entity_en": "Italy – Naples",
+      "start": "2027-01-01",
+      "end": "2027-07-31",
+      "bands": [
+        "All bands"
+      ],
+      "modes": [
+        "All modes"
+      ],
+      "qsl": "Bureau, direct to I8KCI",
+      "summary": "Το 38ο America's Cup θα διεξαχθεί στον κόλπο της Νάπολης και το τμήμα ARI της πόλης το τιμά με το II8ACN από 1 Ιανουαρίου έως 31 Ιουλίου, σε όλες τις μπάντες και τα modes. Κατά τη διάρκεια των αγώνων, 22 Μαΐου–18 Ιουλίου, θα ακούγεται και το IR8LVC.",
+      "summary_en": "The 38th America's Cup will be sailed in the Gulf of Naples, and the local ARI section marks it with II8ACN from 1 January to 31 July on all bands and modes. During the racing itself, 22 May–18 July, IR8LVC will also be on the air.",
+      "sources": [
+        {
+          "name": "425 DX News #1860",
+          "url": "https://swarl.org/news/2026-12-26/425-dx-news-1860"
+        },
+        {
+          "name": "QRZ – II8ACN",
+          "url": "https://www.qrz.com/db/II8ACN"
+        }
+      ],
+      "added": "2026-12-27",
+      "slug": "ii8acn-ir8lvc-italy-naples-2027"
+    },
     {
       "id": "2027-01-v47ja",
       "type": "dx",
@@ -1782,8 +1924,8 @@
       ],
       "modes": [],
       "qsl": "Club Log OQRS, LoTW, direct, bureau",
-      "summary": "Η ομάδα Delta Xray Group με 12 χειριστές ετοιμάζει DXpedition στη Νήσο Πέτρου Α΄, #7 στη λίστα Most Wanted του Club Log. Το πλοίο MV DAP Mares αναχωρεί από τη Χιλή στις 22 Ιανουαρίου 2027 και η ομάδα σκοπεύει να μείνει περίπου τρεις εβδομάδες στην περιοχή, με δύο εβδομάδες λειτουργίας στη στεριά και έως έξι σταθμούς ταυτόχρονα. Οι ακριβείς ημερομηνίες QRV θα εξαρτηθούν από τον καιρό. Ενημέρωση 11/12: οι νορβηγικές αρχές εξέδωσαν επίσημα την άδεια 3Y0L. Το DXZone αναφέρει πλέον λειτουργία 1–28 Φεβρουαρίου 2027, οπότε οι ημερομηνίες παραμένουν κατά προσέγγιση.",
-      "summary_en": "Delta Xray Group is preparing a 12-operator DXpedition to Peter I Island, #7 on Club Log's Most Wanted list. The MV DAP Mares leaves Chile on 22 January 2027, with about three weeks planned around the island and two weeks of operating ashore using up to six stations. Exact on-air dates will depend on the weather. Update 11 Dec: Norwegian authorities have officially issued the 3Y0L licence. DXZone now lists operation for 1–28 February 2027, so dates remain approximate.",
+      "summary": "Η ομάδα Delta Xray Group με 12 χειριστές ετοιμάζει DXpedition στη Νήσο Πέτρου Α΄, #7 στη λίστα Most Wanted του Club Log. Το πλοίο MV DAP Mares αναχωρεί από τη Χιλή στις 22 Ιανουαρίου 2027 και η ομάδα σκοπεύει να μείνει περίπου τρεις εβδομάδες στην περιοχή, με δύο εβδομάδες λειτουργίας στη στεριά και έως έξι σταθμούς ταυτόχρονα. Οι ακριβείς ημερομηνίες QRV θα εξαρτηθούν από τον καιρό. Ενημέρωση 11/12: οι νορβηγικές αρχές εξέδωσαν επίσημα την άδεια 3Y0L. Το DXZone αναφέρει πλέον λειτουργία 1–28 Φεβρουαρίου 2027, οπότε οι ημερομηνίες παραμένουν κατά προσέγγιση. Ενημέρωση 26/12: το Νορβηγικό Πολικό Ινστιτούτο έδωσε την τελική άδεια στις 23/12 και το κοντέινερ με τον εξοπλισμό έφτασε στο Punta Arenas.",
+      "summary_en": "Delta Xray Group is preparing a 12-operator DXpedition to Peter I Island, #7 on Club Log's Most Wanted list. The MV DAP Mares leaves Chile on 22 January 2027, with about three weeks planned around the island and two weeks of operating ashore using up to six stations. Exact on-air dates will depend on the weather. Update 11 Dec: Norwegian authorities have officially issued the 3Y0L licence. DXZone now lists operation for 1–28 February 2027, so dates remain approximate. Update 26 Dec: the Norwegian Polar Institute granted the final permit on 23 December, and the equipment container has arrived in Punta Arenas.",
       "sources": [
         {
           "name": "3Y0L (επίσημη σελίδα)",
@@ -1796,6 +1938,10 @@
         {
           "name": "DXZone – 3Y0L",
           "url": "https://www.dxzone.com/events/dxpedition/3y0l-peter-i-2027/"
+        },
+        {
+          "name": "425 DX News #1860",
+          "url": "https://swarl.org/news/2026-12-26/425-dx-news-1860"
         }
       ],
       "added": "2026-12-10",
@@ -2315,9 +2461,13 @@
         "FT8"
       ],
       "qsl": "Club Log OQRS, LoTW",
-      "summary": "Ο Αργεντινός LU2DUR θα ζει για περίπου εννέα μήνες στο Ανατολικό Φόκλαντ και θα είναι QRV ως VP8TOG από 10 Ιανουαρίου έως 17 Οκτωβρίου 2027. Θα δουλεύει κυρίως SSB και λίγο FT8 σε 40, 20, 15 και 10m, ίσως και 80m. Μια καλή, μακροχρόνια ευκαιρία για όσους λείπει το VP8 σε κάποια μπάντα.",
-      "summary_en": "Argentine operator LU2DUR will spend about nine months on East Falkland and be QRV as VP8TOG from 10 January to 17 October 2027. Expect mostly SSB with some FT8 on 40, 20, 15 and 10m, perhaps 80m too. A good long-running chance for anyone still missing VP8 on a band.",
+      "summary": "ΑΚΥΡΩΘΗΚΕ (26/12): ο LU2DUR ενημέρωσε ότι το ταξίδι του στα Φόκλαντ τον Ιανουάριο δεν θα γίνει, οπότε το VP8TOG δεν αναμένεται στον αέρα. Είχε προγραμματιστεί λειτουργία σε SSB και FT8 στα 40–10m.",
+      "summary_en": "CANCELLED (26 Dec): LU2DUR reports that his January trip to the Falklands will not go ahead, so VP8TOG is not expected on the air. The plan had been SSB and FT8 on 40–10m.",
       "sources": [
+        {
+          "name": "DX-World – VP8TOG",
+          "url": "https://www.dx-world.net/vp8tog-falkland-islands/"
+        },
         {
           "name": "NG3K – Announced DX Operations",
           "url": "https://www.ng3k.com/misc/adxo.html"
@@ -3792,13 +3942,17 @@
       "end": "2027-12-31",
       "bands": [],
       "modes": [],
-      "qsl": "",
-      "summary": "Για τα 20 χρόνια του DX-World.net, ο Col MM0NDX θα χρησιμοποιεί όλο το 2027 το ειδικό σήμα GS5DXW. Ένα επετειακό σήμα για το site που διαβάζουν σχεδόν όλοι οι DXers.",
-      "summary_en": "To mark 20 years of DX-World.net, Col MM0NDX will use the special call GS5DXW throughout 2027. An anniversary call for the site nearly every DXer reads.",
+      "qsl": "LoTW",
+      "summary": "Για τα 20 χρόνια του DX-World.net, ο Col MM0NDX θα χρησιμοποιεί όλο το 2027 το ειδικό σήμα GS5DXW. Ένα επετειακό σήμα για το site που διαβάζουν σχεδόν όλοι οι DXers. Γύρω στο Πάσχα θα χρησιμοποιηθεί και το GB20DXW.",
+      "summary_en": "To mark 20 years of DX-World.net, Col MM0NDX will use the special call GS5DXW throughout 2027. An anniversary call for the site nearly every DXer reads. GB20DXW will also be used around Easter.",
       "sources": [
         {
           "name": "DX-World – GS5DXW",
           "url": "https://www.dx-world.net/gs5dxw-celebrating-20-years-of-dx-world-net/"
+        },
+        {
+          "name": "425 DX News #1860",
+          "url": "https://swarl.org/news/2026-12-26/425-dx-news-1860"
         }
       ],
       "added": "2026-11-24",
