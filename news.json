@@ -1,6 +1,138 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "items": [
+    {
+      "id": "2026-12-raag-qsl-boxnow",
+      "type": "news",
+      "call": "RAAG – QSL Bureau",
+      "entity": "Ελλάδα – Ένωση Ελλήνων Ραδιοερασιτεχνών",
+      "entity_en": "Greece – Radio Amateur Association of Greece (RAAG)",
+      "start": "",
+      "end": "",
+      "approx": true,
+      "bands": [],
+      "modes": [],
+      "qsl": "",
+      "summary": "Η ΕΕΡ ανακοίνωσε στις 27 Δεκεμβρίου ότι ολοκληρώθηκε η διανομή όλων των καρτών QSL του bureau μέσω ΕΛΤΑ, και ότι οι κάρτες μπορούν πλέον να αποστέλλονται και μέσω BOX NOW. Όσοι περιμένουν κάρτες από το bureau καλό είναι να δουν τις λεπτομέρειες στην ανακοίνωση του συλλόγου.",
+      "summary_en": "RAAG announced on 27 December that the distribution of all bureau QSL cards via the Hellenic Post (ELTA) has been completed, and that cards can now also be sent through the BOX NOW locker network. Anyone waiting for bureau cards should check the details in the association's announcement.",
+      "sources": [
+        {
+          "name": "ΕΕΡ – Αποστολή καρτών QSL και με BOX NOW",
+          "url": "https://raag.org/qsl-boxnow/"
+        }
+      ],
+      "added": "2026-12-28",
+      "slug": "raag-qsl-bureau-box-now-greece-2026"
+    },
+    {
+      "id": "2026-12-fcc-2390-mhz",
+      "type": "news",
+      "call": "13cm (2390–2395 MHz)",
+      "entity": "ΗΠΑ – FCC / ARRL",
+      "entity_en": "USA – FCC / ARRL",
+      "start": "2026-12-27",
+      "end": "2027-01-11",
+      "bands": [
+        "13cm"
+      ],
+      "modes": [],
+      "qsl": "",
+      "summary": "Η FCC προτείνει τη ζώνη 2360–2395 MHz για τηλεμετρία και έλεγχο διαστημικών αποστολών, κάτι που καλύπτει τα κάτω 5 MHz της ραδιοερασιτεχνικής μπάντας 2390–2400 MHz στις ΗΠΑ. Η ARRL συγκεντρώνει αναφορές χρήσης της μπάντας έως 3 Ιανουαρίου και η προθεσμία σχολίων στη FCC λήγει στις 11 Ιανουαρίου. Αφορά άμεσα τους Αμερικανούς, αλλά δείχνει την πίεση που δέχονται οι μικροκυματικές μπάντες διεθνώς.",
+      "summary_en": "The FCC is proposing 2360–2395 MHz for space telemetry, tracking and command, which overlaps the lower 5 MHz of the US amateur allocation at 2390–2400 MHz. ARRL is collecting band-use reports until 3 January, and the FCC comment deadline is 11 January. It directly affects US hams, but it also shows the pressure microwave amateur bands face worldwide.",
+      "sources": [
+        {
+          "name": "AMSAT News Service ANS-361",
+          "url": "https://www.amsat.org/ans-361-amsat-news-service-weekly-bulletins/"
+        },
+        {
+          "name": "ARRL – 2.4 GHz band",
+          "url": "https://www.arrl.org/2-4-ghz-band"
+        }
+      ],
+      "added": "2026-12-28",
+      "slug": "fcc-2390-mhz-amateur-band-usa-2026"
+    },
+    {
+      "id": "2027-01-on50lir",
+      "type": "special",
+      "call": "ON50LIR",
+      "entity": "Βέλγιο – Λιρ",
+      "entity_en": "Belgium – Lier",
+      "start": "2027-01-01",
+      "end": "2027-02-28",
+      "bands": [
+        "Multiband"
+      ],
+      "modes": [
+        "Multimode"
+      ],
+      "qsl": "Club Log, QRZ, eQSL",
+      "summary": "Το τμήμα Lier της βελγικής UBA κλείνει 50 χρόνια και το γιορτάζει με το ειδικό διακριτικό ON50LIR από 1 Ιανουαρίου έως 28 Φεβρουαρίου. Τα μέλη του συλλόγου θα βγαίνουν σε διάφορες μπάντες και modes, και οι επαφές θα επιβεβαιώνονται ηλεκτρονικά.",
+      "summary_en": "The Lier section of Belgium's UBA turns 50 and marks the occasion with the special call ON50LIR from 1 January to 28 February. Club members will be on several bands and modes, with contacts confirmed electronically.",
+      "sources": [
+        {
+          "name": "DXZone – ON50LIR",
+          "url": "https://www.dxzone.com/events/special-event/on50lir-belgium/"
+        },
+        {
+          "name": "ON50LIR",
+          "url": "https://on50lir.on7lr.org"
+        }
+      ],
+      "added": "2026-12-28",
+      "slug": "on50lir-belgium-lier-2027"
+    },
+    {
+      "id": "2027-01-9a270aa",
+      "type": "special",
+      "call": "9A270AA",
+      "entity": "Κροατία",
+      "entity_en": "Croatia",
+      "start": "2027-01-01",
+      "end": "2027-12-31",
+      "bands": [],
+      "modes": [],
+      "qsl": "via 9A2AA",
+      "summary": "Ο κροατικός σταθμός 9A2AA συμπληρώνει 70 χρόνια στον αέρα και θα εκπέμπει όλο το 2027 ως 9A270AA. Μπάντες και modes δεν έχουν ανακοινωθεί ακόμη· η Κροατία είναι κοντά, οπότε περιμένουμε καλά σήματα από την Ελλάδα στα 40 και 80m.",
+      "summary_en": "Croatian station 9A2AA celebrates 70 years on the air and will operate as 9A270AA throughout 2027. Bands and modes have not been announced yet; Croatia is close to Greece, so strong signals are expected on 40 and 80m.",
+      "sources": [
+        {
+          "name": "DXZone – 9A270AA",
+          "url": "https://www.dxzone.com/events/special-event/9a270aa-croatia/"
+        }
+      ],
+      "added": "2026-12-28",
+      "slug": "9a270aa-croatia-2027"
+    },
+    {
+      "id": "2027-01-ii8ftdm",
+      "type": "special",
+      "call": "II8FTDM",
+      "entity": "Ιταλία",
+      "entity_en": "Italy",
+      "start": "2027-01-01",
+      "end": "2027-04-01",
+      "bands": [],
+      "modes": [
+        "FT8",
+        "Digital"
+      ],
+      "qsl": "LoTW, eQSL, Club Log OQRS, direct to IK8YFU",
+      "summary": "Το ιταλικό ειδικό διακριτικό II8FTDM θα είναι ενεργό από 1 Ιανουαρίου έως 1 Απριλίου, με FT8 και άλλα ψηφιακά modes, στο πλαίσιο της 10ης επετείου της ομάδας FT8 Digital Mode Club (FT8DMC). Καλή ευκαιρία για όσους μαζεύουν τα διπλώματα του club.",
+      "summary_en": "The Italian special call II8FTDM will be active from 1 January to 1 April on FT8 and other digital modes, linked to the 10th anniversary of the FT8 Digital Mode Club (FT8DMC). A good chance for anyone chasing the club's awards.",
+      "sources": [
+        {
+          "name": "DXZone – II8FTDM",
+          "url": "https://www.dxzone.com/events/special-event/ii8ftdm-italy/"
+        },
+        {
+          "name": "FT8DMC – 10th anniversary",
+          "url": "https://ft8dmc.eu/10th-anniversary/"
+        }
+      ],
+      "added": "2026-12-28",
+      "slug": "ii8ftdm-italy-2027"
+    },
     {
       "id": "2027-01-wwa-2027",
       "type": "special",
