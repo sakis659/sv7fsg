@@ -76,6 +76,8 @@ h2{text-wrap:balance;hyphens:manual}
 .group h2{font-size:1.25rem;margin-top:28px;padding-bottom:10px;border-bottom:1px solid var(--edge)}
 #none{color:var(--muted);padding:26px 0}
 .note{font-size:.9rem;color:var(--muted)}
+.card .grid{margin:14px 0 16px}
+.card p+p{margin-top:10px}
 footer{margin:60px 0 30px;padding-top:24px;border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 footer .fl a{margin-right:16px}
 footer .s{font-family:var(--mono);color:var(--amber)}

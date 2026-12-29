@@ -17,4 +17,5 @@ gnss · sdr · drones · satellite · cellular · wireless · radio · policy
 - Παράφραση, όχι αντιγραφή. Το πολύ ένα σύντομο απόσπασμα (<15 λέξεις) ανά πηγή.
 - Μόνο δημόσια πληροφορία. Ποτέ οδηγίες εκμετάλλευσης, κώδικας επίθεσης ή οδηγίες κατασκευής jammer/spoofer.
 - Ουδέτερος τόνος. Δεν αποδίδεις ευθύνη σε κράτος αν η πηγή δεν το τεκμηριώνει.
-- Μετά: `python3 build.py`, branch `security/YYYY-MM-DD`, PR.
+- Μετά: `python3 build.py`, branch `security/YYYY-MM-DD`, PR. Στο commit μπαίνει και το `index.html`,
+  γιατί το `build.py` γράφει εκεί τον τίτλο και το link της νεότερης έκδοσης.
