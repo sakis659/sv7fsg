@@ -4,10 +4,11 @@
   - μία σελίδα για κάθε είδηση:  dx/<slug>/index.html
   - dx/index.html (αρχείο με όλες τις ειδήσεις)
   - feed.xml (RSS), sitemap.xml, robots.txt
+  - το στατικό κείμενο της αρχικής, μέσα στο index.html (νεότερες ειδήσεις, σταθμός, Security)
 Οι σελίδες είναι στα αγγλικά και το assets/site.js τις γυρίζει στα ελληνικά (από τα data-el).
 Τρέξε:  python3 build.py
 """
-import json, os, re, shutil, html, unicodedata, datetime as dt
+import json, math, os, re, shutil, html, unicodedata, datetime as dt
 from email.utils import format_datetime
 
 SITE = "https://sv7fsg-radio.pages.dev"     # ✏️ άλλαξέ το αν πάρεις δικό σου domain
@@ -151,6 +152,8 @@ h2{text-wrap:balance;hyphens:manual}
 .group h2{font-size:1.25rem;margin-top:28px;padding-bottom:10px;border-bottom:1px solid var(--edge)}
 #none{color:var(--muted);padding:26px 0}
 .note{font-size:.9rem;color:var(--muted)}
+.card .grid{margin:14px 0 16px}
+.card p+p{margin-top:10px}
 footer{margin:60px 0 30px;padding-top:24px;border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 footer .fl a{margin-right:16px}
 footer .s{font-family:var(--mono);color:var(--amber)}
@@ -202,6 +205,121 @@ def row(n, attrs=""):
             + tr(dates_text(n), dates_text(n, el=True), attrs=' class="d"') + "</a></li>")
 
 
+# ---------- Κουτί «From SV7FSG»: απόσταση, κατεύθυνση και ώρες από τον σταθμό ----------
+HOME = (41.146, 24.875)      # το κέντρο του locator KN21KD (πλάτος, μήκος)
+EARTH_KM = 6371.0            # μέση ακτίνα της Γης
+NEAR_KM = 2500               # ως εδώ (περίπου η Ευρώπη) ισχύουν άλλες μπάντες απ' ό,τι στο DX
+
+
+def path_to(lat, lon):
+    """Απόσταση (km) και αζιμούθιο (μοίρες από τον βορρά) του μέγιστου κύκλου από τον σταθμό."""
+    la1, lo1, la2, lo2 = map(math.radians, (*HOME, lat, lon))
+    dlo = lo2 - lo1
+    a = math.sin((la2 - la1) / 2) ** 2 + math.cos(la1) * math.cos(la2) * math.sin(dlo / 2) ** 2   # haversine
+    km = 2 * EARTH_KM * math.asin(math.sqrt(a))
+    az = math.degrees(math.atan2(math.sin(dlo) * math.cos(la2),
+                                 math.cos(la1) * math.sin(la2) - math.sin(la1) * math.cos(la2) * math.cos(dlo)))
+    return km, az % 360
+
+
+def sun_up(lat, lon, day, minute):
+    """True αν ο ήλιος είναι πάνω από τον ορίζοντα στο σημείο, minute λεπτά μετά τις 00:00 UTC.
+    Απλός τύπος (απόκλιση του ήλιου + εξίσωση του χρόνου), με ακρίβεια λίγων λεπτών."""
+    g = 2 * math.pi * (day.timetuple().tm_yday - 1 + minute / 1440) / 365
+    decl = (0.006918 - 0.399912 * math.cos(g) + 0.070257 * math.sin(g)
+            - 0.006758 * math.cos(2 * g) + 0.000907 * math.sin(2 * g))
+    eqt = 229.18 * (0.000075 + 0.001868 * math.cos(g) - 0.032077 * math.sin(g)
+                    - 0.014615 * math.cos(2 * g) - 0.040849 * math.sin(2 * g))
+    hour_angle = math.radians((minute + eqt + 4 * lon) / 4 - 180)
+    la = math.radians(lat)
+    height = math.sin(la) * math.sin(decl) + math.cos(la) * math.cos(decl) * math.cos(hour_angle)
+    return height > math.sin(math.radians(-0.83))      # -0.83°: ανατολή/δύση με τη διάθλαση
+
+
+def windows(flags, step):
+    """Από μια λίστα True/False για όλο το 24ωρο, τα διαστήματα True ως κείμενο: ["15:00–18:45"].
+    Το 24ωρο είναι κύκλος, άρα ένα διάστημα μπορεί να περνά τα μεσάνυχτα. Κάτω από 30΄ δεν μετρά."""
+    n, out = len(flags), []
+    hm = lambda i: f"{i % n * step // 60:02d}:{i % n * step % 60:02d}"
+    for i in range(n):
+        if flags[i] and not flags[i - 1]:              # εδώ ξεκινά ένα διάστημα
+            k = 0
+            while k < n and flags[(i + k) % n]:
+                k += 1
+            if k * step >= 30:
+                out.append(f"{hm(i)}–{hm(i + k)}")
+    return out
+
+
+def path_day(n):
+    """Η μέρα για τις ώρες του ήλιου: το μέσο της δραστηριότητας (ή η μέρα που μπήκε η είδηση)."""
+    s, en = pdate(n.get("start")), pdate(n.get("end"))
+    if s and en:
+        return s + (en - s) / 2
+    return s or en or pdate(n.get("added")) or dt.date.today()
+
+
+def band_hints(km, lat, lon, day):
+    """Δύο προτάσεις (αγγλικά, ελληνικά) για μπάντες και ώρες. Γενικός κανόνας, ΟΧΙ πρόβλεψη:
+    οι ψηλές μπάντες θέλουν φως και στις δύο άκρες, οι χαμηλές θέλουν νύχτα και στις δύο."""
+    step = 15
+    ups = [(sun_up(*HOME, day, m), sun_up(lat, lon, day, m)) for m in range(0, 1440, step)]
+    light = windows([a and b for a, b in ups], step)
+    dark = windows([not a and not b for a, b in ups], step)
+    en_d, el_d = f"{day.day} {MONTHS[day.month-1]}", f"{day.day} {MONTHS_EL[day.month-1]}"
+    en_t, el_t = " and ".join, " και ".join
+    if km < 500:
+        hi, lo = "80 and 40 m", "160 and 80 m"
+    elif km < 1200:
+        hi, lo = "40 and 30 m", "160, 80 and 40 m"
+    elif km < NEAR_KM:
+        hi, lo = "20, 17 and 15 m", "80 and 40 m"
+    else:
+        hi, lo = "17, 15, 12 and 10 m", "160, 80 and 40 m"
+    el = lambda b: b.replace(" and ", " και ")
+    if light:
+        a = (f"Around {en_d} it is daylight at both ends at about {en_t(light)} UTC, typically the better time for {hi}.",
+             f"Γύρω στις {el_d} έχει φως και στις δύο άκρες περίπου {el_t(light)} UTC, συνήθως η καλύτερη ώρα για {el(hi)}.")
+    else:
+        a = (f"Around {en_d} the two ends share almost no daylight, so 20 and 17 m near sunrise or sunset at either end are typically the better try.",
+             f"Γύρω στις {el_d} οι δύο άκρες σχεδόν δεν έχουν κοινό φως, οπότε συνήθως αξίζουν περισσότερο τα 20 και 17 m κοντά σε ανατολή ή δύση σε μία από τις δύο άκρες.")
+    if dark:
+        b = (f"It is dark at both ends at about {en_t(dark)} UTC, typically the time for {lo}.",
+             f"Έχει νύχτα και στις δύο άκρες περίπου {el_t(dark)} UTC, συνήθως η ώρα για {el(lo)}.")
+    else:
+        b = ("The two ends are hardly ever dark at the same time then, so 160 and 80 m are typically very difficult.",
+             "Οι δύο άκρες σχεδόν ποτέ δεν έχουν νύχτα μαζί τότε, οπότε τα 160 και 80 m είναι συνήθως πολύ δύσκολα.")
+    if km >= NEAR_KM:
+        b = (b[0] + " 30 and 20 m typically do best around sunrise and sunset at either end.",
+             b[1] + " Τα 30 και 20 m πάνε συνήθως καλύτερα γύρω από την ανατολή και τη δύση σε κάθε άκρη.")
+    return a, b
+
+
+def station_box(n):
+    """Το κουτί με όσα ξέρει μόνο ο σταθμός. Χωρίς lat/lon στην είδηση δεν εμφανίζεται."""
+    lat, lon = n.get("lat"), n.get("lon")
+    if lat is None or lon is None:                     # όχι «if not lat»: το 0 είναι ο ισημερινός
+        return ""
+    km, az = path_to(lat, lon)
+    km = round(km, -1) if km >= 1000 else round(km)
+    long_km = round(2 * math.pi * EARTH_KM - km, -1)
+    num = lambda v: f"{v:,.0f}"
+    deg = lambda v: f"{round(v) % 360}°"
+    cells = [("Distance", "Απόσταση", f"{num(km)} km", f"{num(km).replace(',', '.')} km"),
+             ("Short path", "Short path", deg(az), deg(az)),
+             ("Long path", "Long path", f"{deg(az + 180)}, {num(long_km)} km", f"{deg(az + 180)}, {num(long_km).replace(',', '.')} km")]
+    out = [f'<section class="card">{tr(f"From {CALL} (KN21KD)", f"Από τον {CALL} (KN21KD)", "h2")}<div class="grid">',
+           *(f"<div>{tr(k, kel, 'small')}{tr(v, vel, 'b')}</div>" for k, kel, v, vel in cells), "</div>"]
+    out += [tr(en, el, "p") for en, el in band_hints(km, lat, lon, path_day(n))]
+    if n.get("sv7fsg_note"):                           # η εμπειρία του σταθμού, αν τη γράψει ο Θανάσης
+        out.append(tr(n["sv7fsg_note"], n.get("sv7fsg_note_el"), "p"))
+    pos = f"{abs(lat):.1f}°{'N' if lat >= 0 else 'S'} {abs(lon):.1f}°{'E' if lon >= 0 else 'W'}"
+    out.append(tr(f"Great-circle figures from Xanthi, Greece to about {pos}. Bands and hours are a general rule from distance and daylight, not a propagation forecast.",
+                  f"Υπολογισμός μέγιστου κύκλου από την Ξάνθη ως περίπου {pos}. Μπάντες και ώρες είναι γενικός κανόνας από την απόσταση και το φως της μέρας, όχι πρόβλεψη διάδοσης.",
+                  "p", ' class="note"') + "</section>")
+    return "".join(out)
+
+
 def page(n, others):
     url = f"{SITE}/dx/{n['slug']}/"
     title = title_of(n)
@@ -230,6 +348,7 @@ def page(n, others):
     out.append(f'<section class="card">{tr("Summary", "Περίληψη", "h2")}{tr(summary, n.get("summary"), "p")}</section>')
     if n.get("summary") and n.get("summary_en"):
         out.append(f'<section class="card en-only" lang="el"><h2>Στα ελληνικά</h2><p>{e(n["summary"])}</p></section>')
+    out.append(station_box(n))
     srcs = "".join(f'<li><a href="{e(s.get("url"))}" target="_blank" rel="noopener">{e(s.get("name"))}</a></li>'
                    for s in n.get("sources") or [])
     out.append(f'<section class="card">{tr("Sources", "Πηγές", "h2")}<ul class="src">{srcs}</ul>'
@@ -356,6 +475,127 @@ def sec_index(digests):
             + body + FOOT)
 
 
+# ---------- Στατική αρχική ----------
+# Το index.html γράφεται με το χέρι. Εδώ γεμίζουμε μόνο τα κείμενα που αλλιώς θα έβαζε η
+# JavaScript, στα αγγλικά, ώστε η σελίδα να διαβάζεται ολόκληρη και χωρίς αυτήν (π.χ. από τη Google).
+# Τα στοιχεία του σταθμού διαβάζονται από το CONFIG και το I18N του ίδιου του index.html:
+# αλλάζεις κάτι μόνο εκεί και το build.py το περνά και στο στατικό κείμενο.
+HOME_NEWS = 6
+
+
+def first_sentence(t):
+    """Η πρώτη πρόταση. Δεν κόβει μετά από συντομογραφίες όπως «St. Kitts» ή «J.C. Bose»."""
+    for m in re.finditer(r"[.!?][\"')]*\s+(?=[A-Z0-9\"'(])", t or ""):
+        last = t[:m.start()].split()[-1:] or [""]
+        if t[m.start()] == "." and re.search(r"(^|\W)(St|Mt|No|Nr|Dr|Mr|Mrs|Ms|vs|approx|ca|Is|[A-Z])$", last[0]):
+            continue
+        return t[:m.end()].strip()
+    return (t or "").strip()
+
+
+def js_value(src, key):
+    """Η αγγλική τιμή ενός πεδίου του CONFIG/I18N: key: "κείμενο" ή key: { el: ..., en: ... }."""
+    text = r'"((?:[^"\\]|\\.)*)"|`([^`]*)`'
+    m = re.search(rf"(?<![\w.]){key}\s*:\s*(?:{text})", src)
+    if not m:
+        m = re.search(rf"(?<![\w.]){key}\s*:\s*\{{\s*el\s*:\s*(?:\"(?:[^\"\\]|\\.)*\"|`[^`]*`)\s*,\s*en\s*:\s*(?:{text})", src)
+    if not m:
+        raise SystemExit(f"index.html: δεν βρέθηκε το «{key}» (CONFIG ή I18N)")
+    return m[1] if m[1] is not None else m[2]
+
+
+def js_list(src, start):
+    """Μια λίστα JavaScript που είναι και έγκυρο JSON, π.χ. modes: ["SSB","FM"]."""
+    m = re.search(start + r"\s*(\[.*?\])\s*[,;]\s*(?://.*)?$", src, re.M)
+    if not m:
+        raise SystemExit(f"index.html: δεν βρέθηκε η λίστα «{start}»")
+    return json.loads(m[1])
+
+
+def home_card(n):
+    """Μία κάρτα είδησης, με τις ίδιες κλάσεις που βάζει η JavaScript, και μία πρόταση."""
+    link, ent, dates = f"/dx/{n['slug']}/", n.get("entity_en") or n.get("entity"), dates_text(n)
+    return (f'<article class="ncard"><div class="ntop"><span class="ntype">{e(TYPES.get(n.get("type"), n.get("type")))}</span></div>'
+            f'<div><h3 class="ncall"><a href="{link}">{e(n.get("call") or n.get("title"))}</a></h3>'
+            + (f'<div class="nent">{e(ent)}</div>' if ent else "") + "</div>"
+            + (f'<div class="ndates">{e(dates)}</div>' if dates else "")
+            + f'<p class="nsum">{e(first_sentence(n.get("summary_en") or n.get("summary")))}</p>'
+            f'<div class="nsrc"><a href="{link}">Details</a></div></article>')
+
+
+def build_home(items):
+    p = os.path.join(ROOT, "index.html")
+    src = open(p, encoding="utf-8").read()
+    cfg = src[src.index("const CONFIG = {"):src.index("const I18N = {")]
+    i18n = src[src.index("\n  en: {", src.index("const I18N = {")):]      # μόνο το αγγλικό κομμάτι
+    c, t = (lambda k: js_value(cfg, k)), (lambda k: js_value(i18n, k))
+    body = src.index("<body>")
+    script = src.index("<script>", body)
+    out = src[body:script]                      # αλλάζουμε μόνο το HTML, ποτέ το <head> ή τον κώδικα
+
+    def block(name, content):
+        """Βάζει το content ανάμεσα στα σημάδια <!-- static:name --> και <!-- /static:name -->."""
+        nonlocal out
+        out, k = re.subn(rf"(<!-- static:{name} -->).*?(<!-- /static:{name} -->)",
+                         lambda m: m[1] + content + m[2], out, flags=re.S)
+        if k != 1:
+            raise SystemExit(f"index.html: λείπουν τα σημάδια static:{name}")
+
+    def text(el_id, content):
+        """Γράφει κείμενο στο στοιχείο με αυτό το id (που δεν έχει άλλα στοιχεία μέσα του)."""
+        nonlocal out
+        out, k = re.subn(rf'(<(\w+)\b[^>]*\bid="{el_id}"[^>]*>)[^<]*(</\2>)', lambda m: m[1] + e(content) + m[3], out)
+        if k != 1:
+            raise SystemExit(f"index.html: δεν βρέθηκε το id «{el_id}»")
+
+    # Κάθε data-i18n παίρνει το αγγλικό του κείμενο και κάθε data-cfg την τιμή του CONFIG.
+    # Το data-i18n-label είναι ετικέτα (aria-label) και όχι κείμενο, γι' αυτό δεν το πιάνουμε εδώ.
+    out = re.sub(r'(<(\w+)\b[^>]*\bdata-i18n="(\w+)"[^>]*>)[^<]*(</\2>)', lambda m: m[1] + e(t(m[3])) + m[4], out)
+    out = re.sub(r'(<(\w+)\b[^>]*\bdata-cfg="(\w+)"[^>]*>)[^<]*(</\2>)', lambda m: m[1] + e(c(m[3])) + m[4], out)
+
+    # Ο σταθμός
+    text("intro", c("intro"))
+    for k in ("rigNote", "rig2Note", "antennaNote", "powerNote"):
+        text(k, c(k))
+    text("yr", str(dt.date.today().year))
+    block("call", "".join(f"<button>{e(ch)}</button>" for ch in c("call")))
+    block("about", c("about"))                  # είναι ήδη HTML (<p>, <b>)
+    block("facts", "".join(f"<div><dt>{e(t(k))}</dt><dd>{e(c(v))}</dd></div>" for k, v in
+                           (("f_call", "call"), ("f_op", "name"), ("f_qth", "qth"), ("f_loc", "locator"),
+                            ("f_zone", "zones"), ("f_lic", "licensed"))))
+    active = js_list(cfg, "activeBands:")
+    block("bands", "".join(f'<div class="band {"on" if m in active else "off"}"><div class="m">{e(m)}</div><div class="f">{e(f)} MHz</div></div>'
+                           for m, f in js_list(src, "const LIMITS =")))
+    block("modes", " ".join(f'<span class="mode-chip">{e(m)}</span>' for m in js_list(cfg, "modes:")))
+    names = {"lotw": "LoTW", "eqsl": "eQSL", "bureau": "Bureau", "direct": "Direct", "clublog": "Club Log"}
+    ways = dict(re.findall(r"(\w+)\s*:\s*(true|false|null)", re.search(r"\n\s*qsl:\s*\{(.*?)\}", cfg)[1]))
+    shown = [k for k in names if ways.get(k) in ("true", "false")]
+    block("qsl", "".join(f'<li class="{"yes" if ways[k] == "true" else "no"}"><b>{names[k]}</b><small>{e(t("q_" + k))}</small></li>' for k in shown)
+          or f'<li><b>{e(t("q_ask"))}</b><small>{e(c("email"))}</small></li>')
+    block("contact", f'<a class="btn btn-primary" href="mailto:{e(c("email"))}">{e(c("email"))}</a>'
+          + "".join(f'<a class="btn btn-ghost" href="{e(c(k))}" target="_blank" rel="noopener">{name}</a>'
+                    for k, name in (("qrz", "QRZ.com"), ("youtube", "YouTube"), ("instagram", "Instagram")) if c(k)))
+
+    # Οι νεότερες ειδήσεις, με τη σειρά που τις βάζει και η JavaScript: πρώτα όσες ισχύουν, μετά κατά "added"
+    news = sorted(items, key=lambda n: n.get("added") or "", reverse=True)
+    news.sort(key=lambda n: state(n) == "done" and bool(n.get("start") or n.get("end")))
+    block("news", "\n".join(home_card(n) for n in news[:HOME_NEWS]))
+
+    # Η νεότερη έκδοση Spectrum & Wireless Security
+    sp = os.path.join(ROOT, "security.json")
+    ds = json.load(open(sp, encoding="utf-8")).get("digests", []) if os.path.exists(sp) else []
+    if ds:
+        d = max(ds, key=lambda x: x.get("date") or "")
+        text("secDate", fdate(pdate(d.get("date"))))
+        text("secTitle", d.get("title_en"))
+        text("secIntro", d.get("intro_en"))
+        block("security", "".join(f"<li>{e(i.get('title_en'))}</li>" for i in (d.get("items") or [])[:5]))
+        out = re.sub(r'(<a id="secLink"[^>]*\bhref=")[^"]*', lambda m: m[1] + f"/security/{d['id']}/", out)
+
+    with open(p, "w", encoding="utf-8", newline="\n") as f:
+        f.write(src[:body] + out + src[script:])
+
+
 def build_security():
     p = os.path.join(ROOT, "security.json")
     if not os.path.exists(p):
@@ -414,7 +654,8 @@ def main():
     sm.append("</urlset>\n")
     open(os.path.join(ROOT, "sitemap.xml"), "w").write("\n".join(sm))
     open(os.path.join(ROOT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
-    print(f"OK: {len(items)} σελίδες, feed.xml, sitemap.xml")
+    build_home(items)
+    print(f"OK: {len(items)} σελίδες, feed.xml, sitemap.xml, index.html")
 
 
 if __name__ == "__main__":

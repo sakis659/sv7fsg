@@ -5,6 +5,8 @@
 - `index.html`: η σελίδα. Τα προσωπικά στοιχεία αλλάζουν στο `CONFIG`, στο τέλος του αρχείου.
 - `news.json`: οι ειδήσεις της ενότητας «DX Νέα».
 - `build.py`: φτιάχνει από το `news.json` τις σελίδες `dx/`, το `feed.xml` (RSS) και το `sitemap.xml`.
+  Γράφει και το στατικό κείμενο της αρχικής στο `index.html` (ειδήσεις, σταθμός, Security), στα αγγλικά, από το `CONFIG`.
+  Μετά από αλλαγή στο `CONFIG` τρέξε `python3 build.py`.
 - `social.py`: φτιάχνει κάρτες και το εβδομαδιαίο YouTube Short από το `news.json` (στο `social/out/`, εκτός git).
 - `social_history.json`: ποια callsigns είχε κάθε Short, ώστε το επόμενο να ξεκινά με νέους σταθμούς (το γράφει το `social.py`).
 - `assets/site.js`: μενού, γλώσσα και αναζήτηση για τις σελίδες `dx/` και `security/` (γράφεται με το χέρι).

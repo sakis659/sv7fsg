@@ -246,6 +246,8 @@
 
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.wave{animation:none;opacity:.35}.wave.w2{transform:scale(.66)}.wave.w3{transform:scale(.33)}}
 </style>
+<!-- Χωρίς JavaScript κρύβονται όσα δεν δουλεύουν (δέκτης, Morse, κουμπιά). Τα κείμενα μένουν όλα. -->
+<noscript><style>.rx,.rx-note,#morse,#playCall,.lang,.menubtn{display:none!important}</style></noscript>
 </head>
 <body>
 
@@ -276,11 +278,11 @@
     <div class="hero-grid">
       <div class="callbox">
         <h1 class="sr">SV7FSG</h1>
-        <div class="call" id="call" role="group" data-i18n-label="call_label"></div>
+        <div class="call" id="call" role="group" data-i18n-label="call_label"><!-- static:call --><button>S</button><button>V</button><button>7</button><button>F</button><button>S</button><button>G</button><!-- /static:call --></div>
       </div>
       <div class="hero-text">
         <p class="phon">Sierra Victor Seven Foxtrot Sierra Golf</p>
-        <p class="lead" id="intro"></p>
+        <p class="lead" id="intro">Welcome to my station&#x27;s page from Xanthi, Greece! Here you&#x27;ll find info about my equipment, the bands where I&#x27;m QRV and the latest DX news.</p>
       </div>
       <div class="btns hero-btns">
         <button class="btn btn-primary" id="playCall">
@@ -335,7 +337,7 @@
       <div class="wf-scale" id="wfscale" aria-hidden="true"></div>
       <div class="bandrow" id="bandrow" role="group" data-i18n-label="bands_label"></div>
     </div>
-    <p class="rx-note" data-i18n="rx_note"></p>
+    <p class="rx-note" data-i18n="rx_note">Pick a band to tune the receiver. The waterfall is a simulation.</p>
   </div>
 </header>
 
@@ -343,26 +345,31 @@
   <section id="news">
     <div class="wrap">
       <h2 data-i18n="news_h">DX News</h2>
-      <p class="sec-sub" data-i18n="news_sub"></p>
+      <p class="sec-sub" data-i18n="news_sub">DXpeditions, special calls, contests and everything worth putting in the log.</p>
       <div class="filters" id="nfilters"></div>
-      <div class="news" id="newsGrid"><button class="nmore" id="nmore" aria-expanded="false" hidden></button></div>
-      <p class="newsfoot"><a href="/dx/" id="allNews" data-i18n="allnews">DX news archive</a><a href="/feed.xml">RSS</a></p>
+      <div class="news" id="newsGrid"><!-- static:news --><article class="ncard"><div class="ntop"><span class="ntype">DX activity</span></div><div><h3 class="ncall"><a href="/dx/v73jd-marshall-islands-majuro-ratak-islands-2027/">V73JD</a></h3><div class="nent">Marshall Islands – Majuro &amp; Ratak Islands (IOTA OC-029)</div></div><div class="ndates">approx. 1 Jan 2027 – 31 Jan 2027</div><p class="nsum">Australian operator Dareen, VK4MAP, will be on the air as V73JD (or V73JD/P), first from Delap on Majuro Atoll and then from one or two islands of the Ratak group (IOTA OC-029) for a few weeks in January.</p><div class="nsrc"><a href="/dx/v73jd-marshall-islands-majuro-ratak-islands-2027/">Details</a></div></article>
+<article class="ncard"><div class="ntop"><span class="ntype">DX activity</span></div><div><h3 class="ncall"><a href="/dx/9t0zm-democratic-republic-of-the-congo-kinshasa-2026/">9T0ZM</a></h3><div class="nent">Democratic Republic of the Congo – Kinshasa</div></div><p class="nsum">Peter, DL6LZM, a member of the earlier 9T0MD team, will spend time in the Democratic Republic of the Congo during 2027 and operate as 9T0ZM.</p><div class="nsrc"><a href="/dx/9t0zm-democratic-republic-of-the-congo-kinshasa-2026/">Details</a></div></article>
+<article class="ncard"><div class="ntop"><span class="ntype">DX activity</span></div><div><h3 class="ncall"><a href="/dx/v47ya-v47rcx-st-kitts-nevis-st-kitts-island-2027/">V47YA / V47RCX</a></h3><div class="nent">St Kitts &amp; Nevis – St. Kitts Island</div></div><div class="ndates">3 Feb 2027 – 3 Mar 2027</div><p class="nsum">K0YA (V47YA) and W5RCX (V47RCX) will be active from St. Kitts for about a month, from 3 February to 3 March, on 160–6 m.</p><div class="nsrc"><a href="/dx/v47ya-v47rcx-st-kitts-nevis-st-kitts-island-2027/">Details</a></div></article>
+<article class="ncard"><div class="ntop"><span class="ntype">DX activity</span></div><div><h3 class="ncall"><a href="/dx/h44ms-solomon-islands-2027/">H44MS</a></h3><div class="nent">Solomon Islands</div></div><div class="ndates">5 Feb 2027 – 7 May 2027</div><p class="nsum">DL2GAC returns to the Solomon Islands and will operate as H44MS from 5 February to 7 May on 80–10 m, mostly FT8 with some SSB.</p><div class="nsrc"><a href="/dx/h44ms-solomon-islands-2027/">Details</a></div></article>
+<article class="ncard"><div class="ntop"><span class="ntype">Special event station</span></div><div><h3 class="ncall"><a href="/dx/dl1250pb-germany-paderborn-2027/">DL1250PB</a></h3><div class="nent">Germany – Paderborn</div></div><div class="ndates">1 Jan 2027 – 31 Dec 2027</div><p class="nsum">The city of Paderborn celebrates 1250 years of history, and the local DARC section (Paderborn-Elsen) will keep the special callsign DL1250PB on the air throughout 2027.</p><div class="nsrc"><a href="/dx/dl1250pb-germany-paderborn-2027/">Details</a></div></article>
+<article class="ncard"><div class="ntop"><span class="ntype">News</span></div><div><h3 class="ncall"><a href="/dx/raag-qsl-bureau-box-now-greece-2026/">RAAG – QSL Bureau</a></h3><div class="nent">Greece – Radio Amateur Association of Greece (RAAG)</div></div><p class="nsum">RAAG announced on 27 December that the distribution of all bureau QSL cards via the Hellenic Post (ELTA) has been completed, and that cards can now also be sent through the BOX NOW locker network.</p><div class="nsrc"><a href="/dx/raag-qsl-bureau-box-now-greece-2026/">Details</a></div></article><!-- /static:news --><button class="nmore" id="nmore" aria-expanded="false" hidden></button></div>
+      <p class="newsfoot"><a href="/dx/" id="allNews" data-i18n="allnews">Archive and search</a><a href="/feed.xml">RSS</a></p>
     </div>
   </section>
 
-  <section id="security" hidden>
+  <section id="security">
     <div class="wrap">
       <h2>Spectrum &amp; Wireless Security</h2>
-      <p class="sec-sub" data-i18n="sec_sub"></p>
+      <p class="sec-sub" data-i18n="sec_sub">Weekly briefing: GNSS jamming and spoofing, SDR, drones, satellites, cellular and wireless security.</p>
       <div class="cols">
         <div class="sec-box card">
-          <time id="secDate"></time>
-          <h3 id="secTitle"></h3>
-          <p id="secIntro"></p>
-          <div class="btns"><a id="secLink" class="btn btn-primary" href="/security/" data-i18n="sec_read">Read this week's briefing</a>
+          <time id="secDate">25 Dec 2026</time>
+          <h3 id="secTitle">EASA puts GNSS interference among its top safety topics, Finland shoots down an object from the east, a diamond sensor for GPS-free navigation, an Iridium backup for business jets</h3>
+          <p id="secIntro">Europe&#x27;s aviation safety agency has named GNSS interference and unauthorised drones in its first list of ten top safety topics. Finland fired on an aerial object inside its own territory for the first time since the Second World War. Two projects show how aviation is preparing for a sky where GPS cannot always be trusted.</p>
+          <div class="btns"><a id="secLink" class="btn btn-primary" href="/security/2026-12-25/" data-i18n="sec_read">Read this week&#x27;s briefing</a>
           <a class="btn btn-ghost" href="/security/" data-i18n="sec_all">All briefings</a></div>
         </div>
-        <ul class="topics card" id="secList"></ul>
+        <ul class="topics card" id="secList"><!-- static:security --><li>EASA&#x27;s 2027 safety plan lists GNSS interference and unauthorised drones among ten top topics</li><li>Finland shoots down an aerial object that crossed its eastern border</li><li>MIT&#x27;s diamond quantum sensor brings vector magnetic navigation closer to aircraft</li><li>Skyband M100 uses Iridium signals to warn business jets of GPS jamming and spoofing</li><!-- /static:security --></ul>
       </div>
     </div>
   </section>
@@ -371,31 +378,33 @@
     <div class="wrap">
       <h2 data-i18n="about_h">The station</h2>
       <div class="cols">
-        <div class="about card" id="aboutText"></div>
-        <dl class="facts card" id="facts"></dl>
+        <div class="about card" id="aboutText"><!-- static:about --><p>Hi! I'm <b>Athanasios Akasidis</b>, operating as <b class="hl">SV7FSG</b> from Xanthi in Thrace, northern Greece (locator KN21KD).</p>
+         <p>I've been a licensed radio amateur since 2003. I mostly work SSB and digital modes (PSK31, RTTY) on all HF bands, using a Kenwood TS-480SAT and an Inverted V antenna.</p>
+         <p>If you hear me on the air, give me a call! 73</p><!-- /static:about --></div>
+        <dl class="facts card" id="facts"><!-- static:facts --><div><dt>Callsign</dt><dd>SV7FSG</dd></div><div><dt>Operator</dt><dd>Athanasios Akasidis</dd></div><div><dt>QTH</dt><dd>Xanthi, Greece</dd></div><div><dt>Locator</dt><dd>KN21KD</dd></div><div><dt>CQ / ITU zone</dt><dd>20 / 28</dd></div><div><dt>Licensed since</dt><dd>2003</dd></div><!-- /static:facts --></dl>
       </div>
     </div>
   </section>
 
   <section id="gear">
     <div class="wrap">
-      <h2 data-i18n="gear_h">Εξοπλισμός</h2><p class="sec-sub" data-i18n="gear_sub">Τι χρησιμοποιώ στο shack.</p>
+      <h2 data-i18n="gear_h">Equipment</h2><p class="sec-sub" data-i18n="gear_sub">What I use in the shack.</p>
       <div class="gear">
         <div class="card eq">
           <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#38e8c6" stroke-width="1.8"><rect x="2" y="7" width="20" height="12" rx="2"/><circle cx="16" cy="13" r="3"/><path d="M5 11h6M5 15h6M7 7l4-4"/></svg></div>
-          <div class="lbl" data-i18n="rig">Πομποδέκτης</div><h3 data-cfg="rig"></h3><p id="rigNote"></p>
+          <div class="lbl" data-i18n="rig">Transceiver</div><h3 data-cfg="rig">Kenwood TS-480SAT</h3><p id="rigNote">HF + 6m transceiver with built-in auto tuner.</p>
         </div>
         <div class="card eq">
           <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#38e8c6" stroke-width="1.8" stroke-linecap="round"><rect x="2" y="8" width="20" height="9" rx="2"/><path d="M8 11h8v3H8zM5 12.5h.01M19 12.5h.01M6 17v2M18 17v2"/></svg></div>
-          <div class="lbl" data-i18n="rig">Πομποδέκτης</div><h3 data-cfg="rig2"></h3><p id="rig2Note"></p>
+          <div class="lbl" data-i18n="rig">Transceiver</div><h3 data-cfg="rig2">Yaesu FT-8800</h3><p id="rig2Note">FM transceiver for 2m and 70cm.</p>
         </div>
         <div class="card eq">
           <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#38e8c6" stroke-width="1.8" stroke-linecap="round"><path d="M12 8v14M4 6h16M6 3v6M10 3.5v5M14 3.5v5M18 3v6"/></svg></div>
-          <div class="lbl" data-i18n="ant">Κεραίες</div><h3 data-cfg="antenna"></h3><p id="antennaNote"></p>
+          <div class="lbl" data-i18n="ant">Antenna</div><h3 data-cfg="antenna">Inverted V</h3><p id="antennaNote">Wire antenna for the HF bands.</p>
         </div>
         <div class="card eq">
           <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#38e8c6" stroke-width="1.8" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></div>
-          <div class="lbl" data-i18n="pwr">Ισχύς</div><h3 data-cfg="power"></h3><p id="powerNote"></p>
+          <div class="lbl" data-i18n="pwr">Power</div><h3 data-cfg="power">100 W</h3><p id="powerNote">From the shack in Xanthi.</p>
         </div>
       </div>
     </div>
@@ -403,17 +412,17 @@
 
   <section id="bands">
     <div class="wrap">
-      <h2 data-i18n="bands_h">Μπάντες & modes</h2><p class="sec-sub" data-i18n="bands_sub">Οι μπάντες όπου θα με βρεις (QRV), με τα όρια της IARU Region 1.</p>
-      <div class="bands" id="bandGrid"></div>
-      <p class="legend" data-i18n="legend">Με πράσινο: μπάντες όπου είμαι συνήθως QRV.</p>
-      <div class="modes" id="modes"></div>
+      <h2 data-i18n="bands_h">Bands &amp; modes</h2><p class="sec-sub" data-i18n="bands_sub">Bands where you&#x27;ll find me (QRV), with IARU Region 1 limits.</p>
+      <div class="bands" id="bandGrid"><!-- static:bands --><div class="band on"><div class="m">160m</div><div class="f">1.810–2.000 MHz</div></div><div class="band on"><div class="m">80m</div><div class="f">3.500–3.800 MHz</div></div><div class="band on"><div class="m">60m</div><div class="f">5.351–5.366 MHz</div></div><div class="band on"><div class="m">40m</div><div class="f">7.000–7.200 MHz</div></div><div class="band on"><div class="m">30m</div><div class="f">10.100–10.150 MHz</div></div><div class="band on"><div class="m">20m</div><div class="f">14.000–14.350 MHz</div></div><div class="band on"><div class="m">17m</div><div class="f">18.068–18.168 MHz</div></div><div class="band on"><div class="m">15m</div><div class="f">21.000–21.450 MHz</div></div><div class="band on"><div class="m">12m</div><div class="f">24.890–24.990 MHz</div></div><div class="band on"><div class="m">10m</div><div class="f">28.000–29.700 MHz</div></div><div class="band on"><div class="m">6m</div><div class="f">50.000–52.000 MHz</div></div><div class="band on"><div class="m">2m</div><div class="f">144–146 MHz</div></div><div class="band on"><div class="m">70cm</div><div class="f">430–440 MHz</div></div><!-- /static:bands --></div>
+      <p class="legend" data-i18n="legend">Green: bands where I&#x27;m usually QRV.</p>
+      <div class="modes" id="modes"><!-- static:modes --><span class="mode-chip">SSB</span> <span class="mode-chip">PSK31</span> <span class="mode-chip">RTTY</span> <span class="mode-chip">FM</span><!-- /static:modes --></div>
     </div>
   </section>
 
   <section id="morse">
     <div class="wrap">
       <h2 data-i18n="morse_h">Your text in Morse</h2>
-      <p class="sec-sub" data-i18n="morse_sub"></p>
+      <p class="sec-sub" data-i18n="morse_sub">Type something and listen to it in CW.</p>
       <div class="cw-tool">
         <input id="cwText" maxlength="60" data-i18n-label="cw_label" value="CQ CQ DE SV7FSG K" autocomplete="off">
         <button class="btn btn-primary" id="cwPlay" data-i18n="cw_play">Play</button>
@@ -427,7 +436,7 @@
   <section id="qsl">
     <div class="wrap">
       <h2>QSL</h2>
-      <p class="sec-sub" data-i18n="qsl_sub"></p>
+      <p class="sec-sub" data-i18n="qsl_sub">I confirm QSOs via eQSL or Direct.</p>
       <div class="cols qsl">
         <div class="qsl-card">
           <svg class="bg" viewBox="0 0 200 200" fill="none" stroke="#fff" stroke-width="2"><circle cx="100" cy="100" r="30"/><circle cx="100" cy="100" r="55"/><circle cx="100" cy="100" r="80"/><path d="M100 10v180M10 100h180"/></svg>
@@ -437,25 +446,25 @@
             <tr><th>TO RADIO</th><th>DATE</th><th>UTC</th><th>MHz</th><th>MODE</th><th>RST</th></tr>
             <tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td></tr>
           </table>
-          <div class="row"><span data-cfg="qslFooter"></span><span>TNX QSO 73!</span></div>
+          <div class="row"><span data-cfg="qslFooter">QTH: XANTHI · KN21KD</span><span>TNX QSO 73!</span></div>
         </div>
-        <ul class="qsl-list" id="qslList"></ul>
+        <ul class="qsl-list" id="qslList"><!-- static:qsl --><li class="yes"><b>eQSL</b><small>eqsl.cc</small></li><li class="yes"><b>Direct</b><small>By mail with SAE</small></li><!-- /static:qsl --></ul>
       </div>
     </div>
   </section>
 
   <section id="contact">
     <div class="wrap contact">
-      <h2 data-i18n="contact_h">Let's make a QSO!</h2>
-      <p data-i18n="contact_p"></p>
-      <div class="btns" id="contactBtns"></div>
+      <h2 data-i18n="contact_h">Let&#x27;s make a QSO!</h2>
+      <p data-i18n="contact_p">For skeds, questions or QSLs, drop me a message.</p>
+      <div class="btns" id="contactBtns"><!-- static:contact --><a class="btn btn-primary" href="mailto:sv7fsg@yahoo.gr">sv7fsg@yahoo.gr</a><a class="btn btn-ghost" href="https://www.qrz.com/db/SV7FSG" target="_blank" rel="noopener">QRZ.com</a><a class="btn btn-ghost" href="https://www.youtube.com/@SV7FSG" target="_blank" rel="noopener">YouTube</a><a class="btn btn-ghost" href="https://www.instagram.com/sv7fsg/" target="_blank" rel="noopener">Instagram</a><!-- /static:contact --></div>
     </div>
   </section>
 </main>
 
 <footer>
   <div class="wrap">
-    <span>© <span id="yr"></span> SV7FSG, <span data-i18n="footer">Amateur radio station</span></span>
+    <span>© <span id="yr">2026</span> SV7FSG, <span data-i18n="footer">Amateur radio station</span></span>
     <span><a href="https://www.youtube.com/@SV7FSG" target="_blank" rel="noopener">YouTube</a><a href="https://www.instagram.com/sv7fsg/" target="_blank" rel="noopener">Instagram</a><span class="s73">73 DE SV7FSG</span></span>
   </div>
 </footer>
@@ -650,6 +659,9 @@ function card(n){
 }
 function renderNews(){
   const grid=$("#newsGrid"), btn=$("#nmore");
+  // Οι στατικές κάρτες που έγραψε το build.py μένουν στη θέση τους ώσπου να φορτωθεί το news.json
+  // (και αν δεν φορτωθεί ποτέ, ο επισκέπτης έχει κάτι να διαβάσει).
+  if(!NEWS && grid.querySelector(".ncard")) return;
   grid.querySelectorAll(".ncard,.nempty").forEach(x=>x.remove());
   const put = h => btn.insertAdjacentHTML("beforebegin", h);
   if(NEWS_ERR || !NEWS){ btn.hidden=true; put(`<p class="nempty">${T(NEWS_ERR?"newsErr":"loading")}</p>`); return; }
