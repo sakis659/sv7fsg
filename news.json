@@ -1,6 +1,142 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "items": [
+    {
+      "id": "2027-01-v73jd",
+      "type": "dx",
+      "call": "V73JD",
+      "entity": "Νησιά Μάρσαλ – Majuro & Ratak (IOTA OC-029)",
+      "entity_en": "Marshall Islands – Majuro & Ratak Islands (IOTA OC-029)",
+      "start": "2027-01-01",
+      "end": "2027-01-31",
+      "approx": true,
+      "bands": [
+        "80m",
+        "40m",
+        "20m",
+        "17m",
+        "15m",
+        "10m"
+      ],
+      "modes": [
+        "SSB"
+      ],
+      "qsl": "See QRZ.com",
+      "summary": "Ο Αυστραλός Dareen, VK4MAP, θα εκπέμπει ως V73JD (ή V73JD/P) αρχικά από το Delap στο ατόλη Majuro και κατόπιν από ένα ή δύο νησιά του ομίλου Ratak (IOTA OC-029) για μερικές εβδομάδες τον Ιανουάριο. Δουλεύει μόνο SSB με IC-7300, δίπολο και Moxon για τα 10 m. Ακριβείς ημερομηνίες δεν έχουν ανακοινωθεί.",
+      "summary_en": "Australian operator Dareen, VK4MAP, will be on the air as V73JD (or V73JD/P), first from Delap on Majuro Atoll and then from one or two islands of the Ratak group (IOTA OC-029) for a few weeks in January. He operates SSB only, with an IC-7300, a dipole and a Moxon for 10 m. Exact dates have not been announced.",
+      "sources": [
+        {
+          "name": "DX-World – V73JD Marshall Islands",
+          "url": "https://www.dx-world.net/v73jd-marshall-islands/"
+        }
+      ],
+      "added": "2026-12-29",
+      "slug": "v73jd-marshall-islands-majuro-ratak-islands-2027"
+    },
+    {
+      "id": "2027-01-9t0zm",
+      "type": "dx",
+      "call": "9T0ZM",
+      "entity": "ΛΔ Κονγκό – Κινσάσα",
+      "entity_en": "Democratic Republic of the Congo – Kinshasa",
+      "start": "",
+      "end": "",
+      "approx": true,
+      "bands": [],
+      "modes": [],
+      "qsl": "LoTW, Club Log OQRS, direct or bureau via DL6LZM",
+      "summary": "Ο Peter, DL6LZM, μέλος της παλιότερης ομάδας 9T0MD, θα βρίσκεται κατά διαστήματα στη Λαϊκή Δημοκρατία του Κονγκό μέσα στο 2027 και θα βγαίνει ως 9T0ZM. Δεν υπάρχει σταθερό πρόγραμμα, οπότε αξίζει να παρακολουθείτε το cluster. Η δραστηριότητα στηρίζει ένα νοσοκομείο στην Κινσάσα.",
+      "summary_en": "Peter, DL6LZM, a member of the earlier 9T0MD team, will spend time in the Democratic Republic of the Congo during 2027 and operate as 9T0ZM. There is no fixed schedule, so keep an eye on the cluster. The activity supports a hospital in Kinshasa.",
+      "sources": [
+        {
+          "name": "DX-World – 9T0ZM DR Congo",
+          "url": "https://www.dx-world.net/9t0zm-democratic-republic-of-the-congo/"
+        }
+      ],
+      "added": "2026-12-29",
+      "slug": "9t0zm-democratic-republic-of-the-congo-kinshasa-2026"
+    },
+    {
+      "id": "2027-02-v47ya-v47rcx",
+      "type": "dx",
+      "call": "V47YA / V47RCX",
+      "entity": "Σεντ Κιτς και Νέβις – Νησί St. Kitts",
+      "entity_en": "St Kitts & Nevis – St. Kitts Island",
+      "start": "2027-02-03",
+      "end": "2027-03-03",
+      "bands": [
+        "160–6m"
+      ],
+      "modes": [
+        "CW",
+        "SSB",
+        "FT8"
+      ],
+      "qsl": "LoTW, home calls",
+      "summary": "Οι K0YA (V47YA) και W5RCX (V47RCX) θα είναι ενεργοί από το St. Kitts για έναν περίπου μήνα, από 3 Φεβρουαρίου ως 3 Μαρτίου, σε 160–6 m. Ο V47YA δουλεύει CW, SSB και FT8, ενώ ο V47RCX μόνο FT8. Καλή ευκαιρία για V4 και στις χαμηλές μπάντες.",
+      "summary_en": "K0YA (V47YA) and W5RCX (V47RCX) will be active from St. Kitts for about a month, from 3 February to 3 March, on 160–6 m. V47YA works CW, SSB and FT8, while V47RCX is FT8 only. A good chance for V4, including on the low bands.",
+      "sources": [
+        {
+          "name": "NG3K – Announced DX Operations",
+          "url": "https://www.ng3k.com/misc/adxo.html"
+        }
+      ],
+      "added": "2026-12-29",
+      "slug": "v47ya-v47rcx-st-kitts-nevis-st-kitts-island-2027"
+    },
+    {
+      "id": "2027-02-h44ms",
+      "type": "dx",
+      "call": "H44MS",
+      "entity": "Νήσοι Σολομώντος",
+      "entity_en": "Solomon Islands",
+      "start": "2027-02-05",
+      "end": "2027-05-07",
+      "bands": [
+        "80–10m"
+      ],
+      "modes": [
+        "FT8",
+        "SSB"
+      ],
+      "qsl": "LoTW, DL2GAC (bureau/direct)",
+      "summary": "Ο DL2GAC επιστρέφει στα Νησιά Σολομώντος και θα εκπέμπει ως H44MS από 5 Φεβρουαρίου ως 7 Μαΐου, σε 80–10 m, κυρίως FT8 και λίγο SSB. Μια μακρά δραστηριότητα που δίνει χρόνο και σε σταθμούς από την Ευρώπη να κάνουν το H44.",
+      "summary_en": "DL2GAC returns to the Solomon Islands and will operate as H44MS from 5 February to 7 May on 80–10 m, mostly FT8 with some SSB. A long stay that gives European stations plenty of time to work H44.",
+      "sources": [
+        {
+          "name": "NG3K – Announced DX Operations",
+          "url": "https://www.ng3k.com/misc/adxo.html"
+        }
+      ],
+      "added": "2026-12-29",
+      "slug": "h44ms-solomon-islands-2027"
+    },
+    {
+      "id": "2027-01-dl1250pb",
+      "type": "special",
+      "call": "DL1250PB",
+      "entity": "Γερμανία – Πάντερμπορν",
+      "entity_en": "Germany – Paderborn",
+      "start": "2027-01-01",
+      "end": "2027-12-31",
+      "bands": [],
+      "modes": [],
+      "qsl": "via DN9DKN, direct, bureau, LoTW",
+      "summary": "Η πόλη Πάντερμπορν γιορτάζει 1250 χρόνια ιστορίας και το τοπικό τμήμα της DARC (Paderborn-Elsen) θα κρατά στον αέρα όλο το 2027 το ειδικό διακριτικό DL1250PB. Μπάντες και modes δεν έχουν ανακοινωθεί.",
+      "summary_en": "The city of Paderborn celebrates 1250 years of history, and the local DARC section (Paderborn-Elsen) will keep the special callsign DL1250PB on the air throughout 2027. Bands and modes have not been announced.",
+      "sources": [
+        {
+          "name": "DXZone – DL1250PB",
+          "url": "https://www.dxzone.com/events/special-event/dl1250pb-fed-rep-of-germany/"
+        },
+        {
+          "name": "DL1250PB",
+          "url": "https://dl1250pb.de"
+        }
+      ],
+      "added": "2026-12-29",
+      "slug": "dl1250pb-germany-paderborn-2027"
+    },
     {
       "id": "2026-12-raag-qsl-boxnow",
       "type": "news",
