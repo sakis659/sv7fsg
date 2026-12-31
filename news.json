@@ -1,6 +1,161 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "items": [
+    {
+      "id": "2027-02-c5r",
+      "type": "dxpedition",
+      "call": "C5R",
+      "entity": "Τάντζι, Γκάμπια",
+      "entity_en": "Tanji, The Gambia",
+      "lat": 13.35,
+      "lon": -16.8,
+      "start": "2027-02-04",
+      "end": "2027-04-04",
+      "bands": [
+        "160–10m"
+      ],
+      "modes": [
+        "CW",
+        "SSB",
+        "FT8",
+        "FT4"
+      ],
+      "qsl": "YU5R direct, Club Log OQRS",
+      "summary": "Η ομάδα του C5R, που ήταν στη Γκάμπια το φθινόπωρο του 2026, επιστρέφει από το Τάντζι από 4 Φεβρουαρίου έως 4 Απριλίου 2027. Αυτή τη φορά, εκτός από SSB, θα δουλέψει και CW, FT8 και FT4 από τα 160 έως τα 10 μέτρα. Τα έσοδα της δράσης ενισχύουν ένα σχολείο για μικρά παιδιά στη χώρα.",
+      "summary_en": "The C5R team, which was in The Gambia in autumn 2026, returns to Tanji from 4 February to 4 April 2027. Besides SSB, this time they add CW, FT8 and FT4 on 160 to 10 metres. Proceeds from the activity support a school for young children in the country.",
+      "sources": [
+        {
+          "name": "DXZone – C5R",
+          "url": "https://www.dxzone.com/events/dxpedition/c5r-the-gambia/"
+        }
+      ],
+      "added": "2026-12-31",
+      "slug": "c5r-tanji-the-gambia-2027"
+    },
+    {
+      "id": "2026-12-vp2v-k5ayo",
+      "type": "dx",
+      "call": "VP2V/K5AYO",
+      "entity": "Βρετανικές Παρθένοι Νήσοι",
+      "entity_en": "British Virgin Islands",
+      "lat": 18.43,
+      "lon": -64.62,
+      "start": "2026-12-25",
+      "end": "2027-01-03",
+      "bands": [
+        "40m",
+        "20m",
+        "17m",
+        "15m"
+      ],
+      "modes": [
+        "SSB",
+        "CW"
+      ],
+      "qsl": "LoTW",
+      "summary": "Ο K5AYO κάνει διακοπές στις Βρετανικές Παρθένους Νήσους και βγαίνει ως VP2V/K5AYO έως τις 3 Ιανουαρίου. Δουλεύει 40, 20, 17 και 15 μέτρα σε SSB και CW, σε στιλ διακοπών, ενώ μέρος της δραστηριότητας θα γίνει ως /MM από σκάφος. QSL μέσω LoTW.",
+      "summary_en": "K5AYO is on holiday in the British Virgin Islands and is signing VP2V/K5AYO until 3 January. He operates 40, 20, 17 and 15 metres on SSB and CW, holiday style, with some activity as /MM from a boat. QSL via LoTW.",
+      "sources": [
+        {
+          "name": "NG3K ADXO",
+          "url": "https://www.ng3k.com/Misc/adxo.html"
+        }
+      ],
+      "added": "2026-12-31",
+      "slug": "vp2v-k5ayo-british-virgin-islands-2026"
+    },
+    {
+      "id": "2026-12-j87-w9bus",
+      "type": "dx",
+      "call": "J87/W9BUS",
+      "entity": "Άγιος Βικέντιος",
+      "entity_en": "St Vincent",
+      "lat": 13.16,
+      "lon": -61.23,
+      "start": "2026-12-20",
+      "end": "2027-12-30",
+      "bands": [
+        "40m",
+        "20m"
+      ],
+      "modes": [
+        "SSB"
+      ],
+      "qsl": "W9BUS direct",
+      "summary": "Ο W9BUS βρίσκεται στον Άγιο Βικέντιο της Καραϊβικής και θα βγαίνει ως J87/W9BUS στον ελεύθερο χρόνο του σχεδόν όλο το 2027. Θα τον βρείτε στα 40 και 20 μέτρα σε SSB. QSL μόνο direct μέσω W9BUS.",
+      "summary_en": "W9BUS is staying on St Vincent in the Caribbean and will sign J87/W9BUS in his spare time for almost all of 2027. Look for him on 40 and 20 metres SSB. QSL direct only via W9BUS.",
+      "sources": [
+        {
+          "name": "NG3K ADXO",
+          "url": "https://www.ng3k.com/Misc/adxo.html"
+        }
+      ],
+      "added": "2026-12-31",
+      "slug": "j87-w9bus-st-vincent-2026"
+    },
+    {
+      "id": "2027-01-pj2-pd1dre",
+      "type": "dx",
+      "call": "PJ2/PD1DRE",
+      "entity": "Κουρασάο",
+      "entity_en": "Curaçao",
+      "lat": 12.17,
+      "lon": -68.98,
+      "start": "2027-01-27",
+      "end": "2027-04-04",
+      "approx": true,
+      "bands": [
+        "HF"
+      ],
+      "modes": [],
+      "qsl": "",
+      "summary": "Ο Ολλανδός PD1DRE θα μείνει στο Κουρασάο από τα τέλη Ιανουαρίου έως τις αρχές Απριλίου 2027 και θα βγαίνει ως PJ2/PD1DRE σε στιλ διακοπών με ένα FT-710. Μπάντες, modes και QSL δεν έχουν ανακοινωθεί ακόμη, γι’ αυτό οι ημερομηνίες θεωρούνται ενδεικτικές.",
+      "summary_en": "Dutch amateur PD1DRE will stay on Curaçao from late January to early April 2027 and will be active as PJ2/PD1DRE, holiday style, with an FT-710. Bands, modes and QSL details have not been announced yet, so the dates should be treated as indicative.",
+      "sources": [
+        {
+          "name": "DXZone",
+          "url": "https://www.dxzone.com/events/dx-operation/pj2-pd1dre-curacao/"
+        }
+      ],
+      "added": "2026-12-31",
+      "slug": "pj2-pd1dre-curacao-2027"
+    },
+    {
+      "id": "2027-01-ha-dx-contest",
+      "type": "contest",
+      "call": "Hungarian DX Contest (HA DX)",
+      "entity": "Παγκόσμιο",
+      "entity_en": "Worldwide",
+      "start": "2027-01-16",
+      "end": "2027-01-17",
+      "bands": [
+        "160m",
+        "80m",
+        "40m",
+        "20m",
+        "15m",
+        "10m"
+      ],
+      "modes": [
+        "CW",
+        "SSB"
+      ],
+      "qsl": "",
+      "summary": "Το HA DX Contest γίνεται από Σάββατο 16/1 στις 12:00 UTC έως Κυριακή 17/1 στις 12:00 UTC, σε CW και SSB στις μπάντες contest από 160 έως 10 μέτρα. Οι Ούγγροι δίνουν RS(T) και κωδικό νομού, οι υπόλοιποι RS(T) και αύξοντα αριθμό· κάθε QSO με HA αξίζει 10 πόντους. Τα logs (Cabrillo) στέλνονται έως τις 22/1.",
+      "summary_en": "The HA DX Contest runs from Saturday 16 January 12:00 UTC to Sunday 17 January 12:00 UTC, on CW and SSB across the 160 to 10 m contest bands. Hungarian stations send RS(T) plus a county code, everyone else RS(T) plus a serial number; each QSO with an HA station is worth 10 points. Cabrillo logs are due by 22 January.",
+      "sources": [
+        {
+          "name": "HA DX Contest",
+          "url": "https://ha-dx.com/en/contest-rules"
+        },
+        {
+          "name": "DXZone",
+          "url": "https://www.dxzone.com/events/contest/hungarian-dx-contest/"
+        }
+      ],
+      "added": "2026-12-31",
+      "slug": "hungarian-dx-contest-ha-dx-2027"
+    },
     {
       "id": "2027-01-p40aa",
       "type": "dx",
@@ -5552,8 +5707,8 @@
         "SSB"
       ],
       "qsl": "LoTW",
-      "summary": "Ο F6ICX παραμένει ενεργός ως 5R8IC από τη νήσο Σαιντ Μαρί της Μαδαγασκάρης έως τα μέσα Ιανουαρίου. Μέχρι τις 20 Δεκεμβρίου δουλεύει 40–10m κυρίως σε CW (και λίγο FT8/SSB) και από τις 21 Δεκεμβρίου περνά στον δορυφόρο QO-100, που φαίνεται και από την Ελλάδα. Επιβεβαίωση μέσω LoTW.",
-      "summary_en": "F6ICX remains active as 5R8IC from Ste Marie Island, Madagascar, until mid-January. Until 20 December he works 40–10m, mostly CW with some FT8 and SSB, and from 21 December he moves to the QO-100 satellite, which is also visible from Greece. QSL via LoTW.",
+      "summary": "Ο F6ICX παραμένει ενεργός ως 5R8IC από τη νήσο Σαιντ Μαρί της Μαδαγασκάρης έως τα μέσα Ιανουαρίου. Μέχρι τις 20 Δεκεμβρίου δουλεύει 40–10m κυρίως σε CW (και λίγο FT8/SSB) και από τις 21 Δεκεμβρίου περνά στον δορυφόρο QO-100, που φαίνεται και από την Ελλάδα. Επιβεβαίωση μέσω LoTW. Ενημέρωση 29/12: ο F6ICX σταμάτησε τη δραστηριότητα στα HF λόγω κακής διάδοσης.",
+      "summary_en": "F6ICX remains active as 5R8IC from Ste Marie Island, Madagascar, until mid-January. Until 20 December he works 40–10m, mostly CW with some FT8 and SSB, and from 21 December he moves to the QO-100 satellite, which is also visible from Greece. QSL via LoTW. Update 29 Dec: F6ICX has stopped HF activity due to poor propagation.",
       "sources": [
         {
           "name": "NG3K – Announced DX Operations",
@@ -5566,6 +5721,10 @@
         {
           "name": "RSGB – GB2RS DX News",
           "url": "https://rsgb.org/main/blog/news/gb2rs/dx-news/"
+        },
+        {
+          "name": "DXZone – 5R8IC",
+          "url": "https://www.dxzone.com/events/dxpedition/5r8ic-madagascar/"
         }
       ],
       "added": "2026-11-17",
