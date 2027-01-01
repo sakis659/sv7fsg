@@ -1,6 +1,102 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "items": [
+    {
+      "id": "2027-01-uba-psk63-prefix",
+      "type": "contest",
+      "call": "UBA PSK63 Prefix Contest",
+      "entity": "Παγκόσμιο",
+      "entity_en": "Worldwide",
+      "start": "2027-01-09",
+      "end": "2027-01-10",
+      "bands": [
+        "80m",
+        "40m",
+        "20m",
+        "15m",
+        "10m"
+      ],
+      "modes": [
+        "BPSK63"
+      ],
+      "qsl": "",
+      "summary": "Το βελγικό UBA PSK63 Prefix Contest γίνεται από Σάββατο 9/1 στις 12:00 UTC έως Κυριακή 10/1 στις 11:59 UTC, μόνο σε BPSK63 και με όριο ισχύος 50 W (5 W για QRP). Οι σταθμοί εκτός Βελγίου δίνουν RSQ και αύξοντα αριθμό· κάθε QSO μετρά 1 πόντο και πολλαπλασιαστές είναι τα prefixes (κανόνες WPX) και τα τμήματα της UBA σε κάθε μπάντα. Τα logs σε Cabrillo στέλνονται έως τις 17/1.",
+      "summary_en": "The Belgian UBA PSK63 Prefix Contest runs from Saturday 9 January 12:00 UTC to Sunday 10 January 11:59 UTC, in BPSK63 only and with a 50 W power limit (5 W for QRP). Stations outside Belgium send RSQ plus a serial number; every QSO is worth one point, and multipliers are WPX-style prefixes and UBA sections on each band. Cabrillo logs are due by 17 January.",
+      "sources": [
+        {
+          "name": "UBA",
+          "url": "https://www.uba.be/en/hf/contest-rules/uba-psk63-prefix-contest"
+        }
+      ],
+      "added": "2027-01-01",
+      "slug": "uba-psk63-prefix-contest-2027"
+    },
+    {
+      "id": "2027-02-fs-fp5ac",
+      "type": "dx",
+      "call": "FS/FP5AC",
+      "entity": "Άγιος Μαρτίνος (γαλλικό τμήμα)",
+      "entity_en": "Saint Martin (French part)",
+      "lat": 18.07,
+      "lon": -63.08,
+      "start": "2027-02-06",
+      "end": "2027-02-16",
+      "bands": [
+        "40m",
+        "30m",
+        "20m",
+        "15m",
+        "10m"
+      ],
+      "modes": [
+        "CW",
+        "SSB"
+      ],
+      "qsl": "FP5AC direct",
+      "summary": "Ο FP5AC από το Saint-Pierre και Miquelon θα βγει ως FS/FP5AC από το γαλλικό τμήμα του Αγίου Μαρτίνου, από 6 έως 16/2/2027. Θα δουλέψει σε 40, 30, 20, 15 και 10 μέτρα, σε CW και SSB. QSL μόνο direct μέσω FP5AC.",
+      "summary_en": "FP5AC from Saint Pierre and Miquelon will be active as FS/FP5AC from the French side of Saint Martin between 6 and 16 February 2027. He plans to operate on 40, 30, 20, 15 and 10 metres, CW and SSB. QSL direct only, via FP5AC.",
+      "sources": [
+        {
+          "name": "DXZone",
+          "url": "https://www.dxzone.com/events/dxpedition/fs-fp5ac-st-martin/"
+        },
+        {
+          "name": "NG3K ADXO",
+          "url": "https://www.ng3k.com/misc/adxo.html"
+        }
+      ],
+      "added": "2027-01-01",
+      "slug": "fs-fp5ac-saint-martin-2027"
+    },
+    {
+      "id": "2027-01-mayotte-fh-2027-2029",
+      "type": "news",
+      "call": "Mayotte (FH) 2027–2029",
+      "entity": "Μαγιότ – Μόνιμος σταθμός 2027–2029",
+      "entity_en": "Mayotte – Long-term station 2027–2029",
+      "start": "",
+      "end": "",
+      "approx": true,
+      "bands": [
+        "160–6m"
+      ],
+      "modes": [
+        "CW",
+        "SSB",
+        "Digital"
+      ],
+      "qsl": "M0OXO",
+      "summary": "Ο Marek, πρώην F4VVJ (γνωστός από FT4GL, TO4VV και J28WR), μετακομίζει για δουλειά στη Μαγιότ από το καλοκαίρι του 2027, για δύο έως τρία χρόνια, με νέο διακριτικό FH. Σχεδιάζει σταθμό πλήρως τηλεχειριζόμενο για 160–6 μέτρα, με προτεραιότητα σε CW και SSB και ομάδα χειριστών από όλο τον κόσμο, και τον βλέπει ως βάση για πιθανή δράση από τα Glorioso (FT/G), αν δοθούν άδειες. Οι κάρτες QSL θα διακινούνται μέσω M0OXO.",
+      "summary_en": "Marek, ex-F4VVJ (known for FT4GL, TO4VV and J28WR), is moving to Mayotte for work from summer 2027 for two to three years and will use a new FH callsign. He plans a fully remote multi-station setup for 160–6 m, with CW and SSB first and an international team of remote operators, and sees it as a possible base for a Glorioso Islands (FT/G) activation if permits are granted. QSL cards will go via M0OXO.",
+      "sources": [
+        {
+          "name": "DX-World",
+          "url": "https://www.dx-world.net/mayotte-activity-2027-2029/"
+        }
+      ],
+      "added": "2027-01-01",
+      "slug": "mayotte-fh-station-2027-2029"
+    },
     {
       "id": "2027-02-c5r",
       "type": "dxpedition",
