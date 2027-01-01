@@ -1,6 +1,96 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2027-01-01",
   "digests": [
+    {
+      "id": "2027-01-01",
+      "date": "2027-01-01",
+      "title_en": "British airlines logged 2,355 GPS spoofing incidents in a year, Baltic interference peaks before Christmas, EU drone geo-zone standard takes effect, a remote exploit chain against the Starlink dish",
+      "title_el": "2.355 περιστατικά GPS spoofing σε βρετανικές αεροπορικές μέσα σε έναν χρόνο, κορύφωση παρεμβολών στη Βαλτική πριν τα Χριστούγεννα, σε ισχύ το ευρωπαϊκό πρότυπο γεωζωνών για drones, απομακρυσμένη επίθεση στο κάτοπτρο Starlink",
+      "intro_en": "The first edition of 2027 opens with two new data sets on GNSS interference, one counting spoofing against UK airlines over a whole year and one measuring how many aircraft over the Baltic had GPS problems in the week before Christmas. On 1 January new EASA guidance on drone geographical zones and risk assessment starts to apply. At the Chaos Communication Congress in Hamburg, researchers described a remote attack on the Starlink user terminal that SpaceX has since mitigated.",
+      "intro_el": "Η πρώτη έκδοση του 2027 ανοίγει με δύο νέα σύνολα δεδομένων για τις παρεμβολές GNSS: το ένα μετρά το spoofing σε βρετανικές αεροπορικές για έναν ολόκληρο χρόνο, το άλλο πόσα αεροσκάφη είχαν πρόβλημα GPS πάνω από τη Βαλτική την εβδομάδα πριν τα Χριστούγεννα. Από την 1η Ιανουαρίου εφαρμόζονται νέες οδηγίες της EASA για τις γεωζώνες και την αξιολόγηση κινδύνου των drones. Στο συνέδριο του Chaos Computer Club στο Αμβούργο παρουσιάστηκε απομακρυσμένη επίθεση στο τερματικό Starlink, που η SpaceX έχει ήδη περιορίσει.",
+      "items": [
+        {
+          "topic": "gnss",
+          "title_en": "Six UK airlines recorded 2,355 GPS spoofing incidents in a year",
+          "summary_en": "Data from the aviation analytics firm SkAI Data Services, first reported by The Telegraph on 26 December, show that British Airways, easyJet, Jet2, Virgin Atlantic, Wizz Air and Ryanair UK recorded 2,355 GPS spoofing incidents over the past year. About 1,500 of them happened over Eastern Europe near Russia's borders and Kaliningrad, with others in the Middle East and Southeast Asia. The average incident lasted just under five minutes, but some went on for more than 45 minutes; in one case a Virgin Atlantic flight to Seoul appeared over Sevastopol after passing Varna. Reports describe the interference as suspected Russian activity, possibly linked to counter-drone defences, but AVweb notes that responsibility has not been established for every incident. SkAI's methodology has not been published.",
+          "title_el": "Έξι βρετανικές αεροπορικές κατέγραψαν 2.355 περιστατικά GPS spoofing σε έναν χρόνο",
+          "summary_el": "Σύμφωνα με δεδομένα της SkAI Data Services που δημοσίευσε η Telegraph, έξι μεγάλες βρετανικές εταιρείες κατέγραψαν 2.355 περιστατικά ψευδών σημάτων GPS μέσα σε έναν χρόνο, τα περίπου 1.500 πάνω από την Ανατολική Ευρώπη. Σε ένα περιστατικό, πτήση που είχε μόλις περάσει τη Βάρνα εμφανιζόταν πάνω από τη Σεβαστούπολη, δηλαδή η Μαύρη Θάλασσα δίπλα μας είναι μέσα στην πληγείσα περιοχή. Η προέλευση δεν έχει τεκμηριωθεί για όλα τα περιστατικά.",
+          "sources": [
+            {
+              "name": "AVweb",
+              "url": "https://avweb.com/aviation-news/uk-airlines-2300-gps-spoofing-incidents"
+            },
+            {
+              "name": "Militarnyi (The Telegraph)",
+              "url": "https://militarnyi.com/en/news/russia-suspected-of-gps-spoofing-on-more-than-2300-british-flights-in-a-year-the-telegraph/"
+            }
+          ]
+        },
+        {
+          "topic": "gnss",
+          "title_en": "Up to 77% of aircraft over Lithuania had GPS problems in the week before Christmas",
+          "summary_en": "An analysis by the aviation site AeroWiki for 18 to 23 December found GPS problems on 77% of aircraft over Lithuania, 73% over Estonia and 45% over Latvia. Further south the shares were lower but still significant: 25% over Poland, 22% over Romania and 18% over the Black Sea. AeroWiki counted 410 airspace segments where interference stayed severe on all six days. The measurement method is not described in the report. In October 2025 ICAO stated, on evidence from six states in the region, that the sources of the interference are on Russian territory.",
+          "title_el": "Έως 77% των αεροσκαφών πάνω από τη Λιθουανία είχαν πρόβλημα GPS πριν τα Χριστούγεννα",
+          "summary_el": "Ανάλυση του AeroWiki για το διάστημα 18–23 Δεκεμβρίου βρήκε προβλήματα GPS στο 77% των αεροσκαφών πάνω από τη Λιθουανία, στο 73% πάνω από την Εσθονία, στο 22% πάνω από τη Ρουμανία και στο 18% πάνω από τη Μαύρη Θάλασσα. Για όσους παρακολουθούν ADS-B ή πετούν προς Βορρά, είναι υπενθύμιση ότι οι παρεμβολές δεν είναι πια τοπικό φαινόμενο.",
+          "sources": [
+            {
+              "name": "Militarnyi (AeroWiki)",
+              "url": "https://militarnyi.com/en/news/in-december-up-to-77-of-aircraft-had-gps-problems-over-the-baltic-states-aerowiki/"
+            }
+          ]
+        },
+        {
+          "topic": "drones",
+          "title_en": "EASA's new geo-zone data standard and SORA 2.5 apply from 1 January",
+          "summary_en": "EASA Decision 2026/010/R, adopted on 20 November, updates the acceptable means of compliance and guidance for the EU drone regulation 2019/947, and its geographical-zone provisions apply from 1 January 2027. It recognises EUROCAE ED-318, which replaces ED-269, as the common digital format in which states publish their drone zone data. From the same date SORA 2.0 is no longer accepted for new specific-category authorisations and applicants must use SORA 2.5, although national authorities can allow a transition for applications already in progress; existing authorisations remain valid. The common format does not create Europe-wide permission to fly: national maps remain the reference for each flight.",
+          "title_el": "Από 1η Ιανουαρίου το νέο πρότυπο δεδομένων γεωζωνών της EASA και το SORA 2.5",
+          "summary_el": "Με την απόφαση 2026/010/R της EASA, τα κράτη θα δημοσιεύουν τις γεωζώνες για drones σε κοινή ψηφιακή μορφή (ED-318), ώστε εφαρμογές και τηλεχειριστήρια να τις διαβάζουν με τον ίδιο τρόπο. Για πτήσεις ειδικής κατηγορίας, οι νέες αιτήσεις γίνονται πλέον με SORA 2.5, ενώ οι άδειες που ήδη υπάρχουν παραμένουν σε ισχύ. Για τον Έλληνα χειριστή δεν αλλάζει η βασική υποχρέωση: έλεγχος του επίσημου εθνικού χάρτη πριν από κάθε πτήση.",
+          "sources": [
+            {
+              "name": "DroneWatch Europe",
+              "url": "https://www.dronewatch.eu/easa-updates-drone-regulations-with-sora-2-5-and-new-geographical-zone-standard/"
+            },
+            {
+              "name": "FlyEye",
+              "url": "https://www.flyeye.io/easa-drone-geo-zone-standard-2027/"
+            }
+          ]
+        },
+        {
+          "topic": "satellite",
+          "title_en": "Researchers describe a remote exploit chain against the Starlink user terminal at 40C3",
+          "summary_en": "At the 40th Chaos Communication Congress in Hamburg (27–30 December), the researchers behind the talk \"A SpaceX Odyssey\" said they had built the first remote full-chain attack on the Starlink user terminal. Earlier published work on the dish needed physical access and voltage glitching; according to the speakers this chain needs only access to the terminal's local network. The dish is protected by secure boot, signed firmware, a small set of exposed services, sandboxing and hardware-backed credentials, and the chain had to defeat several of those layers to gain root. The researchers say they reported the issues to SpaceX and that mitigations have been deployed; no CVE numbers were given. The practical lesson is that the terminal's local network is a trust boundary.",
+          "title_el": "Απομακρυσμένη αλυσίδα επίθεσης στο τερματικό Starlink παρουσιάστηκε στο 40C3",
+          "summary_el": "Ερευνητές στο συνέδριο του Chaos Computer Club στο Αμβούργο περιέγραψαν επίθεση στο κάτοπτρο Starlink που, όπως λένε, χρειάζεται μόνο πρόσβαση στο τοπικό του δίκτυο, χωρίς φυσική επαφή με τη συσκευή. Ενημέρωσαν τη SpaceX, η οποία έχει ήδη εφαρμόσει διορθώσεις. Όσοι χρησιμοποιούν Starlink σε εξοχικά ή σε απομακρυσμένους σταθμούς καλό είναι να μην αφήνουν άγνωστες συσκευές στο ίδιο δίκτυο με το τερματικό.",
+          "sources": [
+            {
+              "name": "40C3 Fahrplan",
+              "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/"
+            },
+            {
+              "name": "media.ccc.de",
+              "url": "https://media.ccc.de/v/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal"
+            }
+          ]
+        }
+      ],
+      "tip": {
+        "title_en": "Practical tip: before flying a drone in Greece, check the official zone map",
+        "text_en": "With the new year and the EU move to a common geo-zone data format, it is a good moment to check where you are allowed to fly. In Greece the official map is Drone Aware Greece (DAGR), run by the Hellenic Aviation Service Provider (HASP); outside its yellow and magenta zones open-category flights need no prior approval, while inside them you usually need authorisation from the Hellenic Civil Aviation Authority, requested at least five working days ahead. EASA reminds pilots that keeping up to date with zone information is their own responsibility, and that national authorities' websites are the reference.",
+        "title_el": "Πρακτική συμβουλή: πριν πετάξεις drone στην Ελλάδα, δες τον επίσημο χάρτη ζωνών",
+        "text_el": "Με τη νέα χρονιά και το κοινό ευρωπαϊκό πρότυπο γεωζωνών, καλή ευκαιρία να ελέγξεις πού επιτρέπεται να πετάξεις. Στην Ελλάδα ο επίσημος χάρτης είναι το Drone Aware Greece (DAGR) του Hellenic Aviation Service Provider (HASP): εκτός κίτρινων και ματζέντα ζωνών οι πτήσεις ανοικτής κατηγορίας δεν χρειάζονται προέγκριση, ενώ μέσα σε αυτές συνήθως χρειάζεται άδεια από την ΑΠΑ (HCAA), με αίτηση τουλάχιστον πέντε εργάσιμες νωρίτερα. Η ενημέρωση για τις ζώνες είναι ευθύνη του χειριστή, όπως υπενθυμίζει η EASA.",
+        "sources": [
+          {
+            "name": "Greek City Times",
+            "url": "https://greekcitytimes.com/2026/12/14/2026-12-14-flying-a-drone-in-greece-dagr-rules-permits/"
+          },
+          {
+            "name": "EASA",
+            "url": "https://www.easa.europa.eu/en/light/topics/geo-zones-know-where-fly-your-drone"
+          }
+        ]
+      }
+    },
     {
       "id": "2026-12-25",
       "date": "2026-12-25",
