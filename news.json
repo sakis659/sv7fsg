@@ -1,6 +1,137 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "items": [
+    {
+      "id": "2026-12-ua4whx-0",
+      "type": "dx",
+      "call": "UA4WHX/0",
+      "entity": "Ασιατική Ρωσία – Τσουκότκα (Uelen)",
+      "entity_en": "Asiatic Russia – Chukotka (Uelen)",
+      "start": "",
+      "end": "",
+      "bands": [],
+      "modes": [],
+      "qsl": "",
+      "lat": 66.16,
+      "lon": -169.81,
+      "summary": "Ο Vlad, UA4WHX, είναι QRV ως UA4WHX/0 από τις 30/12 από το χωριό Uelen στη χερσόνησο Τσουκότκα (grid AP56CD, RDA CK-08), λίγα μίλια από την Αλάσκα. Δεν έχει ανακοινωθεί ημερομηνία λήξης ούτε μπάντες. Για σταθμό στην Ελλάδα ο δρόμος περνά από τον Βόρειο Πόλο, οπότε αξίζει να τον ψάχνετε στις ώρες που ανοίγουν οι πολικές διαδρομές.",
+      "summary_en": "Vlad, UA4WHX, has been active as UA4WHX/0 since 30 December from the village of Uelen on the Chukotka Peninsula (grid AP56CD, RDA CK-08), only a short hop from Alaska. No end date or band plan has been published. From Europe the path runs over the North Pole, so watch for him when polar openings appear.",
+      "sources": [
+        {
+          "name": "DX-World",
+          "url": "https://www.dx-world.net/ua4whx-0-chukotka-peninsula/"
+        }
+      ],
+      "added": "2027-01-02",
+      "slug": "ua4whx-0-asiatic-russia-chukotka-2026"
+    },
+    {
+      "id": "2027-01-lz302nm",
+      "type": "special",
+      "call": "LZ302NM",
+      "entity": "Βουλγαρία (Karlovo)",
+      "entity_en": "Bulgaria (Karlovo)",
+      "start": "2027-01-01",
+      "end": "2027-02-28",
+      "bands": [],
+      "modes": [],
+      "qsl": "Bureau or direct (LZ1KCP, P.O. Box 36, 4300 Karlovo)",
+      "lat": 42.64,
+      "lon": 24.81,
+      "summary": "Ο σύλλογος LZ1KCP από το Karlovo της Βουλγαρίας ξεκινά τον Ιανουάριο και τον Φεβρουάριο με το LZ302NM, το πρώτο από έξι ειδικά διακριτικά που θα εναλλάσσονται ανά δίμηνο μέσα στο 2027 (ακολουθούν LZ662ZS, LZ68EM, LZ300MH, LZ1651PI και LZ447PC). Υπάρχει και δίπλωμα, με λεπτομέρειες στο lz1kcp.com. Γειτονικός σταθμός, εύκολος από την Ελλάδα στα 40 και 80 μέτρα.",
+      "summary_en": "The LZ1KCP club in Karlovo, Bulgaria, opens 2027 with LZ302NM in January and February, the first of six special calls that will rotate every two months through the year (followed by LZ662ZS, LZ68EM, LZ300MH, LZ1651PI and LZ447PC). An award is available; details at lz1kcp.com.",
+      "sources": [
+        {
+          "name": "425 DX News #1861 (SWARL)",
+          "url": "https://swarl.org/news/2027-01-01/425-dx-news-1861"
+        }
+      ],
+      "added": "2027-01-02",
+      "slug": "lz302nm-bulgaria-2027"
+    },
+    {
+      "id": "2027-01-6m0op-4",
+      "type": "dx",
+      "call": "6M0OP/4",
+      "entity": "Νότια Κορέα – Jaeun Island (IOTA AS-060)",
+      "entity_en": "South Korea – Jaeun Island (IOTA AS-060)",
+      "start": "2027-01-08",
+      "end": "2027-01-10",
+      "bands": [
+        "40–10m",
+        "Satellites"
+      ],
+      "modes": [
+        "SSB",
+        "CW",
+        "FT8"
+      ],
+      "qsl": "JE6WUD direct",
+      "lat": 34.85,
+      "lon": 125.96,
+      "summary": "Οι JE6WUD και DS1UDN θα βγουν ως 6M0OP/4 από το νησί Jaeun (IOTA AS-060, PM24xu) στη νοτιοδυτική Κορέα, από 8 έως 10/1. Το βάρος πέφτει στους δορυφόρους, αλλά θα υπάρξει και δράση σε SSB, CW και digital στα 40–10 μέτρα. Ευκαιρία για κυνηγούς IOTA· QSL direct μέσω JE6WUD.",
+      "summary_en": "JE6WUD and DS1UDN will be active as 6M0OP/4 from Jaeun Island (IOTA AS-060, PM24xu) off south-west Korea from 8 to 10 January. The focus is on satellites, with some SSB, CW and digital on 40–10 m as well. A chance for IOTA chasers; QSL direct via JE6WUD.",
+      "sources": [
+        {
+          "name": "425 DX News #1861 (SWARL)",
+          "url": "https://swarl.org/news/2027-01-01/425-dx-news-1861"
+        }
+      ],
+      "added": "2027-01-02",
+      "slug": "6m0op-4-south-korea-jaeun-island-2027"
+    },
+    {
+      "id": "2027-01-ii4tri",
+      "type": "special",
+      "call": "II4TRI",
+      "entity": "Ιταλία",
+      "entity_en": "Italy",
+      "start": "2027-01-01",
+      "end": "2027-03-31",
+      "bands": [],
+      "modes": [],
+      "qsl": "Bureau via IQ4RE",
+      "lat": 44.7,
+      "lon": 10.63,
+      "summary": "Το ειδικό διακριτικό II4TRI είναι ενεργό από 1/1 έως 31/3 για τα 230 χρόνια της ιταλικής τρίχρωμης σημαίας, που γεννήθηκε στο Reggio Emilia το 1797. QSL μέσω bureau στον IQ4RE. Την ίδια χρονιά ο IQ4FE τρέχει και σειρά δώδεκα διακριτικών II4xxx, ξεκινώντας με το II4ARTI τον Ιανουάριο.",
+      "summary_en": "Special call II4TRI is on the air from 1 January to 31 March to mark 230 years of the Italian tricolour flag, first adopted in Reggio Emilia in 1797. QSL via the bureau to IQ4RE. Through 2027 IQ4FE is also running a series of twelve II4xxx calls, starting with II4ARTI in January.",
+      "sources": [
+        {
+          "name": "425 DX News #1861 (SWARL)",
+          "url": "https://swarl.org/news/2027-01-01/425-dx-news-1861"
+        }
+      ],
+      "added": "2027-01-02",
+      "slug": "ii4tri-italy-2027"
+    },
+    {
+      "id": "2027-01-nrau-baltic",
+      "type": "contest",
+      "call": "NRAU-Baltic Contest",
+      "entity": "Σκανδιναβία & Βαλτική",
+      "entity_en": "Nordic & Baltic countries",
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "bands": [
+        "80m",
+        "40m"
+      ],
+      "modes": [
+        "SSB",
+        "CW"
+      ],
+      "qsl": "",
+      "summary": "Την Κυριακή 10/1 γίνεται το NRAU-Baltic Contest: SSB από 06:00 έως 08:00 UTC και CW από 08:30 έως 10:30 UTC, στα 80 και 40 μέτρα. Είναι σύντομο, πρωινό contest με σταθμούς από τις σκανδιναβικές και τις βαλτικές χώρες, καλή ευκαιρία για LA, OH, SM, OZ, TF, ES, YL και LY στις χαμηλές μπάντες πριν από το DARC 10m της ίδιας μέρας.",
+      "summary_en": "The NRAU-Baltic Contest takes place on Sunday 10 January: SSB from 06:00 to 08:00 UTC and CW from 08:30 to 10:30 UTC, on 80 and 40 m. It is a short morning event built around the Nordic and Baltic societies, a handy way to log LA, OH, SM, OZ, TF, ES, YL and LY stations on the low bands.",
+      "sources": [
+        {
+          "name": "WA7BNM Contest Calendar",
+          "url": "https://contestcalendar.com/contestcal.php"
+        }
+      ],
+      "added": "2027-01-02",
+      "slug": "nrau-baltic-contest-2027"
+    },
     {
       "id": "2027-01-uba-psk63-prefix",
       "type": "contest",
